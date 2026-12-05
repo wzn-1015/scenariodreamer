@@ -1,0 +1,20 @@
+{
+  "training_recordings": 41,
+  "validation_recordings": 13,
+  "validation_site": "pittsburgh",
+  "selected_epoch": 56,
+  "initial_validation_loss": 15.802217483520508,
+  "selected_validation_loss": 5.848000526428223,
+  "original": {
+    "steps": 156,
+    "feasible_shortlist_steps": 156,
+    "full_optimum_in_shortlist": 46,
+    "mean_best_cost_gap_m": 0.2444508820772171
+  },
+  "residual": {
+    "steps": 156,
+    "feasible_shortlist_steps": 156,
+    "full_optimum_in_shortlist": 39,
+    "mean_best_cost_gap_m": 0.24397361278533936
+  }
+}

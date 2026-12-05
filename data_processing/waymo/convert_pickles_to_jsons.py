@@ -1,6 +1,7 @@
 import os
 import glob
 import json
+from pathlib import Path
 import pickle
 import numpy as np
 from tqdm import tqdm
@@ -54,7 +55,7 @@ def main(cfg):
         new_data = {}
         # store metadata
         new_data['tl_states'] = {}
-        new_fname = raw_path.split("/")[-1].split("validation.")[-1].replace("pkl", "json")
+        new_fname = Path(raw_path).with_suffix(".json").name.split("validation.")[-1]
         new_data['name'] = new_fname
         # Add scenario_id (filename without extension)
         new_data['scenario_id'] = new_fname.replace('.json', '')
