@@ -1,0 +1,74 @@
+{
+  "n_scene_seed_pairs": 10,
+  "n_distinct_scenes": 10,
+  "observed_success_in_both_orders": 0,
+  "reference": "Success observed in original or one of two fixed directed controllers; unseen success may be possible",
+  "metrics": {
+    "constant_velocity": {
+      "ahead": {
+        "n": 10,
+        "predicted_possible": 2,
+        "observed_success_any": 1,
+        "true_positive": 1,
+        "false_positive": 1,
+        "false_negative": 0,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      "behind": {
+        "n": 10,
+        "predicted_possible": 5,
+        "observed_success_any": 3,
+        "true_positive": 3,
+        "false_positive": 2,
+        "false_negative": 0,
+        "precision": 0.6,
+        "recall": 1.0
+      }
+    },
+    "kinematic": {
+      "ahead": {
+        "n": 10,
+        "predicted_possible": 4,
+        "observed_success_any": 1,
+        "true_positive": 1,
+        "false_positive": 3,
+        "false_negative": 0,
+        "precision": 0.25,
+        "recall": 1.0
+      },
+      "behind": {
+        "n": 10,
+        "predicted_possible": 9,
+        "observed_success_any": 3,
+        "true_positive": 3,
+        "false_positive": 6,
+        "false_negative": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      }
+    },
+    "route_interval": {
+      "ahead": {
+        "n": 10,
+        "predicted_possible": 3,
+        "observed_success_any": 1,
+        "true_positive": 1,
+        "false_positive": 2,
+        "false_negative": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "behind": {
+        "n": 10,
+        "predicted_possible": 8,
+        "observed_success_any": 3,
+        "true_positive": 3,
+        "false_positive": 5,
+        "false_negative": 0,
+        "precision": 0.375,
+        "recall": 1.0
+      }
+    }
+  }
+}

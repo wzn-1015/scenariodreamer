@@ -1,0 +1,26 @@
+{
+  "windows": 83,
+  "near_contact_windows": 9,
+  "paired_ap": {
+    "planar": 0.7574630129454691,
+    "planar_100ms": 0.801419056901513,
+    "planar_50ms": 0.7987874779541446,
+    "planar_continuous": 0.7987874779541446
+  },
+  "ap_delta_ci95": {
+    "100ms_minus_200ms": [
+      0.0,
+      0.13820346320346297
+    ],
+    "50ms_minus_200ms": [
+      0.0,
+      0.13263703208556143
+    ],
+    "continuous_minus_100ms": [
+      -0.011103430619559618,
+      0.0
+    ]
+  },
+  "max_100ms_center_distance_above_exact_m": 0.278546378968489,
+  "valid_draws": 2487
+}

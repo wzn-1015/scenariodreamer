@@ -1,0 +1,14 @@
+{
+  "official": {
+    "vehicle_centerline_distance_m": 0.3723516846791548,
+    "vehicle_centerline_over_1_5m_percent": 2.2084567734985185
+  },
+  "retain": {
+    "vehicle_centerline_distance_m": 0.4301327600794996,
+    "vehicle_centerline_over_1_5m_percent": 2.8548343657419877
+  },
+  "control": {
+    "vehicle_centerline_distance_m": 0.42918457343168426,
+    "vehicle_centerline_over_1_5m_percent": 2.9625639644492323
+  }
+}

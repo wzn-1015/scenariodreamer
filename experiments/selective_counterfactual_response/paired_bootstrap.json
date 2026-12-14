@@ -1,0 +1,43 @@
+{
+  "new_edit_comparisons": null,
+  "reason": "three-scene gate failed; E0-E5 experiment not run",
+  "archived_pilot_only_exploratory": {
+    "target_success": {
+      "delta": -0.14583333333333334,
+      "ci95": [
+        -0.25,
+        -0.0625
+      ],
+      "positive": 0,
+      "negative": 7,
+      "p": 0.015625,
+      "holm_p": 0.03125
+    },
+    "success": {
+      "delta": -0.08333333333333333,
+      "ci95": [
+        -0.1875,
+        0.020833333333333332
+      ],
+      "positive": 1,
+      "negative": 5,
+      "p": 0.21875,
+      "holm_p": 0.21875
+    },
+    "background_max_m": {
+      "delta": -0.006572471355430783,
+      "ci95": [
+        -0.011003345226226693,
+        -0.0033341492816437823
+      ],
+      "positive": 3,
+      "negative": 45,
+      "p": 1.312585595769633e-10,
+      "holm_p": 3.937756787308899e-10
+    }
+  },
+  "repetitions": 10000,
+  "seed": 88243,
+  "pairing_unit": "historical generated development scene",
+  "diagnostic_population_confidence_intervals": null
+}

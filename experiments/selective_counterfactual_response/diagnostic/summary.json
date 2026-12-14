@@ -1,0 +1,665 @@
+{
+  "rows": [
+    {
+      "scene": "0_7",
+      "target_token": 3,
+      "all_agents": 16,
+      "vehicle_count": 13,
+      "finite_jacobian": true,
+      "effects": {
+        "vehicles": [
+          {
+            "token": 0,
+            "distance_m": 16.374923706054688,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 16.374923706054688,
+            "sensitivity_xy_m_per_ae": 0.0037340098795163915,
+            "sensitivity_scaled_state_per_ae": 0.3895304614677049,
+            "archived_single_linear_pred_m": 2.549178341668414e-05,
+            "probe_actual_m": 7.233002543216571e-05,
+            "probe_directional_pred_m": 8.008220426262123e-05
+          },
+          {
+            "token": 1,
+            "distance_m": 11.483732223510742,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 11.483732223510742,
+            "sensitivity_xy_m_per_ae": 0.19761654000103737,
+            "sensitivity_scaled_state_per_ae": 5.354527421617277,
+            "archived_single_linear_pred_m": 0.0013320337881890176,
+            "probe_actual_m": 0.003109525190666318,
+            "probe_directional_pred_m": 0.003411395815469062
+          },
+          {
+            "token": 2,
+            "distance_m": 5.915447235107422,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 5.915447235107422,
+            "sensitivity_xy_m_per_ae": 1.6668446320030328,
+            "sensitivity_scaled_state_per_ae": 33.925067900577496,
+            "archived_single_linear_pred_m": 0.011364538840235054,
+            "probe_actual_m": 0.031519826501607895,
+            "probe_directional_pred_m": 0.03429063232777903
+          },
+          {
+            "token": 4,
+            "distance_m": 12.150802612304688,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.1507151871919632,
+            "closest_distance_m": 11.963504791259766,
+            "sensitivity_xy_m_per_ae": 0.009598166519429642,
+            "sensitivity_scaled_state_per_ae": 0.4496440448657756,
+            "archived_single_linear_pred_m": 6.102033030152957e-05,
+            "probe_actual_m": 0.00018878174887504429,
+            "probe_directional_pred_m": 0.00020177832773172225
+          },
+          {
+            "token": 5,
+            "distance_m": 3.2349112033843994,
+            "pre_edit_traffic": true,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 3.2349112033843994,
+            "sensitivity_xy_m_per_ae": 0.49193696885645655,
+            "sensitivity_scaled_state_per_ae": 14.510557477449385,
+            "archived_single_linear_pred_m": 0.003312554232528985,
+            "probe_actual_m": 0.009651003405451775,
+            "probe_directional_pred_m": 0.010421344438632425
+          },
+          {
+            "token": 6,
+            "distance_m": 5.415986061096191,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 5.415986061096191,
+            "sensitivity_xy_m_per_ae": 0.0895977677014639,
+            "sensitivity_scaled_state_per_ae": 2.7611228891647683,
+            "archived_single_linear_pred_m": 0.0005945733566700123,
+            "probe_actual_m": 0.0010419485624879599,
+            "probe_directional_pred_m": 0.0012342634362337472
+          },
+          {
+            "token": 7,
+            "distance_m": 10.155763626098633,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 10.155763626098633,
+            "sensitivity_xy_m_per_ae": 0.03945493881366073,
+            "sensitivity_scaled_state_per_ae": 2.3977059651765806,
+            "archived_single_linear_pred_m": 0.00026538158017803726,
+            "probe_actual_m": 0.0005753769655711949,
+            "probe_directional_pred_m": 0.0006386881479637261
+          },
+          {
+            "token": 8,
+            "distance_m": 10.307745933532715,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 10.307745933532715,
+            "sensitivity_xy_m_per_ae": 1.456501002491704,
+            "sensitivity_scaled_state_per_ae": 29.715605909063857,
+            "archived_single_linear_pred_m": 0.009952743752849512,
+            "probe_actual_m": 0.028696589171886444,
+            "probe_directional_pred_m": 0.030971015384001637
+          },
+          {
+            "token": 9,
+            "distance_m": 12.059682846069336,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 10.970599174499512,
+            "sensitivity_xy_m_per_ae": 0.217670322245001,
+            "sensitivity_scaled_state_per_ae": 6.601345673996795,
+            "archived_single_linear_pred_m": 0.001360309971054711,
+            "probe_actual_m": 0.003012852044776082,
+            "probe_directional_pred_m": 0.003074068275577961
+          },
+          {
+            "token": 10,
+            "distance_m": 19.292631149291992,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 19.292631149291992,
+            "sensitivity_xy_m_per_ae": 0.22449214141035392,
+            "sensitivity_scaled_state_per_ae": 5.154173674027218,
+            "archived_single_linear_pred_m": 0.0015319688207781701,
+            "probe_actual_m": 0.004688206594437361,
+            "probe_directional_pred_m": 0.005007224894792344
+          },
+          {
+            "token": 14,
+            "distance_m": 39.67506408691406,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 35.01735305786133,
+            "sensitivity_xy_m_per_ae": 0.017391394898378668,
+            "sensitivity_scaled_state_per_ae": 0.35400274392667075,
+            "archived_single_linear_pred_m": 0.00011322093503172654,
+            "probe_actual_m": 0.0003265203267801553,
+            "probe_directional_pred_m": 0.0003614121422761678
+          },
+          {
+            "token": 15,
+            "distance_m": 46.44200134277344,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 42.551395416259766,
+            "sensitivity_xy_m_per_ae": 0.016141346546733427,
+            "sensitivity_scaled_state_per_ae": 0.3252269190251345,
+            "archived_single_linear_pred_m": 0.00010925943414671376,
+            "probe_actual_m": 0.00031196229974739254,
+            "probe_directional_pred_m": 0.0003282462827926728
+          }
+        ],
+        "spearman": 0.9930069930069931,
+        "probe_actual_top_token": 2,
+        "sensitivity_top_token": 2,
+        "nearest_token": 5,
+        "random_expected_hit": 0.08333333333333333,
+        "actual_top_motion_m": 0.031519826501607895,
+        "largest_single_linear_token": 2
+      },
+      "non_target_max_xy_jacobian": 1.6668446320030328,
+      "finite_difference": [
+        {
+          "h": 0.001,
+          "relative_errors": [
+            0.00588849972563673,
+            0.01014366593634426,
+            0.0021472121697098906,
+            0.0046596579537468,
+            0.001381768488020122,
+            0.0007660228731076197,
+            0.0014264845419446246,
+            0.009834591782687177
+          ],
+          "max_relative_error": 0.01014366593634426,
+          "background_max_relative_error": 0.06567590495283701,
+          "max_component_abs_m_per_ae": 0.22447341976762658
+        },
+        {
+          "h": 0.005,
+          "relative_errors": [
+            0.011530884887729251,
+            0.01324406839850911,
+            0.008070540212864111,
+            0.011012600459314301,
+            0.002614024281998654,
+            0.001164127911259484,
+            0.0046842339150618495,
+            0.012257415443941305
+          ],
+          "max_relative_error": 0.01324406839850911,
+          "background_max_relative_error": 0.019507222955687072,
+          "max_component_abs_m_per_ae": 0.2784494787275875
+        },
+        {
+          "h": 0.02,
+          "relative_errors": [
+            0.012919780223666123,
+            0.01348425636516058,
+            0.010249821029562843,
+            0.01253668383828575,
+            0.00418967481612036,
+            0.0029672622731752715,
+            0.0058676859916853286,
+            0.010947400910592401
+          ],
+          "max_relative_error": 0.01348425636516058,
+          "background_max_relative_error": 0.0325254608775929,
+          "max_component_abs_m_per_ae": 0.24987548885942346
+        },
+        {
+          "h": 0.08,
+          "relative_errors": [
+            0.0610948877711079,
+            0.23964312919564754,
+            0.0099077103372515,
+            0.02637963413117175,
+            0.0038476043223236995,
+            0.005437588181085607,
+            0.009020759781439886,
+            0.28313809551490693
+          ],
+          "max_relative_error": 0.28313809551490693,
+          "background_max_relative_error": 0.3715393628418534,
+          "max_component_abs_m_per_ae": 6.505848351103076
+        },
+        {
+          "h": 0.16,
+          "relative_errors": [
+            0.20335865501997147,
+            0.41050105439672124,
+            0.010749244554584873,
+            0.16143709070400578,
+            0.002307935515255938,
+            0.005229510534254729,
+            0.01180868570385132,
+            0.47652400898379893
+          ],
+          "max_relative_error": 0.47652400898379893,
+          "background_max_relative_error": 0.6756965319549972,
+          "max_component_abs_m_per_ae": 10.93271392880083
+        }
+      ],
+      "seconds": 3.5719673999701627
+    },
+    {
+      "scene": "0_47",
+      "target_token": 6,
+      "all_agents": 9,
+      "vehicle_count": 9,
+      "finite_jacobian": true,
+      "effects": {
+        "vehicles": [
+          {
+            "token": 0,
+            "distance_m": 26.464094161987305,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 26.464094161987305,
+            "sensitivity_xy_m_per_ae": 0.0007683272397017814,
+            "sensitivity_scaled_state_per_ae": 0.018439916470267593,
+            "archived_single_linear_pred_m": 7.332452300258747e-06,
+            "probe_actual_m": 7.767668648739345e-06,
+            "probe_directional_pred_m": 8.270301527705033e-06
+          },
+          {
+            "token": 1,
+            "distance_m": 38.13746643066406,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 38.13746643066406,
+            "sensitivity_xy_m_per_ae": 0.004200058183355937,
+            "sensitivity_scaled_state_per_ae": 0.1068606119060551,
+            "archived_single_linear_pred_m": 5.218841341344527e-05,
+            "probe_actual_m": 9.636188769945875e-05,
+            "probe_directional_pred_m": 9.408689731941138e-05
+          },
+          {
+            "token": 2,
+            "distance_m": 41.99311065673828,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 41.99311065673828,
+            "sensitivity_xy_m_per_ae": 0.0023365885683998625,
+            "sensitivity_scaled_state_per_ae": 0.04910706666394276,
+            "archived_single_linear_pred_m": 3.9472297328931466e-05,
+            "probe_actual_m": 8.038348460104316e-05,
+            "probe_directional_pred_m": 7.632460263508154e-05
+          },
+          {
+            "token": 3,
+            "distance_m": 36.810302734375,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 36.810302734375,
+            "sensitivity_xy_m_per_ae": 0.005330523700714977,
+            "sensitivity_scaled_state_per_ae": 0.1832364930798229,
+            "archived_single_linear_pred_m": 6.983526587431558e-05,
+            "probe_actual_m": 9.706366836326197e-05,
+            "probe_directional_pred_m": 9.78991076827394e-05
+          },
+          {
+            "token": 4,
+            "distance_m": 22.037141799926758,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 22.037141799926758,
+            "sensitivity_xy_m_per_ae": 0.006614444904622742,
+            "sensitivity_scaled_state_per_ae": 0.2582496886623784,
+            "archived_single_linear_pred_m": 8.125535153056073e-05,
+            "probe_actual_m": 0.00026398320915177464,
+            "probe_directional_pred_m": 0.0002555757423005206
+          },
+          {
+            "token": 5,
+            "distance_m": 32.99076843261719,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 32.99076843261719,
+            "sensitivity_xy_m_per_ae": 0.009849827996956934,
+            "sensitivity_scaled_state_per_ae": 0.27375172776341045,
+            "archived_single_linear_pred_m": 4.5446427057261345e-05,
+            "probe_actual_m": 0.00017319907783530653,
+            "probe_directional_pred_m": 0.00017061703036105205
+          },
+          {
+            "token": 7,
+            "distance_m": 12.60774040222168,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 12.60774040222168,
+            "sensitivity_xy_m_per_ae": 0.004082688630748301,
+            "sensitivity_scaled_state_per_ae": 0.08224052828976111,
+            "archived_single_linear_pred_m": 4.490109013120621e-05,
+            "probe_actual_m": 6.892895180499181e-05,
+            "probe_directional_pred_m": 7.315519241516781e-05
+          },
+          {
+            "token": 8,
+            "distance_m": 14.068838119506836,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 14.068838119506836,
+            "sensitivity_xy_m_per_ae": 0.008103997958593847,
+            "sensitivity_scaled_state_per_ae": 0.16272653084953861,
+            "archived_single_linear_pred_m": 0.00010569370773422574,
+            "probe_actual_m": 0.00021257312619127333,
+            "probe_directional_pred_m": 0.0002183920791515755
+          }
+        ],
+        "spearman": 0.880952380952381,
+        "probe_actual_top_token": 4,
+        "sensitivity_top_token": 5,
+        "nearest_token": 7,
+        "random_expected_hit": 0.125,
+        "actual_top_motion_m": 0.00026398320915177464,
+        "largest_single_linear_token": 8
+      },
+      "non_target_max_xy_jacobian": 0.009849827996956934,
+      "finite_difference": [
+        {
+          "h": 0.001,
+          "relative_errors": [
+            0.0009657927634756765,
+            0.0011990078817417133,
+            0.0007740981489504437,
+            0.002100870825671029,
+            0.0005021763868765851,
+            0.0012808417473974744,
+            0.000582313677208693,
+            0.001873241067600805
+          ],
+          "max_relative_error": 0.002100870825671029,
+          "background_max_relative_error": 2.6456970373597817,
+          "max_component_abs_m_per_ae": 0.004731144113903907
+        },
+        {
+          "h": 0.005,
+          "relative_errors": [
+            0.0024123902213781328,
+            0.0002262293681410724,
+            0.0005039183067859492,
+            0.0004981788178122054,
+            0.002297516904348134,
+            0.0004134099844791228,
+            0.00013360778477465894,
+            0.004774903818525082
+          ],
+          "max_relative_error": 0.004774903818525082,
+          "background_max_relative_error": 0.5158775053180231,
+          "max_component_abs_m_per_ae": 0.022574266863419012
+        },
+        {
+          "h": 0.02,
+          "relative_errors": [
+            0.0033655065953548022,
+            0.01263884226225106,
+            0.0032061202126529584,
+            0.003603253792804244,
+            0.0057140578920213585,
+            0.00339243179580622,
+            0.0015416752381397657,
+            0.02787899520648769
+          ],
+          "max_relative_error": 0.02787899520648769,
+          "background_max_relative_error": 0.158797763629509,
+          "max_component_abs_m_per_ae": 0.08321347442213511
+        },
+        {
+          "h": 0.08,
+          "relative_errors": [
+            0.026833127197692732,
+            0.018846567721157184,
+            0.013211223375084763,
+            0.03246204290071717,
+            0.03257807412325637,
+            0.004540777008516417,
+            0.029611343727957713,
+            0.06434767941527246
+          ],
+          "max_relative_error": 0.06434767941527246,
+          "background_max_relative_error": 0.07794540052490286,
+          "max_component_abs_m_per_ae": 0.28709786324569997
+        },
+        {
+          "h": 0.16,
+          "relative_errors": [
+            0.038800805516205406,
+            0.03328163471701766,
+            0.014657697560078247,
+            0.036473886685405986,
+            0.03238024839375435,
+            0.013733917807952713,
+            0.012209462174037667,
+            0.06097932324569643
+          ],
+          "max_relative_error": 0.06097932324569643,
+          "background_max_relative_error": 0.11768328677094965,
+          "max_component_abs_m_per_ae": 0.3475942989589109
+        }
+      ],
+      "seconds": 2.8429055999731645
+    },
+    {
+      "scene": "3_87",
+      "target_token": 7,
+      "all_agents": 10,
+      "vehicle_count": 10,
+      "finite_jacobian": true,
+      "effects": {
+        "vehicles": [
+          {
+            "token": 0,
+            "distance_m": 18.003637313842773,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 11.273330688476562,
+            "sensitivity_xy_m_per_ae": 0.002121263545148109,
+            "sensitivity_scaled_state_per_ae": 0.6869466607303727,
+            "archived_single_linear_pred_m": 0.00013160842449243932,
+            "probe_actual_m": 3.928251680918038e-05,
+            "probe_directional_pred_m": 5.033130953490615e-05
+          },
+          {
+            "token": 1,
+            "distance_m": 41.14868927001953,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 34.79790115356445,
+            "sensitivity_xy_m_per_ae": 0.024844424192814366,
+            "sensitivity_scaled_state_per_ae": 2.2151561707398693,
+            "archived_single_linear_pred_m": 0.0013834350913422447,
+            "probe_actual_m": 0.0005530375638045371,
+            "probe_directional_pred_m": 0.0006375676690844526
+          },
+          {
+            "token": 2,
+            "distance_m": 38.00872039794922,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 13.075286865234375,
+            "sensitivity_xy_m_per_ae": 0.0740242540336465,
+            "sensitivity_scaled_state_per_ae": 3.222669465711994,
+            "archived_single_linear_pred_m": 0.0054161091245093825,
+            "probe_actual_m": 0.002588229952380061,
+            "probe_directional_pred_m": 0.002646063702066458
+          },
+          {
+            "token": 3,
+            "distance_m": 28.214189529418945,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 24.544347763061523,
+            "sensitivity_xy_m_per_ae": 0.0412644485786171,
+            "sensitivity_scaled_state_per_ae": 4.440867952009616,
+            "archived_single_linear_pred_m": 0.00263651866129653,
+            "probe_actual_m": 0.0010852027917280793,
+            "probe_directional_pred_m": 0.0012811154798727784
+          },
+          {
+            "token": 4,
+            "distance_m": 28.275787353515625,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 21.387590408325195,
+            "sensitivity_xy_m_per_ae": 0.01974043777576859,
+            "sensitivity_scaled_state_per_ae": 1.9282322573360922,
+            "archived_single_linear_pred_m": 0.001292194784963732,
+            "probe_actual_m": 0.0005971144419163465,
+            "probe_directional_pred_m": 0.0006522778668310136
+          },
+          {
+            "token": 5,
+            "distance_m": 13.074850082397461,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.7332668900489807,
+            "closest_distance_m": 7.902667999267578,
+            "sensitivity_xy_m_per_ae": 0.039244390725329925,
+            "sensitivity_scaled_state_per_ae": 1.8966759880327035,
+            "archived_single_linear_pred_m": 0.0027327908975786283,
+            "probe_actual_m": 0.0011773662408813834,
+            "probe_directional_pred_m": 0.0012102666326122156
+          },
+          {
+            "token": 6,
+            "distance_m": 10.615120887756348,
+            "pre_edit_traffic": false,
+            "closest_time_s": 3.0,
+            "closest_distance_m": 9.659101486206055,
+            "sensitivity_xy_m_per_ae": 0.19508438829431352,
+            "sensitivity_scaled_state_per_ae": 10.588711525974595,
+            "archived_single_linear_pred_m": 0.012479557205022534,
+            "probe_actual_m": 0.003475500037893653,
+            "probe_directional_pred_m": 0.0068569576966610426
+          },
+          {
+            "token": 8,
+            "distance_m": 4.715837001800537,
+            "pre_edit_traffic": true,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 4.715837001800537,
+            "sensitivity_xy_m_per_ae": 0.07573416962446093,
+            "sensitivity_scaled_state_per_ae": 4.5367527455222305,
+            "archived_single_linear_pred_m": 0.003956856936194936,
+            "probe_actual_m": 0.0015794932842254639,
+            "probe_directional_pred_m": 0.0022225158378443135
+          },
+          {
+            "token": 9,
+            "distance_m": 13.951664924621582,
+            "pre_edit_traffic": false,
+            "closest_time_s": 0.0,
+            "closest_distance_m": 13.951664924621582,
+            "sensitivity_xy_m_per_ae": 0.16784390050716083,
+            "sensitivity_scaled_state_per_ae": 4.8589512718964265,
+            "archived_single_linear_pred_m": 0.010631485813497593,
+            "probe_actual_m": 0.004495132248848677,
+            "probe_directional_pred_m": 0.004524307036402216
+          }
+        ],
+        "spearman": 0.9333333333333332,
+        "probe_actual_top_token": 9,
+        "sensitivity_top_token": 6,
+        "nearest_token": 8,
+        "random_expected_hit": 0.1111111111111111,
+        "actual_top_motion_m": 0.004495132248848677,
+        "largest_single_linear_token": 6
+      },
+      "non_target_max_xy_jacobian": 0.19508438829431352,
+      "finite_difference": [
+        {
+          "h": 0.001,
+          "relative_errors": [
+            0.0008132168565949179,
+            0.001012624255360307,
+            0.03132467988685412,
+            0.0005972814132320959,
+            0.002975896376484706,
+            0.0030368544833775913,
+            0.0006924704397576689,
+            0.0009370909316060727
+          ],
+          "max_relative_error": 0.03132467988685412,
+          "background_max_relative_error": 0.12839724924197105,
+          "max_component_abs_m_per_ae": 0.005449472740452377
+        },
+        {
+          "h": 0.005,
+          "relative_errors": [
+            0.025805185009696474,
+            0.007933777835609909,
+            0.005417889307786342,
+            0.002045996513343712,
+            0.14292639578915445,
+            0.030971970614015288,
+            0.0006366596727544242,
+            0.022583958652976126
+          ],
+          "max_relative_error": 0.14292639578915445,
+          "background_max_relative_error": 0.16168115551702433,
+          "max_component_abs_m_per_ae": 0.2626314748080183
+        },
+        {
+          "h": 0.02,
+          "relative_errors": [
+            0.025880395404162218,
+            0.021701072124035183,
+            0.0014549719566260904,
+            0.002815883958726306,
+            0.16372495940082774,
+            0.05759838620383588,
+            0.007193998183840846,
+            0.03123403841355203
+          ],
+          "max_relative_error": 0.16372495940082774,
+          "background_max_relative_error": 0.31311317621580803,
+          "max_component_abs_m_per_ae": 0.25183707363919505
+        },
+        {
+          "h": 0.08,
+          "relative_errors": [
+            0.06995662007198797,
+            0.014272151963027592,
+            0.04420925714917213,
+            0.00667860209910733,
+            0.3810735725332389,
+            0.03571536659915594,
+            0.0075307053141173775,
+            0.05903322395451374
+          ],
+          "max_relative_error": 0.3810735725332389,
+          "background_max_relative_error": 0.5208887681668587,
+          "max_component_abs_m_per_ae": 0.6534413706509661
+        },
+        {
+          "h": 0.16,
+          "relative_errors": [
+            0.32223035534332706,
+            0.03626573770438302,
+            0.06802878117158269,
+            0.013117067003566732,
+            1.5569675872511686,
+            0.10957381655190641,
+            0.01775666723140095,
+            0.15998201290917938
+          ],
+          "max_relative_error": 1.5569675872511686,
+          "background_max_relative_error": 2.254634539757499,
+          "max_component_abs_m_per_ae": 3.31421750895663
+        }
+      ],
+      "seconds": 2.894440800009761
+    }
+  ],
+  "elapsed_seconds": 14.354984299978241,
+  "peak_allocated_mib": 189.6015625,
+  "peak_reserved_mib": 230.0,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.2.0+cu121",
+  "confirmation": false,
+  "gate": "NO-GO"
+}

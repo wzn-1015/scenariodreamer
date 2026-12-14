@@ -1,0 +1,360 @@
+dataset_name:
+  name: waymo
+ae:
+  dataset:
+    dataset_path: D:/scenario-dreamer/scenario_dreamer_waymo
+    max_num_agents: 30
+    max_num_lanes: 100
+    upsample_lane_num_points: 1000
+    remove_offroad_agents: true
+    offroad_threshold: 1.5
+    fov: 64
+    num_points_per_lane: 20
+    num_agent_types: 3
+    num_lane_types: 0
+    num_lane_connection_types: 6
+    num_map_ids: 2
+    min_speed: 0
+    max_speed: 114.088
+    min_length: -0.098
+    max_length: 22.929
+    min_width: 0.096
+    max_width: 12.527
+    min_lane_x: -32
+    max_lane_x: 32
+    min_lane_y: -32
+    max_lane_y: 32
+    preprocess: true
+    preprocess_dir: D:/scenario-dreamer/scenario_dreamer_ae_preprocess_waymo
+    generate_only_vehicles: false
+    remove_left_right_connections: false
+  train:
+    seed: 0
+    save_dir: D:/scenario-dreamer/checkpoints/
+    run_name: scenario_dreamer_autoencoder_waymo
+    wandb_project: scenario-dreamer
+    wandb_entity: null
+    track: false
+    accelerator: auto
+    devices: 1
+    precision: 32-true
+    check_val_every_n_epoch: 1
+    limit_train_batches: 1.0
+    limit_val_batches: 1.0
+    num_samples_to_visualize: 10
+    viz_dir: D:/scenario-dreamer/viz_val_scenario_dreamer_autoencoder_waymo
+    max_steps: 350000
+    warmup_steps: 1000
+    lr_schedule: linear
+    lr: 0.0001
+    beta_1: 0.9
+    beta_2: 0.999
+    epsilon: 1.0e-07
+    weight_decay: 0.0001
+    gradient_clip_val: 10.0
+    loss_type: l2
+    lane_weight: 10
+    lane_conn_weight: 0.1
+  eval:
+    seed: 0
+    save_dir: D:/scenario-dreamer/checkpoints/
+    run_name: scenario_dreamer_autoencoder_waymo
+    num_samples_to_visualize: 50
+    visualize_lane_graph: false
+    viz_dir: D:/scenario-dreamer/viz_eval_scenario_dreamer_autoencoder_waymo
+    cache_latents:
+      enable_caching: false
+      split_name: train
+      latent_dir: D:/scenario-dreamer/scenario_dreamer_autoencoder_latents_waymo
+      nocturne_train_filenames_path: D:/scenario-dreamer/metadata/nocturne_train_filenames.pkl
+      nocturne_val_filenames_path: D:/scenario-dreamer/metadata/nocturne_val_filenames.pkl
+  model:
+    hidden_dim: 512
+    num_encoder_blocks: 2
+    num_decoder_blocks: 2
+    lane_attr: 2
+    num_heads: 4
+    dropout: 0
+    dim_f: 2048
+    state_dim: 7
+    num_agent_types: 3
+    lane_conn_attr: 6
+    num_lane_types: 0
+    agent_hidden_dim: 256
+    agent_num_heads: 4
+    agent_dim_f: 1024
+    lane_conn_hidden_dim: 64
+    lane_latent_dim: 24
+    agent_latent_dim: 8
+    kl_weight: 0.01
+    lane_weight: 10
+    lane_conn_weight: 10
+    cond_dis_weight: 0.1
+    num_points_per_lane: 20
+    max_num_lanes: 100
+  datamodule:
+    train_batch_size: 128
+    val_batch_size: 128
+    num_workers: 6
+    pin_memory: true
+    persistent_workers: true
+    _target_: datamodules.waymo.waymo_datamodule_autoencoder.WaymoDataModuleAutoEncoder
+    dataset_cfg: null
+  dataset_name: waymo
+ldm:
+  dataset:
+    dataset_path: D:/scenario-dreamer/scenario_dreamer_autoencoder_latents_waymo
+    max_num_agents: 30
+    max_num_lanes: 100
+    upsample_lane_num_points: 1000
+    remove_offroad_agents: true
+    offroad_threshold: 1.5
+    fov: 64
+    num_points_per_lane: 20
+    num_agent_types: 3
+    num_lane_types: 0
+    num_lane_connection_types: 6
+    num_map_ids: 2
+    min_speed: 0
+    max_speed: 114.088
+    min_length: -0.098
+    max_length: 22.929
+    min_width: 0.096
+    max_width: 12.527
+    min_lane_x: -32
+    max_lane_x: 32
+    min_lane_y: -32
+    max_lane_y: 32
+    latent_stats_dir: D:/scenario-dreamer/metadata/latent_stats
+    latent_stats_path: D:/scenario-dreamer/metadata/latent_stats/scenario_dreamer_autoencoder_waymo.pkl
+    agent_latents_mean: 0.0138
+    agent_latents_std: 1.0088
+    lane_latents_mean: 0.0123
+    lane_latents_std: 1.0487
+  train:
+    seed: 0
+    save_dir: D:/scenario-dreamer/checkpoints/
+    run_name: scenario_dreamer_ldm_base_waymo
+    wandb_project: scenario-dreamer
+    wandb_entity: null
+    track: false
+    accelerator: auto
+    devices: 4
+    precision: 32-true
+    check_val_every_n_epoch: 2
+    limit_train_batches: 1.0
+    limit_val_batches: 1.0
+    num_samples_to_visualize: 10
+    viz_dir: D:/scenario-dreamer/viz_val_scenario_dreamer_ldm_base_waymo
+    max_steps: 165000
+    warmup_steps: 500
+    lr_schedule: constant
+    lr: 0.0001
+    beta_1: 0.9
+    beta_2: 0.999
+    epsilon: 1.0e-07
+    weight_decay: 1.0e-05
+    gradient_clip_val: 10.0
+    loss_type: l2
+    lane_weight: 10
+    lane_conn_weight: 0.1
+    save_top_k: 0
+    ema_decay: 0.9999
+    guidance_scale: 4.0
+    num_batches_compute_stats: 250
+    batch_size_compute_stats: 1024
+  eval:
+    seed: 0
+    save_dir: D:/scenario-dreamer/checkpoints/
+    run_name: scenario_dreamer_ldm_base_waymo
+    mode: initial_scene
+    num_samples: 100
+    init_prob_matrix_path: D:/scenario-dreamer/metadata/initial_prob_matrix_waymo.pt
+    inpainting_prob_matrix_path: D:/scenario-dreamer/metadata/inpainting_prob_matrix_waymo.pt
+    batch_size: 32
+    visualize: false
+    viz_dir: D:/scenario-dreamer/viz_gen_samples_scenario_dreamer_ldm_base_waymo
+    cache_samples: false
+    conditioning_path: null
+    sim_envs:
+      num_inpainting_candidates: 8
+      overhead_factor: 5
+      route_length: 500
+      nocturne_compatible_only: true
+    metrics:
+      samples_path: D:/scenario-dreamer/checkpoints/scenario_dreamer_ldm_base_waymo/initial_scene_samples
+      metrics_save_path: D:/scenario-dreamer/checkpoints/scenario_dreamer_ldm_base_waymo
+      eval_set: D:/scenario-dreamer/metadata/waymo_eval_set.pkl
+      gt_test_dir: D:/scenario-dreamer/scenario_dreamer_ae_preprocess_waymo/test
+  model:
+    autoencoder_run_name: scenario_dreamer_autoencoder_waymo
+    autoencoder_path: D:/scenario-dreamer/checkpoints/scenario_dreamer_autoencoder_waymo/last.ckpt
+    hidden_dim: 2048
+    num_heads: 16
+    agent_hidden_dim: 512
+    agent_num_heads: 8
+    num_factorized_dit_blocks: 2
+    lane_latent_dim: 24
+    agent_latent_dim: 8
+    dropout: 0
+    label_dropout: 0.1
+    num_l2l_blocks: 3
+    n_diffusion_timesteps: 100
+    lane_sampling_temperature: 0.75
+    diffusion_clip: 5
+  datamodule:
+    train_batch_size: 256
+    val_batch_size: 256
+    num_workers: 6
+    pin_memory: true
+    persistent_workers: true
+    _target_: datamodules.waymo.waymo_datamodule_ldm.WaymoDataModuleLDM
+    dataset_cfg: null
+  dataset_name: waymo
+ctrl_sim:
+  dataset:
+    preprocess: true
+    preprocess_dir: D:/scenario-dreamer/scenario_dreamer_ctrl_sim_preprocess
+    dataset_path: D:/scenario-dreamer/scenario_dreamer_waymo
+    train_context_length: 32
+    max_num_lanes: 100
+    max_num_agents: 24
+    lane_fov: 300
+    fov: 80
+    num_points_per_lane: 50
+    upsample_lane_num_points: 1000
+    simulation_hz: 10
+    value_fn_horizon: 20
+    offroad_threshold: 2.5
+    moving_threshold: 0
+    normalize_to_random_timestep: true
+    rew_multiplier: 10
+    max_veh_ego_distance: 10
+    min_rtg_veh: -10
+    max_rtg_veh: 0
+    rtg_discretization: 350
+    create_gpudrive_dataset: false
+    gpudrive_training_set_dir: D:/scenario-dreamer/simulation_environment_datasets/gpudrive_training_set_pickles
+    gpudrive_evaluation_set_dir: D:/scenario-dreamer/simulation_environment_datasets/waymo_sim_test_pickles
+    collect_state_transitions: false
+    k_disks_vocab_path: D:/scenario-dreamer/metadata/k_disks_vocab_384_10Hz_seed42.pkl
+    vocab_size: 384
+    k_disks_eps: 0.035
+    tokenize_with_nucleus_sampling: true
+    tokenization_temperature: 0.008
+    tokenization_nucleus: 0.95
+  train:
+    seed: 0
+    save_dir: D:/scenario-dreamer/checkpoints/
+    run_name: ctrl_sim_waymo
+    wandb_project: scenario-dreamer
+    wandb_entity: null
+    track: false
+    accelerator: auto
+    devices: 4
+    precision: 32-true
+    check_val_every_n_epoch: 1
+    limit_train_batches: 1.0
+    limit_val_batches: 1.0
+    num_samples_to_visualize: null
+    viz_dir: null
+    max_steps: 1000000
+    warmup_steps: 500
+    lr_schedule: null
+    lr: 0.0005
+    beta_1: 0.9
+    beta_2: 0.999
+    epsilon: 1.0e-07
+    weight_decay: 0.0001
+    gradient_clip_val: 10.0
+    loss_type: l2
+    lane_weight: 10
+    lane_conn_weight: 0.1
+  model:
+    hidden_dim: 256
+    map_attr: 3
+    num_road_types: 1
+    num_heads: 8
+    num_reward_components: 1
+    dim_feedforward: 1024
+    dropout: 0
+    state_dim: 13
+    predict_rtg: true
+    num_transformer_encoder_layers: 2
+    num_decoder_layers: 4
+    loss_action_coef: 1.0
+    encode_initial_state: true
+    trajeglish: false
+    ctrl_sim: true
+    il: false
+  datamodule:
+    train_batch_size: 16
+    val_batch_size: 16
+    num_workers: 6
+    pin_memory: true
+    persistent_workers: true
+    _target_: datamodules.waymo.waymo_datamodule_ctrl_sim.WaymoDataModuleCtRLSim
+    dataset_cfg: null
+sim:
+  seed: 0
+  mode: scenario_dreamer
+  dataset_path: D:/scenario-dreamer/metadata/simulation_environment_datasets/scenario_dreamer_waymo_200m_pickles
+  json_path: D:/scenario-dreamer/metadata/simulation_environment_datasets/scenario_dreamer_waymo_200m_jsons
+  policy: idm
+  rl_model_path: D:/scenario-dreamer/metadata/gpudrive_checkpoint
+  rl_model_name: pretrained
+  polyline_reduction_threshold: 0.1
+  visualize: false
+  lightweight: false
+  movie_path: D:/scenario-dreamer/movies
+  verbose: true
+  steps: 400
+  dt: 0.1
+  simulate_vehicles_only: false
+  agent_scale: 1.0
+  behaviour_model:
+    run_name: ctrl_sim_waymo_1M_steps
+    model_path: D:/scenario-dreamer/checkpoints/ctrl_sim_waymo_1M_steps/last.ckpt
+    tilt: 10
+    action_temperature: 1.0
+    use_rtg: true
+    predict_rtgs: true
+    compute_metrics: false
+scratch_root: D:/scenario-dreamer
+dataset_root: D:/scenario-dreamer
+project_root: D:/scenario-dreamer
+waymo_data_folder: D:/scenario-dreamer/waymo_open_dataset_motion_v_1_1_0
+waymo_train_folder: D:/scenario-dreamer/waymo_open_dataset_motion_v_1_1_0/training
+waymo_val_folder: D:/scenario-dreamer/waymo_open_dataset_motion_v_1_1_0/validation
+waymo_test_folder: D:/scenario-dreamer/waymo_open_dataset_motion_v_1_1_0/testing
+generate_waymo_dataset:
+  output_data_folder_train: D:/scenario-dreamer/scenario_dreamer_waymo/train
+  output_data_folder_val: D:/scenario-dreamer/scenario_dreamer_waymo/val
+  output_data_folder_test: D:/scenario-dreamer/scenario_dreamer_waymo/test
+  num_workers: 20
+  mode: train
+  chunk_idx: -1
+  chunk_size: 50
+preprocess_waymo:
+  stage: scenario_dreamer
+  num_workers: 10
+  mode: train
+  chunk_idx: -1
+  chunk_size: 50000
+preprocess_nuplan:
+  num_workers: 10
+  mode: train
+  chunk_idx: -1
+  chunk_size: 50000
+postprocess_sim_envs:
+  run_name: scenario_dreamer_ldm_large_waymo
+  pre_path: D:/scenario-dreamer/checkpoints/scenario_dreamer_ldm_large_waymo/complete_sim_envs
+  post_path: D:/scenario-dreamer/simulation_environment_datasets/scenario_dreamer_waymo_200m_pickles
+  route_length: 200
+  max_num_envs: -1
+convert_pickles_to_jsons:
+  directory: scenario_dreamer_waymo_200m
+  path_to_pickles: D:/scenario-dreamer/simulation_environment_datasets/scenario_dreamer_waymo_200m_pickles
+  path_to_jsons: D:/scenario-dreamer/simulation_environment_datasets/scenario_dreamer_waymo_200m_jsons
+  dataset_size: 250
+model_name: ldm

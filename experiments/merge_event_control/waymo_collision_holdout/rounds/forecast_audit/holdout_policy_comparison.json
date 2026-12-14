@@ -1,0 +1,45 @@
+{
+  "baseline": "idm",
+  "treatment": "rl",
+  "results": [
+    {
+      "horizon_s": 0.6,
+      "shared_scenes": 34,
+      "total_scenes": 37,
+      "shards": 27,
+      "baseline_centerline_improvement_m": -0.029881757381133373,
+      "treatment_centerline_improvement_m": -0.40485037633787585,
+      "treatment_minus_baseline_m": -0.3749686189567425,
+      "shard_ci95_m": [
+        -0.7780236198254737,
+        -7.507745099532164e-05
+      ]
+    },
+    {
+      "horizon_s": 1.2,
+      "shared_scenes": 32,
+      "total_scenes": 37,
+      "shards": 25,
+      "baseline_centerline_improvement_m": 1.7338979747684058,
+      "treatment_centerline_improvement_m": 0.9572546774102287,
+      "treatment_minus_baseline_m": -0.776643297358177,
+      "shard_ci95_m": [
+        -1.4122262206430323,
+        -0.21037227994214683
+      ]
+    },
+    {
+      "horizon_s": 2.4,
+      "shared_scenes": 23,
+      "total_scenes": 37,
+      "shards": 20,
+      "baseline_centerline_improvement_m": 3.4005001820018497,
+      "treatment_centerline_improvement_m": 3.475731637304585,
+      "treatment_minus_baseline_m": 0.07523145530273512,
+      "shard_ci95_m": [
+        -1.9712780870272693,
+        2.6627311084359357
+      ]
+    }
+  ]
+}

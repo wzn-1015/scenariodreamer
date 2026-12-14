@@ -1,0 +1,53 @@
+{
+  "G": {
+    "target_event_success": 3,
+    "joint_proxy_success": 3,
+    "non_target_collisions": 0,
+    "road_valid_proxy": 11,
+    "background_kinematic_valid": 12,
+    "trials": 12,
+    "joint_sources": [
+      "interaction:DR_USA_Intersection_GL_037",
+      "interaction:DR_USA_Intersection_GL_048"
+    ],
+    "action_repair": {
+      "inspected": 1702,
+      "invalid": 49,
+      "replaced": 49
+    },
+    "guard_failure_counts": {},
+    "max_accel_mps2": {
+      "background": 11.977853564837073,
+      "target": 11.640392813928937,
+      "ego": 8.000000000000016
+    }
+  },
+  "E": {
+    "target_event_success": 3,
+    "joint_proxy_success": 2,
+    "non_target_collisions": 0,
+    "road_valid_proxy": 12,
+    "background_kinematic_valid": 6,
+    "trials": 12,
+    "joint_sources": [
+      "interaction:DR_USA_Intersection_GL_037",
+      "interaction:DR_USA_Intersection_GL_048"
+    ],
+    "action_repair": {
+      "inspected": 1426,
+      "invalid": 39,
+      "replaced": 39
+    },
+    "guard_failure_counts": {
+      "target_accel": 6,
+      "target_accel_first_frame": 1
+    },
+    "max_accel_mps2": {
+      "background": 11.977853564837073,
+      "target": 19.939803020325034,
+      "ego": 8.000000000000021
+    }
+  },
+  "ranking_eligibility": false,
+  "ranking_executed": false
+}

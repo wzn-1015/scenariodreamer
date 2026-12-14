@@ -1,0 +1,80 @@
+% Input in a LaTeX document with booktabs. Development results only.
+\begin{table*}[t]
+\centering\small
+\caption{Matched closed-loop results on 44 initial states from 17 development windows. Entries are counts.}
+\label{tab:matched}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Policy & Hit & Low TTC & E1 & Other & Kin. & Edge & E1 pass & E1 unk. & Hit pass \\
+\midrule
+Native & 0 & 1 & 0 & 10 & 1 & 1/16 & 0 & 0 & 0 \\
+Motion filter & 0 & 4 & 2 & 9 & 44 & 1/16 & 0 & 1 & 0 \\
+RTG $-10$ + BG & 0 & 4 & 2 & 3 & 44 & 1/16 & 0 & 2 & 0 \\
+Fixed & 1 & 23 & 12 & 15 & 44 & 3/16 & 0 & 8 & 0 \\
+Fixed + BG & 1 & 23 & 12 & 5 & 44 & 3/16 & 0 & 10 & 0 \\
+Extended + BG & 1 & 31 & 16 & 3 & 44 & 1/16 & 1 & 13 & 0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{0.97\textwidth}\footnotesize BG denotes background action adjustment. Hit counts ego contact with the designated lead. Other counts any new overlap outside that pair. Kin. counts motion checks passed. Edge gives violations over measurable runs. An unknown road status cannot establish a valid hit.\end{minipage}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{Selection from four shared candidates per pool across 144 pools in 48 development windows.}
+\label{tab:selection}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Selector & Initial & Dynamic & Ego term. & Lead & E1 & Kin. & Edge \\
+\midrule
+M0 & 22 & 16 & 7 & 11 & 0 & 28 & 5/65 \\
+M1 & 27 & 17 & 3 & 11 & 0 & 25 & 5/62 \\
+M2 & 1 & 16 & 7 & 17 & 0 & 25 & 4/69 \\
+M3 & 1 & 17 & 8 & 13 & 0 & 28 & 4/63 \\
+M4 & 23 & 16 & 6 & 10 & 0 & 31 & 2/63 \\
+M5 & 1 & 16 & 5 & 13 & 0 & 29 & 3/61 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{0.97\textwidth}\footnotesize M0 selects the first sample, M1 a deterministic hash, M2 the largest minimum clearance, M3 prioritizes no initial overlap, M4 minimizes lane encroachment and M5 combines overlap and lane geometry. Dynamic counts any newly overlapping pair. Edge gives violations over measurable runs.\end{minipage}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{Exploratory motion divergence of target vehicles relative to recorded traffic.}
+\label{tab:motion}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Policy & Acc. (local) & Jerk (local) & Acc. (braking) & Jerk (braking) \\
+\midrule
+Native & 0.0176 & 0.0885 & 0.1461 & 0.0309 \\
+Motion filter & 0.0202 & 0.0732 & 0.1618 & 0.0287 \\
+RTG $-10$ + BG & 0.0193 & 0.0727 & 0.1612 & 0.0272 \\
+Fixed & 0.4615 & 0.2584 & 0.3694 & 0.2019 \\
+Fixed + BG & 0.4619 & 0.2529 & 0.3736 & 0.1983 \\
+Extended + BG & 0.5486 & 0.1976 & 0.4988 & 0.1740 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{0.97\textwidth}\footnotesize Base-2 Jensen--Shannon divergence over 0.5-second speed differences and their derivatives. Local matches cover 38 initial states. Braking matches cover 44. Reference tracks can be reused.\end{minipage}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{Paired differences with equal weight per development window.}
+\label{tab:paired}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+Comparison & Difference (pp) & 95\% CI & Holm $p$ \\
+\midrule
+Extended vs. fixed (BG), hit & 0.00 & -- & -- \\
+Extended vs. fixed (BG), E1 & 12.65 & [-9.41, 35.29] & 1.0000 \\
+Extended vs. RTG (BG), E1 & 36.62 & [15.15, 58.09] & 0.0362 \\
+Extended vs. RTG (BG), low TTC & 67.79 & [48.82, 85.29] & 0.0012 \\
+Fixed with vs. without BG, other & -21.47 & [-39.12, -7.35] & 0.1412 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{0.97\textwidth}\footnotesize Differences are first minus second. We resampled 17 windows 4,000 times and used paired sign flips with Holm adjustment within each endpoint. Dashes mark zero discordant observations. Confidence intervals are unadjusted.\end{minipage}
+\end{table*}
+

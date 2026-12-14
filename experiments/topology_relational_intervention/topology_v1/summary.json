@@ -1,0 +1,1176 @@
+{
+  "status": "GO_FOR_GATE_DESIGN",
+  "train_scenes": 448,
+  "train_pairs": 5522,
+  "test_scenes": 64,
+  "supported_test_scenes": 53,
+  "supported_recordings": 53,
+  "test_pairs": 1178,
+  "train_relation_counts": {
+    "lateral_neighbor": 2742,
+    "same_segment": 1295,
+    "other": 1422,
+    "predecessor_or_successor": 63
+  },
+  "test_relation_counts": {
+    "lateral_neighbor": 530,
+    "other": 370,
+    "same_segment": 263,
+    "predecessor_or_successor": 15
+  },
+  "contrasts": {
+    "context": {
+      "gain_nat_per_pair": 0.8105830148563066,
+      "ci95": [
+        0.6734953620013221,
+        0.9254616944896159
+      ],
+      "p": 3.1796787425264483e-13,
+      "holm_p": 6.359357485052897e-13
+    },
+    "placebo": {
+      "gain_nat_per_pair": 0.7981973984145465,
+      "ci95": [
+        0.6572342629192065,
+        0.9256303398465584
+      ],
+      "p": 1.042677055806962e-11,
+      "holm_p": 1.042677055806962e-11
+    },
+    "geometry": {
+      "gain_nat_per_pair": -0.31974781839301547,
+      "ci95": [
+        -0.44814484840331625,
+        -0.21281715386828204
+      ],
+      "p": 7.053979622639872e-11
+    }
+  },
+  "rows": [
+    {
+      "scene": "testing.tfrecord-00026-of-00150_208_0_2.pkl",
+      "pairs": 3,
+      "relations": {
+        "lateral_neighbor": 2,
+        "other": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0
+      },
+      "score": {
+        "context": -2.595830496537687,
+        "topology": -1.8358995005881322,
+        "placebo": -2.432993136738258,
+        "geometry": -1.7146694358096568
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00038-of-00150_0_0_5.pkl",
+      "pairs": 1,
+      "relations": {
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 2,
+        "unassigned_pair": 5
+      },
+      "score": {
+        "context": -2.1120245606555383,
+        "topology": -0.7221527227429335,
+        "placebo": -2.1245660740983405,
+        "geometry": -0.7218604114989977
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00030-of-00150_313_0_10.pkl",
+      "pairs": 34,
+      "relations": {
+        "same_segment": 8,
+        "lateral_neighbor": 16,
+        "other": 8,
+        "predecessor_or_successor": 2
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 14,
+        "out_of_range": 57
+      },
+      "score": {
+        "context": -2.753229424542713,
+        "topology": -1.8358473084255282,
+        "placebo": -2.743355586955255,
+        "geometry": -1.5926783247228768
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00013-of-00150_82_0_6.pkl",
+      "pairs": 59,
+      "relations": {
+        "lateral_neighbor": 43,
+        "same_segment": 13,
+        "predecessor_or_successor": 1,
+        "other": 2
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 9,
+        "out_of_range": 103
+      },
+      "score": {
+        "context": -3.3730737838074023,
+        "topology": -2.7952657492453588,
+        "placebo": -3.3941505875652083,
+        "geometry": -1.9100994391964268
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00036-of-00150_117_0_5.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "insufficient_geometry_or_vehicle_support": 1
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00099-of-00150_183_0_10.pkl",
+      "pairs": 1,
+      "relations": {
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 2
+      },
+      "score": {
+        "context": -5.712567304211934,
+        "topology": -5.063746363735304,
+        "placebo": -5.063746363735304,
+        "geometry": -4.71488402352851
+      }
+    },
+    {
+      "scene": "validation.tfrecord-00023-of-00150_26_0_2.pkl",
+      "pairs": 5,
+      "relations": {
+        "same_segment": 5
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 4,
+        "out_of_range": 6
+      },
+      "score": {
+        "context": -3.975130766602377,
+        "topology": -2.630907029134597,
+        "placebo": -3.914748084742299,
+        "geometry": -2.685302877362767
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00021-of-00150_153_0_6.pkl",
+      "pairs": 4,
+      "relations": {
+        "predecessor_or_successor": 1,
+        "same_segment": 2,
+        "lateral_neighbor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 2,
+        "out_of_range": 9
+      },
+      "score": {
+        "context": -2.4164280826695816,
+        "topology": -1.3580697565551128,
+        "placebo": -2.0863347537095773,
+        "geometry": -1.27067658986211
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00094-of-00150_166_0_7.pkl",
+      "pairs": 3,
+      "relations": {
+        "other": 2,
+        "lateral_neighbor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 7,
+        "out_of_range": 18
+      },
+      "score": {
+        "context": -3.1176719032487554,
+        "topology": -2.15440754591596,
+        "placebo": -3.2654342423155587,
+        "geometry": -2.1130884847382205
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00032-of-00150_57_0_9.pkl",
+      "pairs": 13,
+      "relations": {
+        "lateral_neighbor": 4,
+        "other": 6,
+        "same_segment": 3
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 3,
+        "out_of_range": 20
+      },
+      "score": {
+        "context": -2.811814680136998,
+        "topology": -2.089485149298586,
+        "placebo": -2.7830417508630623,
+        "geometry": -1.7223394519988402
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00117-of-00150_216_0_6.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "insufficient_geometry_or_vehicle_support": 1
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00066-of-00150_93_0_0.pkl",
+      "pairs": 32,
+      "relations": {
+        "lateral_neighbor": 13,
+        "other": 11,
+        "same_segment": 8
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 11,
+        "out_of_range": 23
+      },
+      "score": {
+        "context": -2.9772328415010705,
+        "topology": -2.101865742149135,
+        "placebo": -2.9685280467357718,
+        "geometry": -1.851490203957506
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00085-of-00150_179_0_10.pkl",
+      "pairs": 1,
+      "relations": {
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 2,
+        "out_of_range": 3
+      },
+      "score": {
+        "context": -2.966050822281928,
+        "topology": -1.6108624336113424,
+        "placebo": -3.2166062660476316,
+        "geometry": -1.6257567241874658
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00057-of-00150_272_0_1.pkl",
+      "pairs": 4,
+      "relations": {
+        "lateral_neighbor": 3,
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "out_of_range": 6,
+        "unassigned_pair": 5
+      },
+      "score": {
+        "context": -2.1757337901244673,
+        "topology": -1.3819331909000812,
+        "placebo": -2.1891768041090014,
+        "geometry": -1.2891229974434038
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00083-of-00150_179_0_3.pkl",
+      "pairs": 3,
+      "relations": {
+        "lateral_neighbor": 2,
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 3,
+        "out_of_range": 4
+      },
+      "score": {
+        "context": -2.4565118623601205,
+        "topology": -1.6416587176249784,
+        "placebo": -2.2643926717207035,
+        "geometry": -1.5628968123811573
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00034-of-00150_303_0_3.pkl",
+      "pairs": 33,
+      "relations": {
+        "lateral_neighbor": 19,
+        "same_segment": 8,
+        "other": 6
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 18,
+        "non_codirectional": 23,
+        "out_of_range": 97
+      },
+      "score": {
+        "context": -2.8982880683100953,
+        "topology": -2.010366147634871,
+        "placebo": -2.8827311481486744,
+        "geometry": -1.741332356660876
+      }
+    },
+    {
+      "scene": "validation.tfrecord-00013-of-00150_26_0_66.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 1,
+        "out_of_range": 2
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00063-of-00150_241_0_1.pkl",
+      "pairs": 44,
+      "relations": {
+        "same_segment": 17,
+        "other": 13,
+        "lateral_neighbor": 14
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "non_codirectional": 21,
+        "out_of_range": 55,
+        "unassigned_pair": 16
+      },
+      "score": {
+        "context": -2.620093774973557,
+        "topology": -1.6703100269100062,
+        "placebo": -2.609933508828681,
+        "geometry": -1.5065205776790505
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00005-of-00150_56_0_1.pkl",
+      "pairs": 16,
+      "relations": {
+        "lateral_neighbor": 10,
+        "same_segment": 6
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 29
+      },
+      "score": {
+        "context": -2.5060361713890527,
+        "topology": -1.5796992192837183,
+        "placebo": -2.4782099713967773,
+        "geometry": -1.4238707492565024
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00054-of-00150_142_0_0.pkl",
+      "pairs": 14,
+      "relations": {
+        "lateral_neighbor": 8,
+        "same_segment": 6
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 14
+      },
+      "score": {
+        "context": -2.674905056113404,
+        "topology": -1.6844114165030681,
+        "placebo": -2.670226740035755,
+        "geometry": -1.532882782591965
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00024-of-00150_291_0_10.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "insufficient_geometry_or_vehicle_support": 1
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00001-of-00150_88_0_8.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 1
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00122-of-00150_51_0_9.pkl",
+      "pairs": 3,
+      "relations": {
+        "lateral_neighbor": 2,
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0
+      },
+      "score": {
+        "context": -3.7587739029677487,
+        "topology": -2.9227033158481,
+        "placebo": -3.735430687264943,
+        "geometry": -2.092329939359146
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00124-of-00150_117_0_7.pkl",
+      "pairs": 3,
+      "relations": {
+        "lateral_neighbor": 2,
+        "other": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 5,
+        "non_codirectional": 3,
+        "out_of_range": 4
+      },
+      "score": {
+        "context": -2.5931357160927315,
+        "topology": -1.8300734961264702,
+        "placebo": -2.464225621763189,
+        "geometry": -1.7122620668574953
+      }
+    },
+    {
+      "scene": "validation.tfrecord-00066-of-00150_142_0_34.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "unassigned_vehicles": 2,
+        "unassigned_pair": 3
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00074-of-00150_224_0_10.pkl",
+      "pairs": 15,
+      "relations": {
+        "other": 6,
+        "same_segment": 4,
+        "lateral_neighbor": 5
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 21
+      },
+      "score": {
+        "context": -2.8656261236368454,
+        "topology": -1.8738454393242547,
+        "placebo": -2.8507843332671543,
+        "geometry": -1.789801583936016
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00044-of-00150_42_0_7.pkl",
+      "pairs": 5,
+      "relations": {
+        "lateral_neighbor": 4,
+        "predecessor_or_successor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 5
+      },
+      "score": {
+        "context": -3.3421487614668584,
+        "topology": -3.1434606805751346,
+        "placebo": -3.4925530309748054,
+        "geometry": -2.5379434980916713
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00127-of-00150_247_0_10.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "insufficient_geometry_or_vehicle_support": 1
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00029-of-00150_269_0_4.pkl",
+      "pairs": 1,
+      "relations": {
+        "lateral_neighbor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 3,
+        "out_of_range": 11
+      },
+      "score": {
+        "context": -3.3210588839602875,
+        "topology": -3.0440131142637274,
+        "placebo": -2.9432572431343167,
+        "geometry": -2.561313028785862
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00078-of-00150_75_0_1.pkl",
+      "pairs": 1,
+      "relations": {
+        "lateral_neighbor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0
+      },
+      "score": {
+        "context": -2.16273840126505,
+        "topology": -1.7679952032614175,
+        "placebo": -1.8719664587438891,
+        "geometry": -1.7042054653860872
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00058-of-00150_317_0_4.pkl",
+      "pairs": 2,
+      "relations": {
+        "same_segment": 2
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 1
+      },
+      "score": {
+        "context": -3.6879552407411182,
+        "topology": -2.478099092067671,
+        "placebo": -4.04399291759427,
+        "geometry": -2.357997042562468
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00041-of-00150_154_0_5.pkl",
+      "pairs": 1,
+      "relations": {
+        "predecessor_or_successor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 2
+      },
+      "score": {
+        "context": -4.31167414367089,
+        "topology": -2.3478666801954375,
+        "placebo": -3.839760102100118,
+        "geometry": -2.982147431340099
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00067-of-00150_11_0_4.pkl",
+      "pairs": 3,
+      "relations": {
+        "other": 2,
+        "lateral_neighbor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 6,
+        "out_of_range": 19
+      },
+      "score": {
+        "context": -2.5628106065295273,
+        "topology": -2.511006707922588,
+        "placebo": -2.5588001998387506,
+        "geometry": -1.6872024154995569
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00149-of-00150_244_0_7.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "insufficient_geometry_or_vehicle_support": 1
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00040-of-00150_154_0_6.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 1
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00128-of-00150_255_0_6.pkl",
+      "pairs": 19,
+      "relations": {
+        "lateral_neighbor": 10,
+        "same_segment": 9
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 20,
+        "out_of_range": 52
+      },
+      "score": {
+        "context": -3.022852940371467,
+        "topology": -2.107308203890129,
+        "placebo": -2.9979056487505824,
+        "geometry": -1.9950847663486182
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00122-of-00150_131_0_4.pkl",
+      "pairs": 4,
+      "relations": {
+        "lateral_neighbor": 2,
+        "other": 2
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 10,
+        "non_codirectional": 1
+      },
+      "score": {
+        "context": -2.9685944935760817,
+        "topology": -2.19107571907518,
+        "placebo": -2.8802022543627936,
+        "geometry": -1.9373449006037184
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00093-of-00150_223_0_6.pkl",
+      "pairs": 22,
+      "relations": {
+        "lateral_neighbor": 9,
+        "other": 7,
+        "same_segment": 6
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 9,
+        "out_of_range": 74
+      },
+      "score": {
+        "context": -2.80644352089977,
+        "topology": -1.917991027360081,
+        "placebo": -2.7990841524136005,
+        "geometry": -1.5828446758475077
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00046-of-00150_199_0_7.pkl",
+      "pairs": 5,
+      "relations": {
+        "same_segment": 3,
+        "lateral_neighbor": 1,
+        "other": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 5
+      },
+      "score": {
+        "context": -2.669947503468491,
+        "topology": -2.515966103462258,
+        "placebo": -2.6297147354187644,
+        "geometry": -1.0058849913533068
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00087-of-00150_229_0_10.pkl",
+      "pairs": 17,
+      "relations": {
+        "lateral_neighbor": 10,
+        "other": 6,
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 12,
+        "out_of_range": 46,
+        "non_codirectional": 3
+      },
+      "score": {
+        "context": -2.8935164214112614,
+        "topology": -2.1227017862746913,
+        "placebo": -2.9096260230609734,
+        "geometry": -1.8748444469243657
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00130-of-00150_246_0_7.pkl",
+      "pairs": 88,
+      "relations": {
+        "lateral_neighbor": 35,
+        "same_segment": 13,
+        "other": 40
+      },
+      "exclusions": {
+        "unassigned_vehicles": 2,
+        "unassigned_pair": 47,
+        "out_of_range": 157,
+        "non_codirectional": 8
+      },
+      "score": {
+        "context": -3.1624042844218625,
+        "topology": -2.216021290999391,
+        "placebo": -3.217273824854512,
+        "geometry": -2.118570171621931
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00012-of-00150_36_0_9.pkl",
+      "pairs": 7,
+      "relations": {
+        "lateral_neighbor": 4,
+        "same_segment": 2,
+        "other": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "out_of_range": 21,
+        "unassigned_pair": 8
+      },
+      "score": {
+        "context": -2.6385312805279604,
+        "topology": -1.68123328423588,
+        "placebo": -2.6770804838506157,
+        "geometry": -1.2345895198418126
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00007-of-00150_230_0_6.pkl",
+      "pairs": 114,
+      "relations": {
+        "lateral_neighbor": 29,
+        "same_segment": 18,
+        "other": 67
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 131,
+        "non_codirectional": 8
+      },
+      "score": {
+        "context": -3.336701795680391,
+        "topology": -2.3828077220500674,
+        "placebo": -3.3962063951201973,
+        "geometry": -2.258640371287788
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00114-of-00150_135_0_10.pkl",
+      "pairs": 8,
+      "relations": {
+        "lateral_neighbor": 4,
+        "other": 4
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 13
+      },
+      "score": {
+        "context": -2.782397393046418,
+        "topology": -1.8983354430266484,
+        "placebo": -2.7142096114934873,
+        "geometry": -1.7589946689670364
+      }
+    },
+    {
+      "scene": "validation.tfrecord-00098-of-00150_26_0_15.pkl",
+      "pairs": 4,
+      "relations": {
+        "predecessor_or_successor": 1,
+        "same_segment": 3
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 4,
+        "out_of_range": 20
+      },
+      "score": {
+        "context": -2.883640358174043,
+        "topology": -1.7819123386010565,
+        "placebo": -3.2856419228604308,
+        "geometry": -1.105176253436648
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00118-of-00150_288_0_6.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "insufficient_geometry_or_vehicle_support": 1
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00012-of-00150_225_0_0.pkl",
+      "pairs": 10,
+      "relations": {
+        "lateral_neighbor": 3,
+        "other": 6,
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0
+      },
+      "score": {
+        "context": -3.154165025474458,
+        "topology": -2.254246560562321,
+        "placebo": -3.1630903455953456,
+        "geometry": -1.899982490182732
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00085-of-00150_63_0_5.pkl",
+      "pairs": 0,
+      "relations": {},
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 1,
+        "out_of_range": 2
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00025-of-00150_173_0_0.pkl",
+      "pairs": 44,
+      "relations": {
+        "lateral_neighbor": 19,
+        "other": 17,
+        "predecessor_or_successor": 1,
+        "same_segment": 7
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 16,
+        "out_of_range": 150
+      },
+      "score": {
+        "context": -3.0292275330564595,
+        "topology": -2.139755908092568,
+        "placebo": -3.0697634412942354,
+        "geometry": -2.022154398639465
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00002-of-00150_165_0_9.pkl",
+      "pairs": 41,
+      "relations": {
+        "lateral_neighbor": 25,
+        "same_segment": 9,
+        "other": 7
+      },
+      "exclusions": {
+        "unassigned_vehicles": 2,
+        "unassigned_pair": 29,
+        "out_of_range": 49,
+        "non_codirectional": 1
+      },
+      "score": {
+        "context": -2.7175153819477367,
+        "topology": -1.8505111561969645,
+        "placebo": -2.6513835552203147,
+        "geometry": -1.6021263370652745
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00129-of-00150_174_0_6.pkl",
+      "pairs": 1,
+      "relations": {
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "out_of_range": 2,
+        "unassigned_pair": 3
+      },
+      "score": {
+        "context": -3.8551413698905455,
+        "topology": -2.5182501058431255,
+        "placebo": -4.273433491558465,
+        "geometry": -2.524025323629944
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00022-of-00150_72_0_3.pkl",
+      "pairs": 35,
+      "relations": {
+        "lateral_neighbor": 17,
+        "other": 11,
+        "same_segment": 6,
+        "predecessor_or_successor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 3,
+        "unassigned_pair": 48,
+        "non_codirectional": 10,
+        "out_of_range": 60
+      },
+      "score": {
+        "context": -2.85847799846116,
+        "topology": -1.9713039592760522,
+        "placebo": -2.876976687328903,
+        "geometry": -1.7498098695654383
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00140-of-00150_308_0_6.pkl",
+      "pairs": 7,
+      "relations": {
+        "lateral_neighbor": 5,
+        "same_segment": 2
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 8,
+        "out_of_range": 30
+      },
+      "score": {
+        "context": -3.6287801310204926,
+        "topology": -2.812775676708121,
+        "placebo": -3.769193089713311,
+        "geometry": -2.0341532852854263
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00037-of-00150_191_0_2.pkl",
+      "pairs": 36,
+      "relations": {
+        "lateral_neighbor": 5,
+        "same_segment": 11,
+        "other": 20
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "non_codirectional": 8,
+        "unassigned_pair": 12,
+        "out_of_range": 22
+      },
+      "score": {
+        "context": -3.0116554699111564,
+        "topology": -1.9357486401580515,
+        "placebo": -2.9827764858424013,
+        "geometry": -1.774497500875367
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00068-of-00150_27_0_5.pkl",
+      "pairs": 17,
+      "relations": {
+        "lateral_neighbor": 11,
+        "other": 2,
+        "same_segment": 4
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 13,
+        "non_codirectional": 19,
+        "out_of_range": 42
+      },
+      "score": {
+        "context": -2.6505298609843795,
+        "topology": -1.7633470974127645,
+        "placebo": -2.631949480349929,
+        "geometry": -1.547430395507083
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00011-of-00150_213_0_7.pkl",
+      "pairs": 1,
+      "relations": {
+        "other": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 5,
+        "out_of_range": 7,
+        "non_codirectional": 2
+      },
+      "score": {
+        "context": -2.4542482093495024,
+        "topology": -3.9642349457876542,
+        "placebo": -2.4721509765339262,
+        "geometry": -1.6028181116773883
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00047-of-00150_212_0_1.pkl",
+      "pairs": 17,
+      "relations": {
+        "lateral_neighbor": 12,
+        "other": 4,
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 6,
+        "out_of_range": 32
+      },
+      "score": {
+        "context": -3.5739371663495696,
+        "topology": -3.8130413349485908,
+        "placebo": -3.7761006203318543,
+        "geometry": -2.676785703687116
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00105-of-00150_167_0_2.pkl",
+      "pairs": 125,
+      "relations": {
+        "lateral_neighbor": 49,
+        "other": 53,
+        "same_segment": 22,
+        "predecessor_or_successor": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 16,
+        "out_of_range": 159
+      },
+      "score": {
+        "context": -2.92744415373251,
+        "topology": -1.949947848772427,
+        "placebo": -2.933261099150612,
+        "geometry": -1.836948543591559
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00013-of-00150_285_0_9.pkl",
+      "pairs": 28,
+      "relations": {
+        "lateral_neighbor": 10,
+        "other": 13,
+        "same_segment": 5
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 8
+      },
+      "score": {
+        "context": -3.2862211162649504,
+        "topology": -2.483517826427481,
+        "placebo": -3.3923791237769776,
+        "geometry": -2.111476401341858
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00110-of-00150_233_0_8.pkl",
+      "pairs": 83,
+      "relations": {
+        "lateral_neighbor": 45,
+        "same_segment": 19,
+        "other": 14,
+        "predecessor_or_successor": 5
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "unassigned_pair": 22,
+        "non_codirectional": 20,
+        "out_of_range": 128
+      },
+      "score": {
+        "context": -2.766792211885028,
+        "topology": -1.947671060561644,
+        "placebo": -2.788788414944093,
+        "geometry": -1.520255016002109
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00054-of-00150_92_0_8.pkl",
+      "pairs": 12,
+      "relations": {
+        "lateral_neighbor": 5,
+        "same_segment": 4,
+        "other": 3
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 4,
+        "out_of_range": 12
+      },
+      "score": {
+        "context": -2.7606809655142057,
+        "topology": -1.7548131920808785,
+        "placebo": -2.824877663419302,
+        "geometry": -1.678986054817254
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00098-of-00150_198_0_8.pkl",
+      "pairs": 78,
+      "relations": {
+        "same_segment": 15,
+        "lateral_neighbor": 42,
+        "other": 21
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 19,
+        "out_of_range": 179
+      },
+      "score": {
+        "context": -3.018220713214381,
+        "topology": -2.300594565150908,
+        "placebo": -3.037594796755979,
+        "geometry": -1.9836475352317042
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00062-of-00150_231_0_0.pkl",
+      "pairs": 28,
+      "relations": {
+        "lateral_neighbor": 16,
+        "other": 6,
+        "same_segment": 6
+      },
+      "exclusions": {
+        "unassigned_vehicles": 1,
+        "non_codirectional": 8,
+        "unassigned_pair": 13,
+        "out_of_range": 42
+      },
+      "score": {
+        "context": -2.6811150993143484,
+        "topology": -1.777253762831936,
+        "placebo": -2.6472420188666,
+        "geometry": -1.621732843443285
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00068-of-00150_279_0_6.pkl",
+      "pairs": 23,
+      "relations": {
+        "lateral_neighbor": 10,
+        "other": 6,
+        "same_segment": 7
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "out_of_range": 5
+      },
+      "score": {
+        "context": -2.6954126053480265,
+        "topology": -1.8839220760797701,
+        "placebo": -2.639849826385612,
+        "geometry": -1.6121267194098652
+      }
+    }
+  ],
+  "peak_gpu_mib": 0,
+  "elapsed_seconds": 9.738321299984818,
+  "sha256": {
+    "topology_screen.py": "988197943c6accfbe9e67aaa08b57a78bb7b80a099123682fe9a156fceca1382",
+    "topology_protocol.json": "380eb7fbc0a01079f60150cf8123ac2fc9c868020b61364faedccf2798ee0d35",
+    "protocol.json": "3fb3c22918c0bb224873b9f4c885e530e646905c6f09a2a8b73fc97f62603c47"
+  }
+}

@@ -1,0 +1,837 @@
+[
+  {
+    "seeds": [
+      1
+    ],
+    "pairs_per_arm": 14,
+    "counts": {
+      "original": {
+        "target_collision": 1,
+        "qualified_collision": 0,
+        "unrelated_collision": 2,
+        "target_left_corridor": 8
+      },
+      "envelope_ahead": {
+        "target_collision": 2,
+        "qualified_collision": 0,
+        "unrelated_collision": 2,
+        "target_left_corridor": 10
+      },
+      "track_ahead": {
+        "target_collision": 3,
+        "qualified_collision": 1,
+        "unrelated_collision": 2,
+        "target_left_corridor": 7
+      },
+      "target_rtg": {
+        "target_collision": 1,
+        "qualified_collision": 0,
+        "unrelated_collision": 3,
+        "target_left_corridor": 9
+      },
+      "risk_distance": {
+        "target_collision": 4,
+        "qualified_collision": 2,
+        "unrelated_collision": 2,
+        "target_left_corridor": 7
+      },
+      "risk_route": {
+        "target_collision": 5,
+        "qualified_collision": 3,
+        "unrelated_collision": 1,
+        "target_left_corridor": 5
+      }
+    },
+    "kinematics": {
+      "original": {
+        "complete_three_second_windows": 11,
+        "median_abs_accel_p95_m_s2": 9.861249131390815,
+        "median_abs_yaw_rate_p95_rad_s": 0.28946400000000594
+      },
+      "envelope_ahead": {
+        "complete_three_second_windows": 10,
+        "median_abs_accel_p95_m_s2": 10.928694687629743,
+        "median_abs_yaw_rate_p95_rad_s": 0.2668002749999971
+      },
+      "track_ahead": {
+        "complete_three_second_windows": 9,
+        "median_abs_accel_p95_m_s2": 12.267295226748317,
+        "median_abs_yaw_rate_p95_rad_s": 0.4818146999999984
+      },
+      "target_rtg": {
+        "complete_three_second_windows": 11,
+        "median_abs_accel_p95_m_s2": 9.861249131390815,
+        "median_abs_yaw_rate_p95_rad_s": 0.28946400000000594
+      },
+      "risk_distance": {
+        "complete_three_second_windows": 9,
+        "median_abs_accel_p95_m_s2": 7.256233611980798,
+        "median_abs_yaw_rate_p95_rad_s": 0.31733117846123693
+      },
+      "risk_route": {
+        "complete_three_second_windows": 8,
+        "median_abs_accel_p95_m_s2": 6.909746609504473,
+        "median_abs_yaw_rate_p95_rad_s": 0.3005470000000088
+      }
+    },
+    "comparisons": [
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "target_collision",
+        "delta_pp": 28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          7.142857142857142,
+          50.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "qualified_collision",
+        "delta_pp": 21.428571428571427,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "target_left_corridor",
+        "delta_pp": -21.428571428571427,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "target_collision",
+        "delta_pp": 21.428571428571427,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "qualified_collision",
+        "delta_pp": 21.428571428571427,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "target_left_corridor",
+        "delta_pp": -35.714285714285715,
+        "scene_bootstrap_ci95_pp": [
+          -64.28571428571429,
+          -14.285714285714285
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "target_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -14.285714285714285,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "qualified_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          35.714285714285715
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "target_left_corridor",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -35.714285714285715,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "target_collision",
+        "delta_pp": 28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          7.142857142857142,
+          50.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "qualified_collision",
+        "delta_pp": 21.428571428571427,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "unrelated_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -35.714285714285715,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -50.0,
+          -7.142857142857142
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "target_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "qualified_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "target_left_corridor",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          14.285714285714285
+        ]
+      }
+    ]
+  },
+  {
+    "seeds": [
+      2
+    ],
+    "pairs_per_arm": 14,
+    "counts": {
+      "original": {
+        "target_collision": 0,
+        "qualified_collision": 0,
+        "unrelated_collision": 2,
+        "target_left_corridor": 11
+      },
+      "envelope_ahead": {
+        "target_collision": 3,
+        "qualified_collision": 1,
+        "unrelated_collision": 1,
+        "target_left_corridor": 9
+      },
+      "track_ahead": {
+        "target_collision": 3,
+        "qualified_collision": 2,
+        "unrelated_collision": 1,
+        "target_left_corridor": 8
+      },
+      "target_rtg": {
+        "target_collision": 0,
+        "qualified_collision": 0,
+        "unrelated_collision": 2,
+        "target_left_corridor": 11
+      },
+      "risk_distance": {
+        "target_collision": 3,
+        "qualified_collision": 1,
+        "unrelated_collision": 0,
+        "target_left_corridor": 9
+      },
+      "risk_route": {
+        "target_collision": 5,
+        "qualified_collision": 2,
+        "unrelated_collision": 1,
+        "target_left_corridor": 7
+      }
+    },
+    "kinematics": {
+      "original": {
+        "complete_three_second_windows": 10,
+        "median_abs_accel_p95_m_s2": 10.729510088202435,
+        "median_abs_yaw_rate_p95_rad_s": 0.33231804499999784
+      },
+      "envelope_ahead": {
+        "complete_three_second_windows": 9,
+        "median_abs_accel_p95_m_s2": 12.18127700188892,
+        "median_abs_yaw_rate_p95_rad_s": 0.27303100000000136
+      },
+      "track_ahead": {
+        "complete_three_second_windows": 10,
+        "median_abs_accel_p95_m_s2": 13.295683215541784,
+        "median_abs_yaw_rate_p95_rad_s": 0.4818146999999984
+      },
+      "target_rtg": {
+        "complete_three_second_windows": 11,
+        "median_abs_accel_p95_m_s2": 11.075132659767883,
+        "median_abs_yaw_rate_p95_rad_s": 0.33725558000000516
+      },
+      "risk_distance": {
+        "complete_three_second_windows": 8,
+        "median_abs_accel_p95_m_s2": 8.775747410126957,
+        "median_abs_yaw_rate_p95_rad_s": 0.2596344999999992
+      },
+      "risk_route": {
+        "complete_three_second_windows": 7,
+        "median_abs_accel_p95_m_s2": 6.471646470067239,
+        "median_abs_yaw_rate_p95_rad_s": 0.2596344999999992
+      }
+    },
+    "comparisons": [
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "target_collision",
+        "delta_pp": 35.714285714285715,
+        "scene_bootstrap_ci95_pp": [
+          14.285714285714285,
+          64.28571428571429
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "qualified_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          35.714285714285715
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          -7.142857142857142
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "target_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          50.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "qualified_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -14.285714285714285,
+          28.57142857142857
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "target_left_corridor",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -50.0,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "target_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -14.285714285714285,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "qualified_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "target_left_corridor",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -28.57142857142857,
+          14.285714285714285
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "target_collision",
+        "delta_pp": 35.714285714285715,
+        "scene_bootstrap_ci95_pp": [
+          14.285714285714285,
+          64.28571428571429
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "qualified_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          35.714285714285715
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          -7.142857142857142
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "target_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          35.714285714285715
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "qualified_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "unrelated_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "target_left_corridor",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -35.714285714285715,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "seeds": [
+      1,
+      2
+    ],
+    "pairs_per_arm": 28,
+    "counts": {
+      "original": {
+        "target_collision": 1,
+        "qualified_collision": 0,
+        "unrelated_collision": 4,
+        "target_left_corridor": 19
+      },
+      "envelope_ahead": {
+        "target_collision": 5,
+        "qualified_collision": 1,
+        "unrelated_collision": 3,
+        "target_left_corridor": 19
+      },
+      "track_ahead": {
+        "target_collision": 6,
+        "qualified_collision": 3,
+        "unrelated_collision": 3,
+        "target_left_corridor": 15
+      },
+      "target_rtg": {
+        "target_collision": 1,
+        "qualified_collision": 0,
+        "unrelated_collision": 5,
+        "target_left_corridor": 20
+      },
+      "risk_distance": {
+        "target_collision": 7,
+        "qualified_collision": 3,
+        "unrelated_collision": 2,
+        "target_left_corridor": 16
+      },
+      "risk_route": {
+        "target_collision": 10,
+        "qualified_collision": 5,
+        "unrelated_collision": 2,
+        "target_left_corridor": 12
+      }
+    },
+    "kinematics": {
+      "original": {
+        "complete_three_second_windows": 21,
+        "median_abs_accel_p95_m_s2": 10.158765177725412,
+        "median_abs_yaw_rate_p95_rad_s": 0.32453712500000387
+      },
+      "envelope_ahead": {
+        "complete_three_second_windows": 19,
+        "median_abs_accel_p95_m_s2": 11.918981148193218,
+        "median_abs_yaw_rate_p95_rad_s": 0.2698895375
+      },
+      "track_ahead": {
+        "complete_three_second_windows": 19,
+        "median_abs_accel_p95_m_s2": 12.943358729698481,
+        "median_abs_yaw_rate_p95_rad_s": 0.4818146999999984
+      },
+      "target_rtg": {
+        "complete_three_second_windows": 22,
+        "median_abs_accel_p95_m_s2": 10.54641137723251,
+        "median_abs_yaw_rate_p95_rad_s": 0.33039502249999875
+      },
+      "risk_distance": {
+        "complete_three_second_windows": 17,
+        "median_abs_accel_p95_m_s2": 7.678746954606279,
+        "median_abs_yaw_rate_p95_rad_s": 0.29309310000000444
+      },
+      "risk_route": {
+        "complete_three_second_windows": 15,
+        "median_abs_accel_p95_m_s2": 6.680259139269304,
+        "median_abs_yaw_rate_p95_rad_s": 0.2714393999999998
+      }
+    },
+    "comparisons": [
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "target_collision",
+        "delta_pp": 32.142857142857146,
+        "scene_bootstrap_ci95_pp": [
+          10.714285714285714,
+          53.57142857142857
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "qualified_collision",
+        "delta_pp": 17.857142857142858,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          39.285714285714285
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "original",
+        "metric": "target_left_corridor",
+        "delta_pp": -25.0,
+        "scene_bootstrap_ci95_pp": [
+          -50.0,
+          -7.142857142857142
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "target_collision",
+        "delta_pp": 17.857142857142858,
+        "scene_bootstrap_ci95_pp": [
+          -7.142857142857142,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "qualified_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -3.571428571428571,
+          35.714285714285715
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "unrelated_collision",
+        "delta_pp": -3.571428571428571,
+        "scene_bootstrap_ci95_pp": [
+          -14.285714285714285,
+          7.142857142857142
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "envelope_ahead",
+        "metric": "target_left_corridor",
+        "delta_pp": -25.0,
+        "scene_bootstrap_ci95_pp": [
+          -50.0,
+          -3.571428571428571
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "target_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -3.571428571428571,
+          35.714285714285715
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "qualified_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -7.142857142857142,
+          25.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "unrelated_collision",
+        "delta_pp": -3.571428571428571,
+        "scene_bootstrap_ci95_pp": [
+          -10.714285714285714,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "track_ahead",
+        "metric": "target_left_corridor",
+        "delta_pp": -10.714285714285714,
+        "scene_bootstrap_ci95_pp": [
+          -28.57142857142857,
+          7.142857142857142
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "target_collision",
+        "delta_pp": 32.142857142857146,
+        "scene_bootstrap_ci95_pp": [
+          10.714285714285714,
+          53.57142857142857
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "qualified_collision",
+        "delta_pp": 17.857142857142858,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          39.285714285714285
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "unrelated_collision",
+        "delta_pp": -10.714285714285714,
+        "scene_bootstrap_ci95_pp": [
+          -28.57142857142857,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "target_rtg",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -50.0,
+          -7.142857142857142
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "target_collision",
+        "delta_pp": 10.714285714285714,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "qualified_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          17.857142857142858
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          -10.714285714285714,
+          10.714285714285714
+        ]
+      },
+      {
+        "arm": "risk_route",
+        "reference": "risk_distance",
+        "metric": "target_left_corridor",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -32.142857142857146,
+          3.571428571428571
+        ]
+      }
+    ]
+  }
+]

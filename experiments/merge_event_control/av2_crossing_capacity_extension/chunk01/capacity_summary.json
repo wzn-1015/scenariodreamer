@@ -1,0 +1,35 @@
+{
+  "scanned_recordings": 4096,
+  "eligible_recordings": 76,
+  "accepted_by_city": {
+    "austin": 16,
+    "pittsburgh": 20,
+    "dearborn": 7,
+    "miami": 24,
+    "palo-alto": 2,
+    "washington-dc": 7
+  },
+  "scan_overlap": 0,
+  "geography": {
+    "25": {
+      "new_recordings": 76,
+      "within_radius_of_earlier_crossing": 18,
+      "spatial_groups": 67,
+      "largest_group": 3
+    },
+    "50": {
+      "new_recordings": 76,
+      "within_radius_of_earlier_crossing": 18,
+      "spatial_groups": 67,
+      "largest_group": 3
+    },
+    "100": {
+      "new_recordings": 76,
+      "within_radius_of_earlier_crossing": 21,
+      "spatial_groups": 67,
+      "largest_group": 3
+    }
+  },
+  "input_manifest_sha256": "5213c62d385461d24ca4496cb2bb176d6eb848e6e782ee79d763219914662140",
+  "download_hashes_sha256": "a341133b690f34c73ca3d89a47b203f5d8a15700be11f474c07e1cada6bc6a5e"
+}

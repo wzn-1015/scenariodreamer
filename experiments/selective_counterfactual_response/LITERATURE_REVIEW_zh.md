@@ -1,0 +1,20 @@
+# 选择性反事实响应 · 文献查新
+
+核查口径截至 2026-12-11。原先入档的正式发表状态和实现链接见[项目综述](../new_research/LITERATURE_REVIEW_zh.md)。新近工作的数字采用所链版本。动态交通、多车轨迹和静态初始框各自的结果使用各文自己的实验口径。
+
+| 工作 | 对目标、响应和背景的处理 | 与本实验的边界 |
+| --- | --- | --- |
+| **CaFe**, 2026 预印本 v2 | 每车仅看到自己的指令；他车信息由已执行公共运动与无指令 backbone 提供。§3 定义私有指令泄漏，固定目标车执行轨迹后移除指令做配对反事实。§5 ghost test 区分实际反应对象与仅邻近车辆。表 2 中 8 s 非指令车位移超 0.5 m 的比例，CaFe 为 0.0%，共享私有未来的版本为 26.7%；表 3 回放仍有 81.7% 响应率。 | 直接覆盖“让该响应的车响应，同时避免无关变化”的广义问题，并提供较静态结果更贴近机制的对照。其选择依赖可观察执行和时间轨迹，冻结静态 AE 的 Jacobian 角色消融为不同的有限问题。 [原文 §§3–6](https://arxiv.org/html/2611.22855v2) |
+| **Realistic but Not Reactive?**, 2026 预印本 | 同状态、同噪声下比较 factual、null、freeze-others 分支，以事实−冻结分离反应效应，冻结−空白估计直接效应。§5 多车交通的 realism 排名与 reaction NMSE 的 Kendall 相关为 0.30 [0.19, 0.39]。 | 研究真实反应必须有能够分别操纵 actor 决策的参照。静态 Decoder Jacobian 是模型输出读数，不能代替该三分支反应实验。 [原文 §§3–5](https://arxiv.org/html/2612.11367v1) |
+| **CounterScene**, 2026 v2，作者报告 ECCV workshop | 用冲突类型与运动学评分识别一个关键干预目标，CIG 聚合多车动态依赖，扩散引导仅修改该车，让其它车经闭环世界模型更新。 | 目标车选择及由动态模型传播响应已有直接先例。正文未报告用冻结 AE 的车间 Jacobian 挑选固定数量的可释放输出。 [原文 §§3.2–3.4](https://arxiv.org/html/2603.21104v2) · [公开实现](https://github.com/TuojingAI/CounterScene) |
+| **CCDiff**, CVPR 2025 | 用 Decision Causal Graph 排名选择关键 actor，按车辆掩码注入可控目标梯度；其余车辆仍由条件扩散生成。去掉图选车会改变目标效果、越界和 FDE。 | 已有交通图驱动的逐车权限和选择性引导。该梯度是可控目标引导，和测试时冻结 AE 的输出对输入局部雅可比分工不同。 [CVPR 正文 §3–4](https://openaccess.thecvf.com/content/CVPR2025/papers/Lin_Causal_Composition_Diffusion_Model_for_Closed-loop_Traffic_Generation_CVPR_2025_paper.pdf) · [实施](https://github.com/cruise-automation/CCDiff) |
+| **ScenePilot**, ICML 2026 | 给定地图、路线及模拟状态，用 actor 生成 CARLA 车辆控制，以风险回报和 RSS 衍生的可行性约束搜索接近控制器失败边界的交互。双头 critic 分别估计这两项，逐步 shielding 处理局部超限。 | 已将控制器事件与物理可行性放进统一约束；冻结静态解码的模型灵敏度和道路行为反应仍需独立验证。 [会议正文](https://proceedings.mlr.press/v306/ruan26c.html) · [公开策略](https://github.com/QiyuRuan/ScenePilot/tree/main/safebench/scenario/scenario_policy) |
+| **AdvScene**, 2026 预印本 v2 | 以 Scenario Dreamer 为基础，条件固定路图、ego 与背景，指定单车辆分支；闭环奖励用于提高静态初始场景的应激价值。 | 最接近现有生成器和静态阶段。部分放松输出约束与其固定条件分支有技术差异，但共同覆盖局部车辆控制。 [原文](https://arxiv.org/html/2609.20103v2) |
+| **STRIVE**, CVPR 2022 | 给定日志锚点，以可学习交通轨迹先验做潜变量优化，用车辆特定权重限制需保持角色的偏离。 | 多车潜变量和差异化保护惩罚已有先例。 [正文 §3.2](https://openaccess.thecvf.com/content/CVPR2022/papers/Rempe_Generating_Useful_Accident-Prone_Driving_Scenarios_via_a_Learned_Traffic_Prior_CVPR_2022_paper.pdf) |
+| **LowRankGAN**, NeurIPS 2021；**LOCO Edit**, NeurIPS 2024 | 分割目标与背景 Jacobian，做 SVD、低秩或背景近零空间投影，以控制局部编辑外溢。 | 按局部响应矩阵调节保护、用小奇异方向松弛严格背景已有实现。把区域替换为车辆仅够作消融。 [LowRankGAN 正文](https://arxiv.org/html/2106.04488) · [投影代码](https://github.com/zhujiapeng/LowRankGAN/blob/master/compute_directions.py) · [LOCO Edit 正文](https://arxiv.org/abs/2409.02374) |
+| **Role-Typed STL**, 2026 预印本 | write-owner、read-actor 与时窗直接组成权限约束，并做最小变化修复。 | 逐角色权限与统一约束优化已有先例。 [正文 §§III–V](https://arxiv.org/html/2611.29800v1) |
+| **Scenario Dreamer / ScenarioControl / Nexus** | 场景 latent 局部补全和地图固定、向量场景的语言/视觉条件、多时刻多车辆 token 级控制，分别可用于条件编辑。 | 需要检验响应是否由解码耦合造成，并明确交通中的反应标签。 [Scenario Dreamer](https://openaccess.thecvf.com/content/CVPR2025/papers/Rowe_Scenario_Dreamer_Vectorized_Latent_Diffusion_for_Generating_Driving_Simulation_Environments_CVPR_2025_paper.pdf) · [ScenarioControl](https://arxiv.org/html/2604.17147) · [Nexus](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhou_Decoupled_Diffusion_Sparks_Adaptive_Scene_Generation_ICCV_2025_paper.pdf) |
+| **LANGTRAJ / INTERDRIVE**, ICCV 2025；**CausalAgents** | 前者标注交通双方可观察的并入、让行、通过等关系；后者对 WOMD 标注影响目标驾驶者的对象，删无关车仍能造成部分现有预测模型 25–38% 的 minADE 变化。 | 真实语义或人工关系和模型变化可背离，后者提供直接先例。 [LANGTRAJ](https://openaccess.thecvf.com/content/ICCV2025/papers/Chang_LANGTRAJ_Diffusion_Model_and_Dataset_for_Language-Conditioned_Trajectory_Simulation_ICCV_2025_paper.pdf) · [CausalAgents](https://arxiv.org/abs/2207.03586) |
+| **Learning to Intervene**, 2026 预印本 | 用轨迹编辑工具与局部执行反馈绑定视频反事实，显式检查角色、交通约束及执行效果；已讨论 SIMSplat 等在轨迹预测中传播邻车反应的先例。 | 动作达成与背景保持存在更强的轨迹/视频评价，静态输出预算和反应机制的区别必须交代。 [原文 §§2–6](https://arxiv.org/html/2612.10094v1) |
+
+现有工作已覆盖三类角色的分工、动态传播、逐车权限以及保护雅可比。此次检索未核实有工作在**冻结 Scenario Dreamer 静态公开解码器**上，用目标 token 的车间 XY Jacobian 的范数做编辑前挑选，并在固定 latent slots 和匹配角色容量下单独消融。这一区别有可测性，优先作为机制研究，不能单独从查新推导论文原创性。

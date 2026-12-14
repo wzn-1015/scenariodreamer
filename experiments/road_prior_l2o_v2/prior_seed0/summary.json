@@ -1,0 +1,26 @@
+{
+  "variant": "prior",
+  "seed": 0,
+  "trainable_parameters": 1285048,
+  "best_step": 1000,
+  "steps_run": 1000,
+  "seconds": 89.25010013580322,
+  "frozen_parameters_unchanged": true,
+  "lane_metrics_unchanged": true,
+  "test": {
+    "vehicle_position_mae_m": 2.950421323991683,
+    "vehicle_position_mse_m2": 14.454739580140739,
+    "vehicle_heading_mae_deg": 7.16063862534395,
+    "vehicle_speed_mae_mps": 2.9999453410233023,
+    "vehicle_centerline_distance_m": 1.4236452687182464,
+    "vehicle_centerline_over_1_5m_rate": 0.28685799380764365,
+    "agent_type_accuracy": 1.0,
+    "lane_point_mae_m": 0.023381213546830374,
+    "agent_normalized_l1": 0.052806829163760366,
+    "type_ce": 0.0004219563017246186,
+    "vehicle_position_rmse_m": 3.801938923778332,
+    "selection_loss": 0.053228785465484985,
+    "n_scenes": 256,
+    "n_vehicles": 1866
+  }
+}

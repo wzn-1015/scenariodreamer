@@ -1,0 +1,760 @@
+{
+  "phase": "pre_registered",
+  "frozen_overrides": [
+    "dataset_name=waymo",
+    "model_name=ldm",
+    "ldm.model.num_l2l_blocks=3"
+  ],
+  "basis": "previously vetted shard 00003 Scenario windows",
+  "seeds": [
+    261213,
+    261214,
+    261215
+  ],
+  "K": 4,
+  "candidate_model": "native lane_conditioned, one batch of 4 for each window-seed. No weights, model architecture or Hydra configuration changed.",
+  "selection": {
+    "eligible": 77,
+    "method": "A, >=2 supported boxes at current frame, exclude anchor and historical eight. Rank three observable source features; center then maximin. Every fourth window is tuning.",
+    "selected": [
+      {
+        "scenario_id": "629b47facafde48",
+        "ordinal": 37,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          13,
+          5,
+          9
+        ]
+      },
+      {
+        "scenario_id": "48471fe9453b32b5",
+        "ordinal": 115,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "scenario_id": "de2e45d411200900",
+        "ordinal": 69,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          27,
+          10,
+          3
+        ]
+      },
+      {
+        "scenario_id": "f29d48bbc81a584b",
+        "ordinal": 118,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          5,
+          2,
+          12
+        ]
+      },
+      {
+        "scenario_id": "9d0c559a878b2d4d",
+        "ordinal": 51,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          19,
+          2,
+          4
+        ]
+      },
+      {
+        "scenario_id": "a96f84dda72e7ff8",
+        "ordinal": 24,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          30,
+          11,
+          10
+        ]
+      },
+      {
+        "scenario_id": "9395d2b12b5855d3",
+        "ordinal": 83,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          12,
+          11,
+          16
+        ]
+      },
+      {
+        "scenario_id": "274e4bd514b2b2ed",
+        "ordinal": 53,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          29,
+          5,
+          6
+        ]
+      },
+      {
+        "scenario_id": "57060a0d9b45b9c",
+        "ordinal": 89,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          6,
+          5,
+          6
+        ]
+      },
+      {
+        "scenario_id": "cbc5cc61a4dce48a",
+        "ordinal": 31,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          8,
+          5,
+          14
+        ]
+      },
+      {
+        "scenario_id": "e0bb99177e8a987",
+        "ordinal": 43,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          12,
+          2,
+          8
+        ]
+      },
+      {
+        "scenario_id": "a66cf542eba981d3",
+        "ordinal": 56,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          25,
+          7,
+          24
+        ]
+      },
+      {
+        "scenario_id": "292cb2792f8c868e",
+        "ordinal": 44,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          12,
+          4,
+          5
+        ]
+      },
+      {
+        "scenario_id": "58e9642f9179550b",
+        "ordinal": 12,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          13,
+          11,
+          5
+        ]
+      },
+      {
+        "scenario_id": "60c10d8d89f935c8",
+        "ordinal": 109,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          10,
+          2,
+          3
+        ]
+      },
+      {
+        "scenario_id": "4c9b01ad7b7611ff",
+        "ordinal": 99,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          30,
+          2,
+          7
+        ]
+      },
+      {
+        "scenario_id": "498cfdc47c18dc64",
+        "ordinal": 6,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          21,
+          5,
+          2
+        ]
+      },
+      {
+        "scenario_id": "28789d633595cb83",
+        "ordinal": 103,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          4,
+          3,
+          8
+        ]
+      },
+      {
+        "scenario_id": "579d3a5bb6d31be1",
+        "ordinal": 14,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          10,
+          9,
+          10
+        ]
+      },
+      {
+        "scenario_id": "b5bbc55c9018e55c",
+        "ordinal": 73,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          9,
+          3,
+          10
+        ]
+      },
+      {
+        "scenario_id": "a8a44b42f5bc4437",
+        "ordinal": 88,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          15,
+          8,
+          8
+        ]
+      },
+      {
+        "scenario_id": "9d5204bdbe2865df",
+        "ordinal": 125,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          15,
+          5,
+          13
+        ]
+      },
+      {
+        "scenario_id": "a5a4965de6be450a",
+        "ordinal": 0,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          35,
+          9,
+          7
+        ]
+      },
+      {
+        "scenario_id": "d8e293e3fb88151",
+        "ordinal": 59,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          16,
+          9,
+          12
+        ]
+      },
+      {
+        "scenario_id": "2c719e399f5adcc1",
+        "ordinal": 63,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          10,
+          6,
+          6
+        ]
+      },
+      {
+        "scenario_id": "bc5d1eb8bbdabd4e",
+        "ordinal": 85,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          18,
+          7,
+          6
+        ]
+      },
+      {
+        "scenario_id": "de6478c7a5531a40",
+        "ordinal": 127,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          7,
+          2,
+          9
+        ]
+      },
+      {
+        "scenario_id": "5b2c8245277a97c2",
+        "ordinal": 111,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          19,
+          11,
+          8
+        ]
+      },
+      {
+        "scenario_id": "806580cb38dc124f",
+        "ordinal": 13,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          5,
+          4,
+          4
+        ]
+      },
+      {
+        "scenario_id": "f050a5caa69dafae",
+        "ordinal": 97,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          6,
+          3,
+          6
+        ]
+      },
+      {
+        "scenario_id": "f1865cf55f090ee0",
+        "ordinal": 10,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          8,
+          5,
+          10
+        ]
+      },
+      {
+        "scenario_id": "b0d4f30327b203e3",
+        "ordinal": 98,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          21,
+          7,
+          4
+        ]
+      },
+      {
+        "scenario_id": "e186c6c3170f063b",
+        "ordinal": 2,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          9,
+          2,
+          7
+        ]
+      },
+      {
+        "scenario_id": "6082ea67547c21c3",
+        "ordinal": 104,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          8,
+          4,
+          8
+        ]
+      },
+      {
+        "scenario_id": "f54d7c67044dbe17",
+        "ordinal": 19,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          13,
+          2,
+          1
+        ]
+      },
+      {
+        "scenario_id": "eb21ca50fc8869e9",
+        "ordinal": 74,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          27,
+          9,
+          12
+        ]
+      },
+      {
+        "scenario_id": "9a190372065e04ca",
+        "ordinal": 67,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          26,
+          11,
+          6
+        ]
+      },
+      {
+        "scenario_id": "6ae21755b86059df",
+        "ordinal": 11,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          11,
+          3,
+          2
+        ]
+      },
+      {
+        "scenario_id": "7ebf6705fbba2fe9",
+        "ordinal": 102,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          3,
+          2,
+          6
+        ]
+      },
+      {
+        "scenario_id": "53d9b35dbd0a7c58",
+        "ordinal": 45,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          8,
+          7,
+          17
+        ]
+      },
+      {
+        "scenario_id": "879a4413003311f7",
+        "ordinal": 101,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          11,
+          7,
+          11
+        ]
+      },
+      {
+        "scenario_id": "b0fb530fd8151bca",
+        "ordinal": 95,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          7,
+          3,
+          11
+        ]
+      },
+      {
+        "scenario_id": "6c5bbabaa2b725c3",
+        "ordinal": 20,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          16,
+          6,
+          8
+        ]
+      },
+      {
+        "scenario_id": "e1a06dffd6efe1cd",
+        "ordinal": 18,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          7,
+          2,
+          5
+        ]
+      },
+      {
+        "scenario_id": "53926a2abac8236c",
+        "ordinal": 39,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          9,
+          4,
+          20
+        ]
+      },
+      {
+        "scenario_id": "259c1102b32dd9cf",
+        "ordinal": 16,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          13,
+          3,
+          6
+        ]
+      },
+      {
+        "scenario_id": "5978e81ce8a59c1",
+        "ordinal": 33,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          8,
+          5,
+          7
+        ]
+      },
+      {
+        "scenario_id": "56b32b985a94a131",
+        "ordinal": 82,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          6,
+          5,
+          11
+        ]
+      },
+      {
+        "scenario_id": "3f377b9895bfd14e",
+        "ordinal": 86,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          11,
+          9,
+          12
+        ]
+      },
+      {
+        "scenario_id": "82b63563f207a36c",
+        "ordinal": 87,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          20,
+          8,
+          2
+        ]
+      },
+      {
+        "scenario_id": "430403afa8066049",
+        "ordinal": 61,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          18,
+          7,
+          15
+        ]
+      },
+      {
+        "scenario_id": "678696976c1121ef",
+        "ordinal": 124,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          14,
+          2,
+          7
+        ]
+      },
+      {
+        "scenario_id": "bdbb205c186e6137",
+        "ordinal": 70,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          7,
+          3,
+          4
+        ]
+      },
+      {
+        "scenario_id": "ce0abe4fec78378a",
+        "ordinal": 108,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          12,
+          2,
+          4
+        ]
+      },
+      {
+        "scenario_id": "72e72db5a2bc09a0",
+        "ordinal": 76,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          18,
+          11,
+          13
+        ]
+      },
+      {
+        "scenario_id": "810c86af0918235e",
+        "ordinal": 34,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          10,
+          4,
+          9
+        ]
+      },
+      {
+        "scenario_id": "9ee172dde7fcf141",
+        "ordinal": 66,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          21,
+          7,
+          7
+        ]
+      },
+      {
+        "scenario_id": "44d0d97b4d5b5b0f",
+        "ordinal": 46,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          6,
+          4,
+          8
+        ]
+      },
+      {
+        "scenario_id": "c5cc569d143f559f",
+        "ordinal": 72,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          14,
+          7,
+          7
+        ]
+      },
+      {
+        "scenario_id": "27b21ada0cb6ae13",
+        "ordinal": 117,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          8,
+          2,
+          3
+        ]
+      },
+      {
+        "scenario_id": "9e86d09a6bb69ef5",
+        "ordinal": 126,
+        "frame": 10,
+        "partition": "tuning",
+        "features": [
+          30,
+          9,
+          10
+        ]
+      },
+      {
+        "scenario_id": "b0321db81337660e",
+        "ordinal": 121,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          15,
+          5,
+          11
+        ]
+      },
+      {
+        "scenario_id": "508d6601e63d9590",
+        "ordinal": 84,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          18,
+          7,
+          9
+        ]
+      },
+      {
+        "scenario_id": "34e42c374529ff2b",
+        "ordinal": 77,
+        "frame": 10,
+        "partition": "development_evaluation",
+        "features": [
+          13,
+          9,
+          12
+        ]
+      }
+    ]
+  },
+  "run_order": "First eight windows are the pre-experiment prefix. Cache complete candidate pools and freeze C0 rollup before full-cohort tuning/evaluation.",
+  "controls": {
+    "C0": "first native sample",
+    "C1": "uniform index with SHA256 domain separation",
+    "C2": "minimum total positive OBB intersection area",
+    "C3": "lexicographic any collision then total area",
+    "C4": "hard zero-collision priority where feasible; area and boundary penalty combined on grid",
+    "B": "boundary-only",
+    "D": "maximum minimum OBB gap (distance only)"
+  },
+  "qualification": {
+    "minimum_supported_boxes_for_each_candidate": 2,
+    "cross_candidate_coverage_range_max": 0.35,
+    "on_unavailable_boundary": "C4 uses C3, B uses C0; retain all windows",
+    "geometry_overlap_m2": 0.0001
+  },
+  "joint_grid_boundary_weight": [
+    0.25,
+    1.0,
+    4.0
+  ],
+  "tune_rule": "minimize among tuning windows lexicographically collision scenario rate, total area, supported crossing, and absolute departure in support; conservative lowest weight tie",
+  "statistical_unit": "Scenario, seeds nested. Actual parent log is unknown.",
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 261217,
+    "interval": "paired percentile 95%, generated seeds averaged in each window"
+  },
+  "decision": {
+    "collision": "C3 must improve paired scenario collision and area over C0,C1,D; intervals excluding zero for superiority claims",
+    "joint": "strictly improve with paired support on collision vs B and boundary crossing vs C3, no coverage degradation, disallow selecting on missing labels",
+    "preservation": "flag JSD increases above 0.03 bits on any preregistered observable or >10% relative scene histogram diversity loss as development thresholds",
+    "danger": "current-snapshot kinematic proxy only, .05–1.5m OBB gap and closing projection TTC <3s; closed loop not measured"
+  }
+}

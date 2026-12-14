@@ -1,0 +1,26 @@
+{
+  "gen_initial": {
+    "substantive_model_dataset_differences": {},
+    "seed": 0,
+    "batch_size": 1,
+    "num_samples": 500
+  },
+  "gen_initial_00293": {
+    "substantive_model_dataset_differences": {},
+    "seed": 293,
+    "batch_size": 1,
+    "num_samples": 207
+  },
+  "gen_initial_00500": {
+    "substantive_model_dataset_differences": {},
+    "seed": 500,
+    "batch_size": 1,
+    "num_samples": 500
+  },
+  "gen_initial_49500": {
+    "substantive_model_dataset_differences": {},
+    "seed": 49500,
+    "batch_size": 1,
+    "num_samples": 500
+  }
+}

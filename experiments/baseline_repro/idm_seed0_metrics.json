@@ -1,0 +1,17 @@
+{
+  "n_scenes": 75,
+  "policy": "idm",
+  "seed": 0,
+  "steps": 400,
+  "dt": 0.1,
+  "agent_scale": 1.0,
+  "tilt": 10,
+  "float32_matmul_precision": "highest",
+  "scenario_order": "lexicographic filenames, fixed before rollout",
+  "environment_set": "75 official pre-generated 200m environments; not paper 250 generated 500m set",
+  "seconds": 3935.910016775131,
+  "collision_rate": 0.3466666666666667,
+  "off_route_rate": 0.0,
+  "completed_rate": 0.6133333333333333,
+  "progress_mean": 148.3192569404491
+}

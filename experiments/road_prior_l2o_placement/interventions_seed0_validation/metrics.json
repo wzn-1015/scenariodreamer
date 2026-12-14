@@ -1,0 +1,50 @@
+{
+  "on": {
+    "vehicle_position_mae_m": 0.13520005467962218,
+    "vehicle_position_mse_m2": 0.036115713198752813,
+    "vehicle_heading_mae_deg": 0.24334499263480994,
+    "vehicle_speed_mae_mps": 0.16708327488834943,
+    "vehicle_centerline_distance_m": 0.35758587869349867,
+    "vehicle_centerline_over_1_5m_rate": 0.025905539805535227,
+    "agent_type_accuracy": 1.0,
+    "lane_point_mae_m": 0.02238404519393536,
+    "agent_normalized_l1": 0.0031920220311965515,
+    "type_ce": 4.014582423439439e-09,
+    "vehicle_position_rmse_m": 0.190041346024366,
+    "selection_loss": 0.003192026045778975,
+    "n_scenes": 128,
+    "n_vehicles": 983
+  },
+  "off": {
+    "vehicle_position_mae_m": 0.13504605210656548,
+    "vehicle_position_mse_m2": 0.03624148871935413,
+    "vehicle_heading_mae_deg": 0.24362537181132932,
+    "vehicle_speed_mae_mps": 0.16721376687829656,
+    "vehicle_centerline_distance_m": 0.35716051094641443,
+    "vehicle_centerline_over_1_5m_rate": 0.025905539805535227,
+    "agent_type_accuracy": 1.0,
+    "lane_point_mae_m": 0.022384040171795863,
+    "agent_normalized_l1": 0.0031909550364936107,
+    "type_ce": 4.0727900739445655e-09,
+    "vehicle_position_rmse_m": 0.19037197461641808,
+    "selection_loss": 0.0031909591092836847,
+    "n_scenes": 128,
+    "n_vehicles": 983
+  },
+  "scene_mean": {
+    "vehicle_position_mae_m": 0.13519507542400155,
+    "vehicle_position_mse_m2": 0.03610441926012809,
+    "vehicle_heading_mae_deg": 0.24333843804070182,
+    "vehicle_speed_mae_mps": 0.16709317381035102,
+    "vehicle_centerline_distance_m": 0.357615465298295,
+    "vehicle_centerline_over_1_5m_rate": 0.025905539805535227,
+    "agent_type_accuracy": 1.0,
+    "lane_point_mae_m": 0.022384039822198595,
+    "agent_normalized_l1": 0.003192015179004322,
+    "type_ce": 4.014582423439439e-09,
+    "vehicle_position_rmse_m": 0.19001162927602114,
+    "selection_loss": 0.0031920191935867455,
+    "n_scenes": 128,
+    "n_vehicles": 983
+  }
+}

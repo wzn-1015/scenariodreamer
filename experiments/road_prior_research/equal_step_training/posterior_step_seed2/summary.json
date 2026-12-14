@@ -1,0 +1,40 @@
+{
+  "arm": "posterior_step",
+  "seed": 2,
+  "steps": 1000,
+  "best_step": 1,
+  "validation": {
+    "vehicle_position_mae_m": 0.16753823343660332,
+    "vehicle_position_mse_m2": 0.05858856374985551,
+    "vehicle_heading_mae_deg": 0.31180160648814914,
+    "vehicle_speed_mae_mps": 0.22643485802288543,
+    "vehicle_centerline_distance_m": 0.3439986011653673,
+    "vehicle_centerline_over_1_5m_rate": 0.029561121336882934,
+    "agent_type_accuracy": 1.0,
+    "lane_point_mae_m": 0.022384022444569558,
+    "agent_normalized_l1": 0.0037599240774313907,
+    "type_ce": 1.0392693863825464e-07,
+    "vehicle_position_rmse_m": 0.24205074622866898,
+    "selection_loss": 0.003760028004370029,
+    "n_scenes": 128,
+    "n_vehicles": 983
+  },
+  "test": {
+    "vehicle_position_mae_m": 0.16920782698667947,
+    "vehicle_position_mse_m2": 0.05445898187750339,
+    "vehicle_heading_mae_deg": 0.3213163439360768,
+    "vehicle_speed_mae_mps": 0.2247049209022343,
+    "vehicle_centerline_distance_m": 0.34148414707306074,
+    "vehicle_centerline_over_1_5m_rate": 0.0194592967745848,
+    "agent_type_accuracy": 1.0,
+    "lane_point_mae_m": 0.024873293314568227,
+    "agent_normalized_l1": 0.003799181595689845,
+    "type_ce": 7.517896650002798e-08,
+    "vehicle_position_rmse_m": 0.23336448289639833,
+    "selection_loss": 0.003799256774656345,
+    "n_scenes": 256,
+    "n_vehicles": 1995
+  },
+  "trainable_backbone": 2441994,
+  "trainable_gate": 0
+}

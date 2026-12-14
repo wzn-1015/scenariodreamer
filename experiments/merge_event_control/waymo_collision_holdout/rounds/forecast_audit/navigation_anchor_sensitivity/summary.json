@@ -1,0 +1,428 @@
+{
+  "original_to_alternative": {
+    "eligible": 22,
+    "observed": 17,
+    "excluded": {
+      "both_missing": 3,
+      "alternative_missing": 2
+    },
+    "observed_by_city": {
+      "austin": 4,
+      "dearborn": 1,
+      "miami": 5,
+      "pittsburgh": 4,
+      "washington-dc": 3
+    },
+    "real_error_m": {
+      "planar_cv": 5.001515517221518,
+      "centerline_cv": 3.6243381526265814,
+      "offset_cv": 3.797127019357865
+    },
+    "sim_error_m": {
+      "planar_cv": 4.770026318053417,
+      "centerline_cv": 5.120517540052042,
+      "offset_cv": 5.307483839892243
+    },
+    "real_centerline_gain_m": 1.377177364594937,
+    "sim_centerline_gain_m": -0.3504912219986251,
+    "sim_gain_minus_real_gain_m": -1.727668586593562,
+    "median_gain_difference_m": 0.0,
+    "scene_ci95_m": [
+      -5.034583453687191,
+      0.0
+    ],
+    "gain_difference_by_city_m": {
+      "austin": 0.0,
+      "dearborn": 0.0,
+      "miami": 0.0,
+      "pittsburgh": -6.7117966921252865,
+      "washington-dc": -0.8410597345298028
+    },
+    "gain_difference_without_city_m": {
+      "austin": -2.2592589209300424,
+      "dearborn": -1.8356478732556596,
+      "miami": -2.447530497674213,
+      "pittsburgh": -0.19409070796841602,
+      "washington-dc": -1.917656197750082
+    },
+    "higher_gain_in_simulation": 0
+  },
+  "changed_only": {
+    "eligible": 4,
+    "observed": 2,
+    "excluded": {
+      "alternative_missing": 2
+    },
+    "observed_by_city": {
+      "pittsburgh": 1,
+      "washington-dc": 1
+    },
+    "real_error_m": {
+      "planar_cv": 9.192399761869744,
+      "centerline_cv": 1.7704967250220411,
+      "offset_cv": 1.6475834915491103
+    },
+    "sim_error_m": {
+      "planar_cv": 7.224741568940884,
+      "centerline_cv": 14.488021518138456,
+      "offset_cv": 14.485616466091319
+    },
+    "real_centerline_gain_m": 7.421903036847704,
+    "sim_centerline_gain_m": -7.263279949197573,
+    "sim_gain_minus_real_gain_m": -14.685182986045277,
+    "median_gain_difference_m": -14.685182986045277,
+    "scene_ci95_m": [
+      -26.847186768501146,
+      -2.5231792035894083
+    ],
+    "gain_difference_by_city_m": {
+      "pittsburgh": -26.847186768501146,
+      "washington-dc": -2.5231792035894083
+    },
+    "gain_difference_without_city_m": {
+      "pittsburgh": -2.5231792035894083,
+      "washington-dc": -26.847186768501146
+    },
+    "higher_gain_in_simulation": 0
+  },
+  "alternative_vs_recorded": {
+    "eligible": 22,
+    "observed": 17,
+    "excluded": {
+      "both_missing": 3,
+      "alternative_missing": 2
+    },
+    "observed_by_city": {
+      "austin": 4,
+      "dearborn": 1,
+      "miami": 5,
+      "pittsburgh": 4,
+      "washington-dc": 3
+    },
+    "real_error_m": {
+      "planar_cv": 3.3791407766135,
+      "centerline_cv": 3.8053726702990804,
+      "offset_cv": 3.722141034878593
+    },
+    "sim_error_m": {
+      "planar_cv": 4.770026318053417,
+      "centerline_cv": 5.120517540052042,
+      "offset_cv": 5.307483839892243
+    },
+    "real_centerline_gain_m": -0.4262318936855805,
+    "sim_centerline_gain_m": -0.3504912219986251,
+    "sim_gain_minus_real_gain_m": 0.07574067168695532,
+    "median_gain_difference_m": 0.006387790578504582,
+    "scene_ci95_m": [
+      -1.016868283591946,
+      1.2869277059827264
+    ],
+    "gain_difference_by_city_m": {
+      "austin": 0.10552965011416426,
+      "dearborn": 6.518534303732062,
+      "miami": -0.7952570359473249,
+      "pittsburgh": 0.007866155363387195,
+      "washington-dc": -0.5694136424091344
+    },
+    "gain_difference_without_city_m": {
+      "austin": 0.0665748321708911,
+      "dearborn": -0.3269339303158638,
+      "miami": 0.43865638320123873,
+      "pittsburgh": 0.09662513824805327,
+      "washington-dc": 0.21398802470754594
+    },
+    "higher_gain_in_simulation": 9
+  },
+  "changed_scenes": 4,
+  "rows": [
+    {
+      "scene": "021024aa-34d7-4591-96b7-396004378588",
+      "city": "washington-dc",
+      "changed": true,
+      "real_errors_m": [
+        2.425964839510213,
+        0.7300001360338113,
+        1.7281332166260581
+      ],
+      "sim_errors_m": [
+        5.128036889723853,
+        5.955251389836859,
+        5.435756038211763
+      ]
+    },
+    {
+      "scene": "02fb0b7d-7396-4cfd-afd9-5ad6a8302e51",
+      "city": "pittsburgh",
+      "changed": false,
+      "real_errors_m": [
+        2.5956745907620014,
+        2.4306128463011283,
+        3.0976592839634134
+      ],
+      "sim_errors_m": [
+        2.5956745907620014,
+        2.4306128463011283,
+        3.0976592839634134
+      ]
+    },
+    {
+      "scene": "0388916e-09e1-4749-b896-0c81cfb8e227",
+      "city": "austin",
+      "changed": false,
+      "excluded": "both_missing"
+    },
+    {
+      "scene": "03b8e752-e33e-46a0-a2c4-98e2ffe60edd",
+      "city": "pittsburgh",
+      "changed": false,
+      "excluded": "both_missing"
+    },
+    {
+      "scene": "05033799-7b85-468d-a4a0-24b087648130",
+      "city": "pittsburgh",
+      "changed": false,
+      "real_errors_m": [
+        6.566583910725794,
+        7.0163748820835234,
+        6.472764555684978
+      ],
+      "sim_errors_m": [
+        6.566583910725794,
+        7.0163748820835234,
+        6.472764555684978
+      ]
+    },
+    {
+      "scene": "065e704a-72bd-4b6a-8b86-583298ef08a0",
+      "city": "washington-dc",
+      "changed": true,
+      "excluded": "alternative_missing"
+    },
+    {
+      "scene": "07134f7f-dd86-403c-b546-9e058ec52a01",
+      "city": "miami",
+      "changed": false,
+      "real_errors_m": [
+        7.2474353657931845,
+        6.714913915085668,
+        6.719937786729744
+      ],
+      "sim_errors_m": [
+        7.2474353657931845,
+        6.714913915085668,
+        6.719937786729744
+      ]
+    },
+    {
+      "scene": "0b1f91ad-cc58-4fd6-b7bb-bb61d1d38d19",
+      "city": "pittsburgh",
+      "changed": true,
+      "real_errors_m": [
+        15.958834684229277,
+        2.810993314010271,
+        1.5670337664721623
+      ],
+      "sim_errors_m": [
+        9.321446248157914,
+        23.020791646440053,
+        23.535476893970873
+      ]
+    },
+    {
+      "scene": "0b73d8a2-31c3-43f1-bcff-f80401b09afc",
+      "city": "austin",
+      "changed": false,
+      "real_errors_m": [
+        9.223327959042706,
+        9.219032169070221,
+        8.928228710790371
+      ],
+      "sim_errors_m": [
+        9.223327959042706,
+        9.219032169070221,
+        8.928228710790371
+      ]
+    },
+    {
+      "scene": "0bc98ff1-e22d-43d6-b46b-25a507c72aca",
+      "city": "austin",
+      "changed": false,
+      "real_errors_m": [
+        1.0902241307312648,
+        1.100859484774425,
+        1.062028243926029
+      ],
+      "sim_errors_m": [
+        1.0902241307312648,
+        1.100859484774425,
+        1.062028243926029
+      ]
+    },
+    {
+      "scene": "0d5421f8-e8c6-4d09-bbe1-0ed82f7baf64",
+      "city": "miami",
+      "changed": false,
+      "real_errors_m": [
+        0.3783466216337047,
+        0.7425620203513071,
+        0.3942494844254716
+      ],
+      "sim_errors_m": [
+        0.3783466216337047,
+        0.7425620203513071,
+        0.3942494844254716
+      ]
+    },
+    {
+      "scene": "0f8d02df-2ef0-450a-8eb7-9d09d883b2e5",
+      "city": "washington-dc",
+      "changed": false,
+      "real_errors_m": [
+        3.803781038780428,
+        4.6626450964292925,
+        4.816035828403556
+      ],
+      "sim_errors_m": [
+        3.803781038780428,
+        4.6626450964292925,
+        4.816035828403556
+      ]
+    },
+    {
+      "scene": "10420910-bd0f-42c8-83b5-1b6ced58635f",
+      "city": "miami",
+      "changed": false,
+      "real_errors_m": [
+        1.162169707294805,
+        1.119446133865085,
+        1.1221827392533141
+      ],
+      "sim_errors_m": [
+        1.162169707294805,
+        1.119446133865085,
+        1.1221827392533141
+      ]
+    },
+    {
+      "scene": "10da012d-827b-41b9-ae33-d53661fb4f26",
+      "city": "austin",
+      "changed": false,
+      "real_errors_m": [
+        2.477735888961648,
+        2.4806853449552,
+        2.4720947952117647
+      ],
+      "sim_errors_m": [
+        2.477735888961648,
+        2.4806853449552,
+        2.4720947952117647
+      ]
+    },
+    {
+      "scene": "10f0e1fb-0a4a-4275-940e-012e8eb189e9",
+      "city": "austin",
+      "changed": true,
+      "excluded": "alternative_missing"
+    },
+    {
+      "scene": "1241db3a-6009-4efb-b525-3abe3db832e6",
+      "city": "austin",
+      "changed": false,
+      "excluded": "both_missing"
+    },
+    {
+      "scene": "13744a89-6c32-4360-8843-22977fe820d9",
+      "city": "miami",
+      "changed": false,
+      "real_errors_m": [
+        3.4286512985407094,
+        3.936543577142511,
+        4.2476052767679064
+      ],
+      "sim_errors_m": [
+        3.4286512985407094,
+        3.936543577142511,
+        4.2476052767679064
+      ]
+    },
+    {
+      "scene": "13f97a3e-1ea1-4a19-aa31-81e9f921ca41",
+      "city": "pittsburgh",
+      "changed": false,
+      "real_errors_m": [
+        10.487663386091562,
+        5.517553560865785,
+        5.973493661394609
+      ],
+      "sim_errors_m": [
+        10.487663386091562,
+        5.517553560865785,
+        5.973493661394609
+      ]
+    },
+    {
+      "scene": "1538b9e3-4181-44ff-bd36-328af3b4218b",
+      "city": "dearborn",
+      "changed": false,
+      "real_errors_m": [
+        9.70400468815164,
+        3.8011504815435955,
+        5.794134438723729
+      ],
+      "sim_errors_m": [
+        9.70400468815164,
+        3.8011504815435955,
+        5.794134438723729
+      ]
+    },
+    {
+      "scene": "156da112-1a17-4a70-97ac-0b6385ff534c",
+      "city": "austin",
+      "changed": false,
+      "real_errors_m": [
+        2.484638589734091,
+        2.4510621825088523,
+        2.4822471482383412
+      ],
+      "sim_errors_m": [
+        2.484638589734091,
+        2.4510621825088523,
+        2.4822471482383412
+      ]
+    },
+    {
+      "scene": "165553e2-8cc1-4f94-a264-4411d43d25cc",
+      "city": "miami",
+      "changed": false,
+      "real_errors_m": [
+        4.341309207046975,
+        3.889228015045926,
+        4.051609865584239
+      ],
+      "sim_errors_m": [
+        4.341309207046975,
+        3.889228015045926,
+        4.051609865584239
+      ]
+    },
+    {
+      "scene": "16b62e90-f9cd-436f-8e45-897577809501",
+      "city": "washington-dc",
+      "changed": false,
+      "real_errors_m": [
+        1.6494178857358155,
+        2.990085434585288,
+        3.6217205268880153
+      ],
+      "sim_errors_m": [
+        1.6494178857358155,
+        2.990085434585288,
+        3.6217205268880153
+      ]
+    }
+  ],
+  "all_scenes_gain_change_bounds_m": [
+    -2.0294278090135345,
+    -0.4094125607261141
+  ]
+}

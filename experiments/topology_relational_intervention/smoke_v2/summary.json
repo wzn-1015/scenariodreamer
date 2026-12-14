@@ -1,0 +1,1081 @@
+{
+  "source_count": 4,
+  "real_count": 4,
+  "eligible": 4,
+  "arms": {
+    "E0_official": {
+      "successes": 0,
+      "eligible_success_fraction": 0.0,
+      "all_source_success_fraction": 0.0,
+      "eligible_success_ci95": [
+        0.0,
+        0.0
+      ],
+      "new_vehicle_collision_pairs": 0,
+      "target_error_m": {
+        "mean": 0.20000000298023224,
+        "ci95": [
+          0.19999999180436134,
+          0.20000001415610313
+        ]
+      },
+      "background_max_m": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "background_rms_m": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "E2_spacing": {
+      "successes": 0,
+      "eligible_success_fraction": 0.0,
+      "all_source_success_fraction": 0.0,
+      "eligible_success_ci95": [
+        0.0,
+        0.0
+      ],
+      "new_vehicle_collision_pairs": 0,
+      "target_error_m": {
+        "mean": 0.20000122860074043,
+        "ci95": [
+          0.1999995931982994,
+          0.20000288262963295
+        ]
+      },
+      "background_max_m": {
+        "mean": 4.527483838501212e-06,
+        "ci95": [
+          4.009418717032531e-06,
+          5.089710725769692e-06
+        ]
+      },
+      "background_rms_m": {
+        "mean": 2.7663725745696865e-06,
+        "ci95": [
+          2.446625614993536e-06,
+          3.1345009574579308e-06
+        ]
+      }
+    },
+    "E4_target": {
+      "successes": 0,
+      "eligible_success_fraction": 0.0,
+      "all_source_success_fraction": 0.0,
+      "eligible_success_ci95": [
+        0.0,
+        0.0
+      ],
+      "new_vehicle_collision_pairs": 0,
+      "target_error_m": {
+        "mean": 0.03409661757177673,
+        "ci95": [
+          0.004562459595035762,
+          0.07630809606052935
+        ]
+      },
+      "background_max_m": {
+        "mean": 0.0011432808253175608,
+        "ci95": [
+          5.8695035932032624e-05,
+          0.0024162636400433257
+        ]
+      },
+      "background_rms_m": {
+        "mean": 0.0005599157043434388,
+        "ci95": [
+          4.158729916525772e-05,
+          0.001401244106091326
+        ]
+      },
+      "latent_l2": {
+        "mean": 0.07023469829000242,
+        "ci95": [
+          0.029111087944318118,
+          0.12837752456931298
+        ]
+      }
+    },
+    "E4_local": {
+      "successes": 0,
+      "eligible_success_fraction": 0.0,
+      "all_source_success_fraction": 0.0,
+      "eligible_success_ci95": [
+        0.0,
+        0.0
+      ],
+      "new_vehicle_collision_pairs": 0,
+      "target_error_m": {
+        "mean": 0.03380854259012267,
+        "ci95": [
+          0.004565515904687345,
+          0.07544179749675095
+        ]
+      },
+      "background_max_m": {
+        "mean": 0.03588058557215845,
+        "ci95": [
+          0.0004572374527924694,
+          0.10569250155822374
+        ]
+      },
+      "background_rms_m": {
+        "mean": 0.020629248792829458,
+        "ci95": [
+          0.00020051114552188665,
+          0.060938507805985864
+        ]
+      },
+      "latent_l2": {
+        "mean": 0.07023368179210719,
+        "ci95": [
+          0.029110088132770606,
+          0.12837719252083724
+        ]
+      }
+    },
+    "E4_protected": {
+      "successes": 0,
+      "eligible_success_fraction": 0.0,
+      "all_source_success_fraction": 0.0,
+      "eligible_success_ci95": [
+        0.0,
+        0.0
+      ],
+      "new_vehicle_collision_pairs": 0,
+      "target_error_m": {
+        "mean": 0.03436320915352553,
+        "ci95": [
+          0.003982018446549773,
+          0.07903793605510145
+        ]
+      },
+      "background_max_m": {
+        "mean": 0.0004889493823156954,
+        "ci95": [
+          2.5730658762768144e-05,
+          0.0009521681058686227
+        ]
+      },
+      "background_rms_m": {
+        "mean": 0.0001951658205143758,
+        "ci95": [
+          1.9593500837800093e-05,
+          0.0003707381401909515
+        ]
+      },
+      "latent_l2": {
+        "mean": 0.07585305152806117,
+        "ci95": [
+          0.03633853105354615,
+          0.1322658503223818
+        ]
+      }
+    },
+    "E7_random": {
+      "successes": 0,
+      "eligible_success_fraction": 0.0,
+      "all_source_success_fraction": 0.0,
+      "eligible_success_ci95": [
+        0.0,
+        0.0
+      ],
+      "new_vehicle_collision_pairs": 0,
+      "target_error_m": {
+        "mean": 0.36206719279289246,
+        "ci95": [
+          0.23794780671596527,
+          0.5306678712368011
+        ]
+      },
+      "background_max_m": {
+        "mean": 0.3561561619862914,
+        "ci95": [
+          0.06657133810222149,
+          0.7554156985133886
+        ]
+      },
+      "background_rms_m": {
+        "mean": 0.19631318328902125,
+        "ci95": [
+          0.019803873263299465,
+          0.430684263817966
+        ]
+      },
+      "latent_l2": {
+        "mean": 0.07585305152806117,
+        "ci95": [
+          0.03633853105354615,
+          0.13226585032238178
+        ]
+      }
+    },
+    "E4_direct": {
+      "successes": 4,
+      "eligible_success_fraction": 1.0,
+      "all_source_success_fraction": 1.0,
+      "eligible_success_ci95": [
+        1.0,
+        1.0
+      ],
+      "new_vehicle_collision_pairs": 0,
+      "target_error_m": {
+        "mean": 4.557218957756959e-07,
+        "ci95": [
+          2.737903201932568e-07,
+          6.37653471358135e-07
+        ]
+      },
+      "background_max_m": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "background_rms_m": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "contrasts": {
+    "E4_local": {
+      "delta_pp": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    },
+    "E4_target": {
+      "delta_pp": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    }
+  },
+  "decision": "HOLD",
+  "static": {
+    "E0_official": {
+      "route_length_mean": 41.90606141090393,
+      "route_length_std": 10.805977776803699,
+      "endpoint_dist_mean": 1.0369635820388794,
+      "endpoint_dist_std": 4.669791221618652,
+      "frechet_connectivity": 3.38453053610331,
+      "frechet_density": 5.268759398297434,
+      "frechet_reach": 1.15231304661754,
+      "frechet_convenience": 11.884526469703587,
+      "nearest_dist_jsd": 2.113365963291262,
+      "lat_dev_jsd": 0.976373066177994,
+      "ang_dev_jsd": 6.842259601462117,
+      "length_jsd": 17.028346697770026,
+      "width_jsd": 5.278847017293148,
+      "speed_jsd": 15.099116454064038,
+      "collision_rate": 0.0,
+      "vehicle_centerline_distance_m": 0.3435768187046051,
+      "vehicle_centerline_over_1_5m_percent": 0.0,
+      "vehicles": 30.0,
+      "vehicles_with_road_distance": 30.0,
+      "speed_std_mps": 2.8883564472198486,
+      "length_std_m": 0.44367536902427673,
+      "width_std_m": 0.14978937804698944,
+      "nearest_gap_wasserstein_m": 3.2765300239690793,
+      "nearest_gap_std_m": 6.927948951721191
+    },
+    "E2_spacing": {
+      "route_length_mean": 41.90606141090393,
+      "route_length_std": 10.805977776803699,
+      "endpoint_dist_mean": 1.0369635820388794,
+      "endpoint_dist_std": 4.669791221618652,
+      "frechet_connectivity": 3.38453053610331,
+      "frechet_density": 5.268759398297434,
+      "frechet_reach": 1.15231304661754,
+      "frechet_convenience": 11.884526469703587,
+      "nearest_dist_jsd": 2.113365963291262,
+      "lat_dev_jsd": 0.976373066177994,
+      "ang_dev_jsd": 6.842259601462117,
+      "length_jsd": 17.028346697770026,
+      "width_jsd": 5.278847017293148,
+      "speed_jsd": 15.099116454064038,
+      "collision_rate": 0.0,
+      "vehicle_centerline_distance_m": 0.3435768187046051,
+      "vehicle_centerline_over_1_5m_percent": 0.0,
+      "vehicles": 30.0,
+      "vehicles_with_road_distance": 30.0,
+      "speed_std_mps": 2.8883564472198486,
+      "length_std_m": 0.44367536902427673,
+      "width_std_m": 0.14978937804698944,
+      "nearest_gap_wasserstein_m": 3.2765300239690793,
+      "nearest_gap_std_m": 6.927948951721191
+    },
+    "E4_target": {
+      "route_length_mean": 41.90606141090393,
+      "route_length_std": 10.805977776803699,
+      "endpoint_dist_mean": 1.0369635820388794,
+      "endpoint_dist_std": 4.669791221618652,
+      "frechet_connectivity": 3.38453053610331,
+      "frechet_density": 5.268759398297434,
+      "frechet_reach": 1.15231304661754,
+      "frechet_convenience": 11.884526469703587,
+      "nearest_dist_jsd": 2.113365963291262,
+      "lat_dev_jsd": 0.7850224720520428,
+      "ang_dev_jsd": 6.842259601462117,
+      "length_jsd": 17.52426906323606,
+      "width_jsd": 5.278847017293148,
+      "speed_jsd": 15.099116454064038,
+      "collision_rate": 0.0,
+      "vehicle_centerline_distance_m": 0.31922227144241333,
+      "vehicle_centerline_over_1_5m_percent": 0.0,
+      "vehicles": 30.0,
+      "vehicles_with_road_distance": 30.0,
+      "speed_std_mps": 2.8871889114379883,
+      "length_std_m": 0.4434981048107147,
+      "width_std_m": 0.14970514178276062,
+      "nearest_gap_wasserstein_m": 3.2895442366316914,
+      "nearest_gap_std_m": 6.940621852874756
+    },
+    "E4_local": {
+      "route_length_mean": 41.90606141090393,
+      "route_length_std": 10.805977776803699,
+      "endpoint_dist_mean": 1.0369635820388794,
+      "endpoint_dist_std": 4.669791221618652,
+      "frechet_connectivity": 3.38453053610331,
+      "frechet_density": 5.268759398297434,
+      "frechet_reach": 1.15231304661754,
+      "frechet_convenience": 11.884526469703587,
+      "nearest_dist_jsd": 1.8487928988216797,
+      "lat_dev_jsd": 0.7850224720520428,
+      "ang_dev_jsd": 6.842259601462117,
+      "length_jsd": 17.52426906323606,
+      "width_jsd": 5.278847017293148,
+      "speed_jsd": 15.099116454064038,
+      "collision_rate": 0.0,
+      "vehicle_centerline_distance_m": 0.3190391957759857,
+      "vehicle_centerline_over_1_5m_percent": 0.0,
+      "vehicles": 30.0,
+      "vehicles_with_road_distance": 30.0,
+      "speed_std_mps": 2.8886163234710693,
+      "length_std_m": 0.4434937536716461,
+      "width_std_m": 0.14970582723617554,
+      "nearest_gap_wasserstein_m": 3.2848752423716636,
+      "nearest_gap_std_m": 6.941051959991455
+    },
+    "E4_protected": {
+      "route_length_mean": 41.90606141090393,
+      "route_length_std": 10.805977776803699,
+      "endpoint_dist_mean": 1.0369635820388794,
+      "endpoint_dist_std": 4.669791221618652,
+      "frechet_connectivity": 3.38453053610331,
+      "frechet_density": 5.268759398297434,
+      "frechet_reach": 1.15231304661754,
+      "frechet_convenience": 11.884526469703587,
+      "nearest_dist_jsd": 2.113365963291262,
+      "lat_dev_jsd": 0.7419450167474162,
+      "ang_dev_jsd": 6.842259601462117,
+      "length_jsd": 17.028346697770026,
+      "width_jsd": 5.278847017293148,
+      "speed_jsd": 15.099116454064038,
+      "collision_rate": 0.0,
+      "vehicle_centerline_distance_m": 0.319318026304245,
+      "vehicle_centerline_over_1_5m_percent": 0.0,
+      "vehicles": 30.0,
+      "vehicles_with_road_distance": 30.0,
+      "speed_std_mps": 2.889840841293335,
+      "length_std_m": 0.44370192289352417,
+      "width_std_m": 0.1498013287782669,
+      "nearest_gap_wasserstein_m": 3.2896159643766234,
+      "nearest_gap_std_m": 6.940647602081299
+    },
+    "E7_random": {
+      "route_length_mean": 41.90606141090393,
+      "route_length_std": 10.805977776803699,
+      "endpoint_dist_mean": 1.0369635820388794,
+      "endpoint_dist_std": 4.669791221618652,
+      "frechet_connectivity": 3.38453053610331,
+      "frechet_density": 5.268759398297434,
+      "frechet_reach": 1.15231304661754,
+      "frechet_convenience": 11.884526469703587,
+      "nearest_dist_jsd": 2.113365963291262,
+      "lat_dev_jsd": 0.976373066177994,
+      "ang_dev_jsd": 6.842259601462117,
+      "length_jsd": 17.028346697770026,
+      "width_jsd": 5.278847017293148,
+      "speed_jsd": 15.099116454064038,
+      "collision_rate": 0.0,
+      "vehicle_centerline_distance_m": 0.34281107783317566,
+      "vehicle_centerline_over_1_5m_percent": 0.0,
+      "vehicles": 30.0,
+      "vehicles_with_road_distance": 30.0,
+      "speed_std_mps": 2.872934103012085,
+      "length_std_m": 0.4440220296382904,
+      "width_std_m": 0.14991620182991028,
+      "nearest_gap_wasserstein_m": 3.326798115368051,
+      "nearest_gap_std_m": 6.948270797729492
+    },
+    "E4_direct": {
+      "route_length_mean": 41.90606141090393,
+      "route_length_std": 10.805977776803699,
+      "endpoint_dist_mean": 1.0369635820388794,
+      "endpoint_dist_std": 4.669791221618652,
+      "frechet_connectivity": 3.38453053610331,
+      "frechet_density": 5.268759398297434,
+      "frechet_reach": 1.15231304661754,
+      "frechet_convenience": 11.884526469703587,
+      "nearest_dist_jsd": 2.113365963291262,
+      "lat_dev_jsd": 0.7850224720520428,
+      "ang_dev_jsd": 6.842259601462117,
+      "length_jsd": 17.028346697770026,
+      "width_jsd": 5.278847017293148,
+      "speed_jsd": 15.099116454064038,
+      "collision_rate": 0.0,
+      "vehicle_centerline_distance_m": 0.3169102668762207,
+      "vehicle_centerline_over_1_5m_percent": 0.0,
+      "vehicles": 30.0,
+      "vehicles_with_road_distance": 30.0,
+      "speed_std_mps": 2.8883557319641113,
+      "length_std_m": 0.4436756670475006,
+      "width_std_m": 0.14978931844234467,
+      "nearest_gap_wasserstein_m": 3.289610502071291,
+      "nearest_gap_std_m": 6.940677165985107
+    }
+  },
+  "elapsed_seconds": 5.3113860999874305,
+  "peak_allocated_mib": 176.7353515625,
+  "peak_reserved_mib": 190.0,
+  "confirmation": false,
+  "closed_loop": false,
+  "rows": [
+    {
+      "scene": "0_0",
+      "eligible": true,
+      "target_token": 1,
+      "target_vehicle_index": 1,
+      "editable_tokens": [
+        1,
+        0,
+        2
+      ],
+      "request_xy_m": [
+        -0.19951999187469482,
+        -0.013847988098859787
+      ],
+      "gradient_relative_error": 0.0016678283291022245,
+      "target_jacobian_singular_values": [
+        367.8723069885038,
+        63.73301063584152
+      ],
+      "protected_jacobian_singular_values": [
+        527.0980280647104,
+        163.15894966049038,
+        20.54091747180186,
+        16.609064841687655,
+        3.1831212787558405,
+        2.9477531277486837,
+        2.7773171174326805,
+        2.4827298965748343,
+        1.552930793113353,
+        0.9238698203321858,
+        0.4124580636052519,
+        0.2763609925958929,
+        0.06661027459410822,
+        0.05538958477741937,
+        0.0358096037670789,
+        0.012503874749447053,
+        0.00580337551121027,
+        0.0027412901907466064,
+        0.0013184438663559283,
+        0.000801933328688467,
+        0.00033840794130523215,
+        5.842805106641648e-05
+      ],
+      "arms": {
+        "E0_official": {
+          "success": false,
+          "failed": [
+            "target"
+          ],
+          "target_error_m": 0.19999998807907104,
+          "background_max_m": 0.0,
+          "background_rms_m": 0.0,
+          "max_speed_delta_mps": 0.0,
+          "max_heading_delta_rad": 0.0,
+          "max_size_delta_m": 0.0,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        },
+        "E2_spacing": {
+          "success": false,
+          "failed": [
+            "target"
+          ],
+          "target_error_m": 0.2000001221895218,
+          "background_max_m": 4.69630140287336e-06,
+          "background_rms_m": 2.746357267824351e-06,
+          "max_speed_delta_mps": 7.368624210357666e-06,
+          "max_heading_delta_rad": 3.725290298461914e-08,
+          "max_size_delta_m": 1.9073486328125e-06,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        },
+        "E4_target": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.028121890500187874,
+          "background_max_m": 0.00010711868526414037,
+          "background_rms_m": 7.806018402334303e-05,
+          "max_speed_delta_mps": 0.024799346923828125,
+          "max_heading_delta_rad": 2.753734588623047e-05,
+          "max_size_delta_m": 0.006199836730957031,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.06271661727137345
+        },
+        "E4_local": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.02811863087117672,
+          "background_max_m": 0.0017171408981084824,
+          "background_rms_m": 0.000992278102785349,
+          "max_speed_delta_mps": 0.02480316162109375,
+          "max_heading_delta_rad": 2.7060508728027344e-05,
+          "max_size_delta_m": 0.006195545196533203,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.06271455090288756
+        },
+        "E4_protected": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.02633580192923546,
+          "background_max_m": 4.458427429199219e-05,
+          "background_rms_m": 3.4833803510991856e-05,
+          "max_speed_delta_mps": 0.014499664306640625,
+          "max_heading_delta_rad": 1.71661376953125e-05,
+          "max_size_delta_m": 0.000782012939453125,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.06884614512698396
+        },
+        "E7_random": {
+          "success": false,
+          "failed": [
+            "target",
+            "background",
+            "map"
+          ],
+          "target_error_m": 0.35296860337257385,
+          "background_max_m": 0.3094419240951538,
+          "background_rms_m": 0.17866063117980957,
+          "max_speed_delta_mps": 0.12171173095703125,
+          "max_heading_delta_rad": 0.002055324614048004,
+          "max_size_delta_m": 0.0044345855712890625,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.06884614512698396
+        },
+        "E4_direct": {
+          "success": true,
+          "failed": [],
+          "target_error_m": 3.383457851668936e-07,
+          "background_max_m": 0.0,
+          "background_rms_m": 0.0,
+          "max_speed_delta_mps": 0.0,
+          "max_heading_delta_rad": 0.0,
+          "max_size_delta_m": 0.0,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        }
+      }
+    },
+    {
+      "scene": "1_0",
+      "eligible": true,
+      "target_token": 1,
+      "target_vehicle_index": 1,
+      "editable_tokens": [
+        1,
+        2,
+        0
+      ],
+      "request_xy_m": [
+        -0.19693277776241302,
+        -0.03489241003990173
+      ],
+      "gradient_relative_error": 0.0010364225541037572,
+      "target_jacobian_singular_values": [
+        245.86779178320367,
+        13.499760750729228
+      ],
+      "protected_jacobian_singular_values": [
+        325.7804435533415,
+        21.054319202803622,
+        12.803677858730401,
+        11.308206277575602,
+        5.329891743417352,
+        3.6720620704314024,
+        2.4391992721578384,
+        1.960755923380589,
+        1.1867739982614827,
+        0.7616693560653902,
+        0.5769957723571268,
+        0.16862630945210175,
+        0.08049597732282188,
+        0.062104909447699315,
+        0.04974482717797643,
+        0.021417147895984125,
+        0.007251457207305669,
+        0.0037969881898857324,
+        0.0020158145524909418,
+        0.0006565305932170729,
+        0.00010952470219360562,
+        1.3457623378218303e-05
+      ],
+      "arms": {
+        "E0_official": {
+          "success": false,
+          "failed": [
+            "target"
+          ],
+          "target_error_m": 0.20000000298023224,
+          "background_max_m": 0.0,
+          "background_rms_m": 0.0,
+          "max_speed_delta_mps": 0.0,
+          "max_heading_delta_rad": 0.0,
+          "max_size_delta_m": 0.0,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        },
+        "E2_spacing": {
+          "success": false,
+          "failed": [
+            "target"
+          ],
+          "target_error_m": 0.19999906420707703,
+          "background_max_m": 4.174453351879492e-06,
+          "background_rms_m": 3.2827929317136295e-06,
+          "max_speed_delta_mps": 5.7220458984375e-06,
+          "max_heading_delta_rad": 1.1920928955078125e-07,
+          "max_size_delta_m": 1.9073486328125e-06,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        },
+        "E4_target": {
+          "success": false,
+          "failed": [
+            "target",
+            "map"
+          ],
+          "target_error_m": 0.09913966059684753,
+          "background_max_m": 0.003185978624969721,
+          "background_rms_m": 0.0018423054134473205,
+          "max_speed_delta_mps": 0.0163116455078125,
+          "max_heading_delta_rad": 0.0015797615051269531,
+          "max_size_delta_m": 0.0009579658508300781,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.16
+        },
+        "E4_local": {
+          "success": false,
+          "failed": [
+            "target",
+            "background",
+            "map"
+          ],
+          "target_error_m": 0.09798450767993927,
+          "background_max_m": 0.14050103724002838,
+          "background_rms_m": 0.08112369477748871,
+          "max_speed_delta_mps": 0.0387115478515625,
+          "max_heading_delta_rad": 0.0016214847564697266,
+          "max_size_delta_m": 0.0009474754333496094,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.16
+        },
+        "E4_protected": {
+          "success": false,
+          "failed": [
+            "target",
+            "map"
+          ],
+          "target_error_m": 0.10315299779176712,
+          "background_max_m": 0.0007793703698553145,
+          "background_rms_m": 0.00045127279008738697,
+          "max_speed_delta_mps": 0.000911712646484375,
+          "max_heading_delta_rad": 0.0001049041748046875,
+          "max_size_delta_m": 0.0009851455688476562,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.16
+        },
+        "E7_random": {
+          "success": false,
+          "failed": [
+            "target",
+            "background",
+            "speed",
+            "map"
+          ],
+          "target_error_m": 0.6194045543670654,
+          "background_max_m": 0.9820400476455688,
+          "background_rms_m": 0.5669843554496765,
+          "max_speed_delta_mps": 0.2585182189941406,
+          "max_heading_delta_rad": 0.0054552555084228516,
+          "max_size_delta_m": 0.014403343200683594,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.16
+        },
+        "E4_direct": {
+          "success": true,
+          "failed": [],
+          "target_error_m": 6.260261216084473e-07,
+          "background_max_m": 0.0,
+          "background_rms_m": 0.0,
+          "max_speed_delta_mps": 0.0,
+          "max_heading_delta_rad": 0.0,
+          "max_size_delta_m": 0.0,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        }
+      }
+    },
+    {
+      "scene": "2_0",
+      "eligible": true,
+      "target_token": 13,
+      "target_vehicle_index": 12,
+      "editable_tokens": [
+        13,
+        15,
+        0
+      ],
+      "request_xy_m": [
+        -0.19999979436397552,
+        0.0002972782531287521
+      ],
+      "gradient_relative_error": 0.0009000769815995358,
+      "target_jacobian_singular_values": [
+        389.48866107397356,
+        118.42131542442714
+      ],
+      "protected_jacobian_singular_values": [
+        369.7652194464631,
+        19.64436154253813,
+        15.994427864701912,
+        11.8468397625397,
+        7.582889141583448,
+        7.252329367860948,
+        6.067093502924642,
+        4.933759516886827,
+        1.9978065199970676,
+        1.2489317352969949,
+        1.1290197103560409,
+        0.8678744689105572,
+        0.7001085759529879,
+        0.5579176286794747,
+        0.3258676794898274,
+        0.18444078065892547,
+        0.17213052529870265,
+        0.10099703879178887,
+        0.06878513585904145,
+        0.025044989636127987,
+        0.02140707863765055,
+        0.01646563773672922,
+        0.0033491565789234095,
+        0.0020257363520360273
+      ],
+      "arms": {
+        "E0_official": {
+          "success": false,
+          "failed": [
+            "target"
+          ],
+          "target_error_m": 0.20000001788139343,
+          "background_max_m": 0.0,
+          "background_rms_m": 0.0,
+          "max_speed_delta_mps": 0.0,
+          "max_heading_delta_rad": 0.0,
+          "max_size_delta_m": 0.0,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        },
+        "E2_spacing": {
+          "success": false,
+          "failed": [
+            "target"
+          ],
+          "target_error_m": 0.20000192523002625,
+          "background_max_m": 5.394796517066425e-06,
+          "background_rms_m": 2.6896250346908346e-06,
+          "max_speed_delta_mps": 9.335577487945557e-06,
+          "max_heading_delta_rad": 1.1920928955078125e-07,
+          "max_size_delta_m": 1.9073486328125e-06,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        },
+        "E4_target": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.007813402451574802,
+          "background_max_m": 0.0012697546044364572,
+          "background_rms_m": 0.0003141828055959195,
+          "max_speed_delta_mps": 0.00494384765625,
+          "max_heading_delta_rad": 0.0011969804763793945,
+          "max_size_delta_m": 0.004099845886230469,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.03351009827725184
+        },
+        "E4_local": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.007813666947185993,
+          "background_max_m": 0.001266894512809813,
+          "background_rms_m": 0.0003829468914773315,
+          "max_speed_delta_mps": 0.00492095947265625,
+          "max_heading_delta_rad": 0.0011985301971435547,
+          "max_size_delta_m": 0.004100799560546875,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.03350877008334896
+        },
+        "E4_protected": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.006692750845104456,
+          "background_max_m": 0.0011249658418819308,
+          "background_rms_m": 0.0002902034902945161,
+          "max_speed_delta_mps": 0.002655029296875,
+          "max_heading_delta_rad": 0.0003368854522705078,
+          "max_size_delta_m": 0.0002536773681640625,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.049063401289527145
+        },
+        "E7_random": {
+          "success": false,
+          "failed": [
+            "target",
+            "background",
+            "map"
+          ],
+          "target_error_m": 0.2644578218460083,
+          "background_max_m": 0.07554265111684799,
+          "background_rms_m": 0.017823757603764534,
+          "max_speed_delta_mps": 0.042667388916015625,
+          "max_heading_delta_rad": 0.0013182164402678609,
+          "max_size_delta_m": 0.0010547637939453125,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.04906340128952714
+        },
+        "E4_direct": {
+          "success": true,
+          "failed": [],
+          "target_error_m": 2.0923485521961993e-07,
+          "background_max_m": 0.0,
+          "background_rms_m": 0.0,
+          "max_speed_delta_mps": 0.0,
+          "max_heading_delta_rad": 0.0,
+          "max_size_delta_m": 0.0,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        }
+      }
+    },
+    {
+      "scene": "3_0",
+      "eligible": true,
+      "target_token": 7,
+      "target_vehicle_index": 6,
+      "editable_tokens": [
+        7,
+        0,
+        5
+      ],
+      "request_xy_m": [
+        0.020822931081056595,
+        0.1989130675792694
+      ],
+      "gradient_relative_error": 0.0036995050400893286,
+      "target_jacobian_singular_values": [
+        162.42914772473654,
+        132.18435887419872
+      ],
+      "protected_jacobian_singular_values": [
+        284.7625264298871,
+        11.71680443161513,
+        5.417652798194215,
+        3.2689275682185013,
+        2.833133741224756,
+        2.50867981900457,
+        1.928629234003535,
+        1.2031064162016092,
+        1.1129729314291557,
+        0.8984158736549277,
+        0.5799434442692945,
+        0.43570272023113993,
+        0.23171755686681206,
+        0.17593657331441162,
+        0.09198971412156506,
+        0.0469455194126222,
+        0.0315040760065899,
+        0.02701945737041793,
+        0.009684044970940935,
+        0.008096486217169133,
+        0.0029537587900077484,
+        0.0006501585859648202,
+        4.171561857647224e-05,
+        1.043201996658149e-05
+      ],
+      "arms": {
+        "E0_official": {
+          "success": false,
+          "failed": [
+            "target"
+          ],
+          "target_error_m": 0.20000000298023224,
+          "background_max_m": 0.0,
+          "background_rms_m": 0.0,
+          "max_speed_delta_mps": 0.0,
+          "max_heading_delta_rad": 0.0,
+          "max_size_delta_m": 0.0,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        },
+        "E2_spacing": {
+          "success": false,
+          "failed": [
+            "target"
+          ],
+          "target_error_m": 0.20000380277633667,
+          "background_max_m": 3.84438408218557e-06,
+          "background_rms_m": 2.3467150640499312e-06,
+          "max_speed_delta_mps": 6.4373016357421875e-06,
+          "max_heading_delta_rad": 1.1920928955078125e-07,
+          "max_size_delta_m": 1.9073486328125e-06,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        },
+        "E4_target": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.0013115167384967208,
+          "background_max_m": 1.0271386599924881e-05,
+          "background_rms_m": 5.11441430717241e-06,
+          "max_speed_delta_mps": 1.9073486328125e-05,
+          "max_heading_delta_rad": 0.0002810284495353699,
+          "max_size_delta_m": 0.000507354736328125,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.024712077611384393
+        },
+        "E4_local": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.0013173648621886969,
+          "background_max_m": 3.726963768713176e-05,
+          "background_rms_m": 1.8075399566441774e-05,
+          "max_speed_delta_mps": 0.000156402587890625,
+          "max_heading_delta_rad": 0.00028042495250701904,
+          "max_size_delta_m": 0.000507354736328125,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.024711406182192256
+        },
+        "E4_protected": {
+          "success": false,
+          "failed": [
+            "map"
+          ],
+          "target_error_m": 0.0012712860479950905,
+          "background_max_m": 6.8770432335441e-06,
+          "background_rms_m": 4.3531981646083295e-06,
+          "max_speed_delta_mps": 1.1444091796875e-05,
+          "max_heading_delta_rad": 7.152557373046875e-07,
+          "max_size_delta_m": 0.00012111663818359375,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.02550265969573354
+        },
+        "E7_random": {
+          "success": false,
+          "failed": [
+            "target",
+            "background",
+            "map"
+          ],
+          "target_error_m": 0.21143779158592224,
+          "background_max_m": 0.057600025087594986,
+          "background_rms_m": 0.021783988922834396,
+          "max_speed_delta_mps": 0.009258270263671875,
+          "max_heading_delta_rad": 0.0006372704519890249,
+          "max_size_delta_m": 0.0011000633239746094,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": 0.025502659695733544
+        },
+        "E4_direct": {
+          "success": true,
+          "failed": [],
+          "target_error_m": 6.492808211078227e-07,
+          "background_max_m": 0.0,
+          "background_rms_m": 0.0,
+          "max_speed_delta_mps": 0.0,
+          "max_heading_delta_rad": 0.0,
+          "max_size_delta_m": 0.0,
+          "new_vehicle_collision_pairs": [],
+          "new_background_collision_pairs": [],
+          "latent_l2": null
+        }
+      }
+    }
+  ]
+}

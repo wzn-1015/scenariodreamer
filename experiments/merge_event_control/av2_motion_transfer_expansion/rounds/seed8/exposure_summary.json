@@ -1,0 +1,42 @@
+[
+  {
+    "arm": "original",
+    "n": 9,
+    "joint_zone_occupancy": 7,
+    "within_threshold": {
+      "0.5": 0,
+      "1.0": 1,
+      "2.0": 1
+    }
+  },
+  {
+    "arm": "risk_distance",
+    "n": 9,
+    "joint_zone_occupancy": 7,
+    "within_threshold": {
+      "0.5": 1,
+      "1.0": 1,
+      "2.0": 1
+    }
+  },
+  {
+    "arm": "risk_route",
+    "n": 9,
+    "joint_zone_occupancy": 8,
+    "within_threshold": {
+      "0.5": 3,
+      "1.0": 4,
+      "2.0": 4
+    }
+  },
+  {
+    "arm": "risk_route_motion_envelope",
+    "n": 9,
+    "joint_zone_occupancy": 8,
+    "within_threshold": {
+      "0.5": 3,
+      "1.0": 4,
+      "2.0": 4
+    }
+  }
+]

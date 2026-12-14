@@ -1,0 +1,18 @@
+{
+  "official": {
+    "vehicle_centerline_distance_m": 0.3723516846791548,
+    "vehicle_centerline_over_1_5m_percent": 2.2084567734985185
+  },
+  "inactive_mask": {
+    "vehicle_centerline_distance_m": 0.42934902679050513,
+    "vehicle_centerline_over_1_5m_percent": 2.8548343657419877
+  },
+  "variance_calibration": {
+    "vehicle_centerline_distance_m": 0.42406739361872037,
+    "vehicle_centerline_over_1_5m_percent": 2.8279019660651765
+  },
+  "control": {
+    "vehicle_centerline_distance_m": 0.42918457343168426,
+    "vehicle_centerline_over_1_5m_percent": 2.9625639644492323
+  }
+}

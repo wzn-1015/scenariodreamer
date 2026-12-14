@@ -1,0 +1,452 @@
+{
+  "design": {
+    "repeats": 10000,
+    "seed": 261216,
+    "unit": "eight observed Scenario windows",
+    "estimator": "within each window average the three generated outcomes then subtract matched observed outcome; percentile paired 95% CI"
+  },
+  "primary": {
+    "centerline_distance_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.3860238990221172,
+      "generated_mean": 0.5159152620401976,
+      "difference": 0.12989136301808035,
+      "paired_ci95": [
+        -0.03809745070634301,
+        0.2868090254514743
+      ]
+    },
+    "absolute_lateral_offset_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.3860238990221172,
+      "generated_mean": 0.515915260230825,
+      "difference": 0.12989136120870778,
+      "paired_ci95": [
+        -0.035619114894817054,
+        0.28711140044660566
+      ]
+    },
+    "absolute_heading_deviation_rad": {
+      "paired_windows": 8,
+      "observed_mean": 0.021928008967829773,
+      "generated_mean": 0.036298565997225744,
+      "difference": 0.014370557029395964,
+      "paired_ci95": [
+        -0.0025155810507416668,
+        0.03283403316495096
+      ]
+    },
+    "left_clearance_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.7361034631633057,
+      "generated_mean": 0.5447364827525712,
+      "difference": -0.19136698041073436,
+      "paired_ci95": [
+        -0.46812420269078364,
+        0.07105390599708084
+      ]
+    },
+    "right_clearance_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.9308211997873809,
+      "generated_mean": 1.0519985361292357,
+      "difference": 0.12117733634185486,
+      "paired_ci95": [
+        -0.12233720793562261,
+        0.37998484466308435
+      ]
+    },
+    "footprint_boundary_clearance_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.38423676598516227,
+      "generated_mean": 0.2914539196102287,
+      "difference": -0.09278284637493359,
+      "paired_ci95": [
+        -0.3234408884900017,
+        0.12607333419649097
+      ]
+    },
+    "within_strip_area_fraction": {
+      "paired_windows": 8,
+      "observed_mean": 0.9901720182524922,
+      "generated_mean": 0.96880042185193,
+      "difference": -0.021371596400562146,
+      "paired_ci95": [
+        -0.06533477918014703,
+        0.017864365855860348
+      ]
+    },
+    "nearest_neighbor_m": {
+      "paired_windows": 7,
+      "observed_mean": 11.68360120828425,
+      "generated_mean": 10.727515456042143,
+      "difference": -0.9560857522421066,
+      "paired_ci95": [
+        -3.2324748455811085,
+        1.0355920991955023
+      ]
+    },
+    "nearest_vehicle_footprint_gap_m": {
+      "paired_windows": 7,
+      "observed_mean": 7.580149337912056,
+      "generated_mean": 6.995014861198139,
+      "difference": -0.5851344767139167,
+      "paired_ci95": [
+        -2.675891291524503,
+        1.4323534094947878
+      ]
+    },
+    "front_vehicle_gap_m": {
+      "paired_windows": 5,
+      "observed_mean": 14.826982277665042,
+      "generated_mean": 7.452499720554991,
+      "difference": -7.374482557110051,
+      "paired_ci95": [
+        -18.54633365486155,
+        -1.2269776038203655
+      ]
+    },
+    "length_m": {
+      "paired_windows": 8,
+      "observed_mean": 4.833858950958042,
+      "generated_mean": 4.799369716375965,
+      "difference": -0.034489234582077755,
+      "paired_ci95": [
+        -0.13631677114393492,
+        0.05812816476516242
+      ]
+    },
+    "width_m": {
+      "paired_windows": 8,
+      "observed_mean": 2.148949050466783,
+      "generated_mean": 2.139788259076097,
+      "difference": -0.009160791390686263,
+      "paired_ci95": [
+        -0.05167803036456753,
+        0.02589346475155413
+      ]
+    },
+    "speed_mps": {
+      "paired_windows": 8,
+      "observed_mean": 6.134856804072718,
+      "generated_mean": 5.286785168006122,
+      "difference": -0.8480716360665965,
+      "paired_ci95": [
+        -2.6082645480283766,
+        0.7004192133284204
+      ]
+    },
+    "vehicle_count": {
+      "paired_windows": 8,
+      "observed_mean": 12.25,
+      "generated_mean": 12.208333333333334,
+      "difference": -0.041666666666666574,
+      "paired_ci95": [
+        -0.7500000000000002,
+        0.6249999999999999
+      ]
+    },
+    "collision_scenario": {
+      "paired_windows": 8,
+      "observed_mean": 0.0,
+      "generated_mean": 0.3333333333333333,
+      "difference": 0.3333333333333333,
+      "paired_ci95": [
+        0.08333333333333333,
+        0.5833333333333333
+      ]
+    },
+    "collision_pair_rate": {
+      "paired_windows": 7,
+      "observed_mean": 0.0,
+      "generated_mean": 0.004241394676177284,
+      "difference": 0.004241394676177284,
+      "paired_ci95": [
+        0.0013802622498274672,
+        0.00700191917583222
+      ]
+    },
+    "total_intersection_m2": {
+      "paired_windows": 8,
+      "observed_mean": 0.0,
+      "generated_mean": 1.7494832283673345,
+      "difference": 1.7494832283673345,
+      "paired_ci95": [
+        0.37357289408347694,
+        3.454503346158739
+      ]
+    },
+    "maximum_intersection_m2": {
+      "paired_windows": 8,
+      "observed_mean": 0.0,
+      "generated_mean": 1.2510778029794891,
+      "difference": 1.2510778029794891,
+      "paired_ci95": [
+        0.23765804250780348,
+        2.4229362584563767
+      ]
+    },
+    "minimum_vehicle_gap_m": {
+      "paired_windows": 7,
+      "observed_mean": 6.7880967236199155,
+      "generated_mean": 5.354094809830369,
+      "difference": -1.4340019137895474,
+      "paired_ci95": [
+        -3.5181922832620542,
+        0.2680355532794272
+      ]
+    },
+    "official_circle_implicated_fraction": {
+      "paired_windows": 8,
+      "observed_mean": 0.0,
+      "generated_mean": 0.06287950575994054,
+      "difference": 0.06287950575994054,
+      "paired_ci95": [
+        0.016666666666666666,
+        0.112500429672984
+      ]
+    },
+    "boundary_support_fraction": {
+      "paired_windows": 8,
+      "observed_mean": 0.5520804195804195,
+      "generated_mean": 0.5098821619202054,
+      "difference": -0.04219825766021419,
+      "paired_ci95": [
+        -0.18948086635586633,
+        0.059428418803418794
+      ]
+    },
+    "crossing_among_supported": {
+      "paired_windows": 8,
+      "observed_mean": 0.125,
+      "generated_mean": 0.14986922799422797,
+      "difference": 0.02486922799422798,
+      "paired_ci95": [
+        -0.26091269841269843,
+        0.25813943001443
+      ]
+    }
+  },
+  "full_crop_sensitivity": {
+    "centerline_distance_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.4301941447067765,
+      "generated_mean": 0.5159152620401976,
+      "difference": 0.08572111733342103,
+      "paired_ci95": [
+        -0.15003993156797749,
+        0.2840000355745642
+      ]
+    },
+    "absolute_lateral_offset_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.4301941447067765,
+      "generated_mean": 0.515915260230825,
+      "difference": 0.08572111552404846,
+      "paired_ci95": [
+        -0.15040885262838138,
+        0.284664418929037
+      ]
+    },
+    "absolute_heading_deviation_rad": {
+      "paired_windows": 8,
+      "observed_mean": 0.02245755774093894,
+      "generated_mean": 0.036298565997225744,
+      "difference": 0.0138410082562868,
+      "paired_ci95": [
+        -0.002634775614149209,
+        0.03152038436090521
+      ]
+    },
+    "left_clearance_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.9951101950630017,
+      "generated_mean": 0.5447364827525712,
+      "difference": -0.45037371231043044,
+      "paired_ci95": [
+        -0.866386034715202,
+        -0.09671308596168911
+      ]
+    },
+    "right_clearance_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.6707260739805287,
+      "generated_mean": 1.0519985361292357,
+      "difference": 0.3812724621487069,
+      "paired_ci95": [
+        0.026576784617855977,
+        0.8172583002007405
+      ]
+    },
+    "footprint_boundary_clearance_m": {
+      "paired_windows": 8,
+      "observed_mean": 0.3465431446022751,
+      "generated_mean": 0.2914539196102287,
+      "difference": -0.05508922499204639,
+      "paired_ci95": [
+        -0.30132828225300257,
+        0.18385012786346164
+      ]
+    },
+    "within_strip_area_fraction": {
+      "paired_windows": 8,
+      "observed_mean": 0.980024275799908,
+      "generated_mean": 0.96880042185193,
+      "difference": -0.011223853947977952,
+      "paired_ci95": [
+        -0.060318550275387364,
+        0.03669366253009845
+      ]
+    },
+    "nearest_neighbor_m": {
+      "paired_windows": 7,
+      "observed_mean": 6.95184989471065,
+      "generated_mean": 10.727515456042143,
+      "difference": 3.775665561331494,
+      "paired_ci95": [
+        -1.0923428975629002,
+        9.259198071327884
+      ]
+    },
+    "nearest_vehicle_footprint_gap_m": {
+      "paired_windows": 7,
+      "observed_mean": 3.6059344603527803,
+      "generated_mean": 6.995014861198139,
+      "difference": 3.389080400845359,
+      "paired_ci95": [
+        -0.997314667069538,
+        8.308017864518382
+      ]
+    },
+    "front_vehicle_gap_m": {
+      "paired_windows": 5,
+      "observed_mean": 14.71141479435832,
+      "generated_mean": 7.452499720554991,
+      "difference": -7.25891507380333,
+      "paired_ci95": [
+        -18.54633365486155,
+        -1.1114101205136449
+      ]
+    },
+    "length_m": {
+      "paired_windows": 8,
+      "observed_mean": 4.731124553381167,
+      "generated_mean": 4.799369716375965,
+      "difference": 0.06824516299479755,
+      "paired_ci95": [
+        -0.061572735817938415,
+        0.18250413778895636
+      ]
+    },
+    "width_m": {
+      "paired_windows": 8,
+      "observed_mean": 2.113602010661327,
+      "generated_mean": 2.139788259076097,
+      "difference": 0.02618624841476963,
+      "paired_ci95": [
+        -0.030390653790486666,
+        0.07203883901809921
+      ]
+    },
+    "speed_mps": {
+      "paired_windows": 8,
+      "observed_mean": 3.2460966734186267,
+      "generated_mean": 5.286785168006122,
+      "difference": 2.040688494587495,
+      "paired_ci95": [
+        -0.0480948907902648,
+        4.264714226218432
+      ]
+    },
+    "vehicle_count": {
+      "paired_windows": 8,
+      "observed_mean": 22.375,
+      "generated_mean": 12.208333333333334,
+      "difference": -10.166666666666666,
+      "paired_ci95": [
+        -21.875,
+        -2.458333333333333
+      ]
+    },
+    "collision_scenario": {
+      "paired_windows": 8,
+      "observed_mean": 0.0,
+      "generated_mean": 0.3333333333333333,
+      "difference": 0.3333333333333333,
+      "paired_ci95": [
+        0.08333333333333333,
+        0.5833333333333333
+      ]
+    },
+    "collision_pair_rate": {
+      "paired_windows": 7,
+      "observed_mean": 0.0,
+      "generated_mean": 0.004241394676177284,
+      "difference": 0.004241394676177284,
+      "paired_ci95": [
+        0.0013802622498274672,
+        0.00700191917583222
+      ]
+    },
+    "total_intersection_m2": {
+      "paired_windows": 8,
+      "observed_mean": 0.0,
+      "generated_mean": 1.7494832283673345,
+      "difference": 1.7494832283673345,
+      "paired_ci95": [
+        0.37357289408347694,
+        3.454503346158739
+      ]
+    },
+    "maximum_intersection_m2": {
+      "paired_windows": 8,
+      "observed_mean": 0.0,
+      "generated_mean": 1.2510778029794891,
+      "difference": 1.2510778029794891,
+      "paired_ci95": [
+        0.23765804250780348,
+        2.4229362584563767
+      ]
+    },
+    "minimum_vehicle_gap_m": {
+      "paired_windows": 7,
+      "observed_mean": 1.0352277589947285,
+      "generated_mean": 5.354094809830369,
+      "difference": 4.318867050835641,
+      "paired_ci95": [
+        -0.4582529867210829,
+        9.229637392591721
+      ]
+    },
+    "official_circle_implicated_fraction": {
+      "paired_windows": 8,
+      "observed_mean": 0.0,
+      "generated_mean": 0.06287950575994054,
+      "difference": 0.06287950575994054,
+      "paired_ci95": [
+        0.016666666666666666,
+        0.112500429672984
+      ]
+    },
+    "boundary_support_fraction": {
+      "paired_windows": 8,
+      "observed_mean": 0.2847493215140274,
+      "generated_mean": 0.5098821619202054,
+      "difference": 0.22513284040617798,
+      "paired_ci95": [
+        0.05647900505780942,
+        0.43041357903250477
+      ]
+    },
+    "crossing_among_supported": {
+      "paired_windows": 8,
+      "observed_mean": 0.1875,
+      "generated_mean": 0.14986922799422797,
+      "difference": -0.03763077200577202,
+      "paired_ci95": [
+        -0.34325396825396826,
+        0.23237058080808043
+      ]
+    }
+  }
+}

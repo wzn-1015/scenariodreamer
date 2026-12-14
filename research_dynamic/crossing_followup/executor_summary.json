@@ -1,0 +1,173 @@
+{
+  "arms": {
+    "A": {
+      "target_event_success": 3,
+      "joint_proxy_success": 0,
+      "non_target_collisions": 2,
+      "road_valid_proxy": 11,
+      "background_kinematic_valid": 0,
+      "trials": 12,
+      "joint_sources": [],
+      "action_repair": {},
+      "guard_failure_counts": {
+        "background_accel": 10,
+        "background_accel_first_frame": 1,
+        "target_accel": 8,
+        "target_accel_first_frame": 1,
+        "ego_accel": 10,
+        "ego_accel_first_frame": 0,
+        "ego_yaw": 10,
+        "ego_yaw_first_frame": 4,
+        "ego_position": 4,
+        "ego_position_first_frame": 4
+      },
+      "max_accel_mps2": {
+        "background": 76.37600088351319,
+        "target": 19.939803020325034,
+        "ego": 55.47709721051845
+      }
+    },
+    "B": {
+      "target_event_success": 5,
+      "joint_proxy_success": 0,
+      "non_target_collisions": 2,
+      "road_valid_proxy": 12,
+      "background_kinematic_valid": 0,
+      "trials": 12,
+      "joint_sources": [],
+      "action_repair": {},
+      "guard_failure_counts": {
+        "background_accel": 10,
+        "background_accel_first_frame": 1,
+        "target_accel": 3,
+        "target_accel_first_frame": 2,
+        "ego_accel": 10,
+        "ego_accel_first_frame": 0,
+        "ego_yaw": 10,
+        "ego_yaw_first_frame": 4,
+        "ego_position": 4,
+        "ego_position_first_frame": 4
+      },
+      "max_accel_mps2": {
+        "background": 66.8455768053663,
+        "target": 116.86114441886227,
+        "ego": 53.53961070291495
+      }
+    },
+    "C": {
+      "target_event_success": 2,
+      "joint_proxy_success": 0,
+      "non_target_collisions": 1,
+      "road_valid_proxy": 11,
+      "background_kinematic_valid": 0,
+      "trials": 12,
+      "joint_sources": [],
+      "action_repair": {
+        "inspected": 1694,
+        "invalid": 45,
+        "replaced": 45
+      },
+      "guard_failure_counts": {
+        "target_accel": 7,
+        "target_accel_first_frame": 1,
+        "ego_accel": 10,
+        "ego_accel_first_frame": 0,
+        "ego_yaw": 10,
+        "ego_yaw_first_frame": 4,
+        "ego_position": 4,
+        "ego_position_first_frame": 4
+      },
+      "max_accel_mps2": {
+        "background": 11.920289088412218,
+        "target": 19.939803020325034,
+        "ego": 55.47709721051845
+      }
+    },
+    "D": {
+      "target_event_success": 4,
+      "joint_proxy_success": 1,
+      "non_target_collisions": 1,
+      "road_valid_proxy": 12,
+      "background_kinematic_valid": 1,
+      "trials": 12,
+      "joint_sources": [
+        "interaction:DR_USA_Intersection_GL_000"
+      ],
+      "action_repair": {
+        "inspected": 1528,
+        "invalid": 36,
+        "replaced": 36
+      },
+      "guard_failure_counts": {
+        "target_accel": 3,
+        "target_accel_first_frame": 2,
+        "ego_accel": 10,
+        "ego_accel_first_frame": 0,
+        "ego_yaw": 10,
+        "ego_yaw_first_frame": 4,
+        "ego_position": 4,
+        "ego_position_first_frame": 4
+      },
+      "max_accel_mps2": {
+        "background": 11.88862344426008,
+        "target": 116.86114441886227,
+        "ego": 53.53961070291495
+      }
+    },
+    "E": {
+      "target_event_success": 3,
+      "joint_proxy_success": 2,
+      "non_target_collisions": 0,
+      "road_valid_proxy": 12,
+      "background_kinematic_valid": 6,
+      "trials": 12,
+      "joint_sources": [
+        "interaction:DR_USA_Intersection_GL_037",
+        "interaction:DR_USA_Intersection_GL_048"
+      ],
+      "action_repair": {
+        "inspected": 1426,
+        "invalid": 39,
+        "replaced": 39
+      },
+      "guard_failure_counts": {
+        "target_accel": 6,
+        "target_accel_first_frame": 1
+      },
+      "max_accel_mps2": {
+        "background": 11.977853564837073,
+        "target": 19.939803020325034,
+        "ego": 8.000000000000021
+      }
+    },
+    "F": {
+      "target_event_success": 4,
+      "joint_proxy_success": 2,
+      "non_target_collisions": 0,
+      "road_valid_proxy": 11,
+      "background_kinematic_valid": 7,
+      "trials": 12,
+      "joint_sources": [
+        "interaction:DR_USA_Intersection_GL_037",
+        "interaction:DR_USA_Intersection_GL_048"
+      ],
+      "action_repair": {
+        "inspected": 1318,
+        "invalid": 50,
+        "replaced": 50
+      },
+      "guard_failure_counts": {
+        "target_accel": 5,
+        "target_accel_first_frame": 2
+      },
+      "max_accel_mps2": {
+        "background": 11.977853564837073,
+        "target": 19.717749508697864,
+        "ego": 8.000000000000016
+      }
+    }
+  },
+  "ranking_eligibility": false,
+  "ranking_executed": false,
+  "scope": "historical development, 6 source groups, 2 seeds per arm; causal executor ablation, not independent validation"
+}

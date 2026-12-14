@@ -1,0 +1,52 @@
+[
+  {
+    "arm": "original",
+    "n": 17,
+    "joint_zone_occupancy": 9,
+    "within_threshold": {
+      "0.5": 3,
+      "1.0": 4,
+      "2.0": 5
+    }
+  },
+  {
+    "arm": "target_rtg",
+    "n": 17,
+    "joint_zone_occupancy": 9,
+    "within_threshold": {
+      "0.5": 3,
+      "1.0": 4,
+      "2.0": 5
+    }
+  },
+  {
+    "arm": "risk_distance",
+    "n": 17,
+    "joint_zone_occupancy": 10,
+    "within_threshold": {
+      "0.5": 3,
+      "1.0": 4,
+      "2.0": 6
+    }
+  },
+  {
+    "arm": "crossing_eta",
+    "n": 17,
+    "joint_zone_occupancy": 10,
+    "within_threshold": {
+      "0.5": 2,
+      "1.0": 2,
+      "2.0": 4
+    }
+  },
+  {
+    "arm": "crossing_transition",
+    "n": 17,
+    "joint_zone_occupancy": 14,
+    "within_threshold": {
+      "0.5": 4,
+      "1.0": 4,
+      "2.0": 8
+    }
+  }
+]

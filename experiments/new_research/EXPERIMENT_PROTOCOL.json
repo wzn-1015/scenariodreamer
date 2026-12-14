@@ -1,0 +1,63 @@
+{
+  "version": "2026-12-11-pilot-v1",
+  "purpose": "Test controllable static XY reach under decoded spillover constraints in an unchanged official decoder",
+  "inputs": {
+    "pool": "experiments/road_prior_research/generated_calibration_pool",
+    "pilot_split": "all 64 prior calibration-validation sources (every eighth batch, indices 7::8)",
+    "smoke_split": "first calibration-training batch only",
+    "real_reference": "first 64 names in road_prior_geometry/static_seed0/reference_manifest.json, in order",
+    "confirmation": false,
+    "closed_loop": false
+  },
+  "target": {
+    "minimum_vehicle_count": 3,
+    "minimum_centerline_offset_m": 0.35,
+    "maximum_aligned_offset_m": 2.0,
+    "nearest_aligned_slack_m": 0.1,
+    "minimum_heading_cosine": 0.7071067811865476,
+    "request_m": 0.2,
+    "assignment": "one vehicle with largest eligible offset, toward nearest aligned segment; tie by original token index",
+    "tolerance_m": 0.05
+  },
+  "optimization": {
+    "local_agent_budget": 3,
+    "max_scene_latent_l2_ae": 0.16,
+    "predictor_damping": 0.00001,
+    "protection_weight": 25.0,
+    "random_seed": 42637,
+    "bootstrap_seed": 32611,
+    "bootstrap_replicates": 10000,
+    "finite_difference_step": 0.005,
+    "target_xy_unit_m": 0.05
+  },
+  "guardrails": {
+    "background_max_xy_m": 0.05,
+    "max_speed_change_mps": 0.25,
+    "max_heading_change_rad": 0.05,
+    "max_box_dimension_change_m": 0.10,
+    "map_unchanged": true,
+    "all_type_predictions_unchanged": true,
+    "new_vehicle_collision_pairs_allowed": 0
+  },
+  "arms": {
+    "E0_official": "official anchor",
+    "E1_finetune": "reuse historical equal-step 3-seed control; objective absent for these historical outputs",
+    "E2_spacing": "reuse same-source exact nearest-bin geometric candidate",
+    "E3_topology": "separate observational development screening if locality is inconclusive",
+    "E4_target": "target token only, target-XY solve",
+    "E4_local": "same 3 editable tokens as E4_protected, target-XY solve",
+    "E4_protected": "same 3 editable tokens, protect all non-target XY plus all other continuous states",
+    "E4_direct": "position-only direct edit, task ceiling with same collision checks",
+    "E5_rules": "deferred pending valid paired map labels and trajectories",
+    "E6_joint": "deferred pending component evidence",
+    "E7_random": "same per-scene latent L2 as E4_protected, uniform direction on same editable token subspace"
+  },
+  "analysis": {
+    "primary": "eligible scene joint success (target error within tolerance and all guardrails); two paired contrasts vs E4_local and E4_target",
+    "success_threshold": "GO only with at least 30 eligible scenes, joint success >= 50%, both improvements >= 10 pp, both Holm-adjusted sign-test p < 0.05, and no new vehicle collision pairs across all scenes",
+    "hold_threshold": "otherwise HOLD when joint success >= 20% with >= 30 eligible scenes; also HOLD when fewer than 30 eligible scenes",
+    "no_go_threshold": "NO-GO for current linear solve when joint success < 20% with >= 30 eligible scenes",
+    "secondary": "all-scene static distributions and eligible-scene target/side-effect estimates with pointwise paired bootstrap; only two primary tests corrected, secondary exploratory",
+    "no_target_handling": "keep original scene in all newly evaluated arms and archive status; report eligibility and all-source intention-to-edit denominator"
+  }
+}

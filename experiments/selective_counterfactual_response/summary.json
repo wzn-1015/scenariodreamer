@@ -1,0 +1,232 @@
+{
+  "decision": "NO-GO",
+  "rerun_old_baseline": false,
+  "diagnostic_scenes": 3,
+  "archived_eligible_scenes": 48,
+  "new_editor_comparisons": 0,
+  "new_generated_scenes": 0,
+  "confirmation_used": false,
+  "closed_loop": false,
+  "diagnostic": "diagnostic/summary.json",
+  "figures": "figures/sensitivity_diagnostic.png",
+  "gpu_peak_allocated_mib": 189.6015625,
+  "gpu_peak_reserved_mib": 230.0,
+  "elapsed_seconds": 14.354984299978241,
+  "historic": {
+    "E4_target": {
+      "joint_success": 35,
+      "target_success": 38,
+      "mean_background_max_m": 0.008376246135943196,
+      "failure_counts": {
+        "target": 10,
+        "background": 2,
+        "speed": 3
+      },
+      "target_failures_at_radius": 5,
+      "background_argmax_vehicle_archived": false
+    },
+    "E4_protected": {
+      "joint_success": 31,
+      "target_success": 31,
+      "mean_background_max_m": 0.0018037747805124127,
+      "failure_counts": {
+        "target": 17
+      },
+      "target_failures_at_radius": 14,
+      "background_argmax_vehicle_archived": false
+    },
+    "E4_direct": {
+      "joint_success": 48,
+      "target_success": 48,
+      "mean_background_max_m": 0.0,
+      "failure_counts": {},
+      "target_failures_at_radius": 0,
+      "background_argmax_vehicle_archived": false
+    }
+  },
+  "diagnostic_effects": [
+    {
+      "scene": "0_7",
+      "target_token": 3,
+      "actual_max_probe": {
+        "token": 2,
+        "distance_m": 5.915447235107422,
+        "pre_edit_traffic": false,
+        "closest_time_s": 0.0,
+        "closest_distance_m": 5.915447235107422,
+        "sensitivity_xy_m_per_ae": 1.6668446320030328,
+        "sensitivity_scaled_state_per_ae": 33.925067900577496,
+        "archived_single_linear_pred_m": 0.011364538840235054,
+        "probe_actual_m": 0.031519826501607895,
+        "probe_directional_pred_m": 0.03429063232777903
+      },
+      "largest_archived_single_linear_prediction": {
+        "token": 2,
+        "distance_m": 5.915447235107422,
+        "pre_edit_traffic": false,
+        "closest_time_s": 0.0,
+        "closest_distance_m": 5.915447235107422,
+        "sensitivity_xy_m_per_ae": 1.6668446320030328,
+        "sensitivity_scaled_state_per_ae": 33.925067900577496,
+        "archived_single_linear_pred_m": 0.011364538840235054,
+        "probe_actual_m": 0.031519826501607895,
+        "probe_directional_pred_m": 0.03429063232777903
+      },
+      "archived_single_actual_max_m": 0.01108897477388382,
+      "far_above_1mm": [
+        {
+          "token": 9,
+          "distance_m": 12.059682846069336,
+          "pre_edit_traffic": false,
+          "closest_time_s": 3.0,
+          "closest_distance_m": 10.970599174499512,
+          "sensitivity_xy_m_per_ae": 0.217670322245001,
+          "sensitivity_scaled_state_per_ae": 6.601345673996795,
+          "archived_single_linear_pred_m": 0.001360309971054711,
+          "probe_actual_m": 0.003012852044776082,
+          "probe_directional_pred_m": 0.003074068275577961
+        },
+        {
+          "token": 10,
+          "distance_m": 19.292631149291992,
+          "pre_edit_traffic": false,
+          "closest_time_s": 0.0,
+          "closest_distance_m": 19.292631149291992,
+          "sensitivity_xy_m_per_ae": 0.22449214141035392,
+          "sensitivity_scaled_state_per_ae": 5.154173674027218,
+          "archived_single_linear_pred_m": 0.0015319688207781701,
+          "probe_actual_m": 0.004688206594437361,
+          "probe_directional_pred_m": 0.005007224894792344
+        }
+      ],
+      "within_scene_spearman": 0.9930069930069931
+    },
+    {
+      "scene": "0_47",
+      "target_token": 6,
+      "actual_max_probe": {
+        "token": 4,
+        "distance_m": 22.037141799926758,
+        "pre_edit_traffic": false,
+        "closest_time_s": 0.0,
+        "closest_distance_m": 22.037141799926758,
+        "sensitivity_xy_m_per_ae": 0.006614444904622742,
+        "sensitivity_scaled_state_per_ae": 0.2582496886623784,
+        "archived_single_linear_pred_m": 8.125535153056073e-05,
+        "probe_actual_m": 0.00026398320915177464,
+        "probe_directional_pred_m": 0.0002555757423005206
+      },
+      "largest_archived_single_linear_prediction": {
+        "token": 8,
+        "distance_m": 14.068838119506836,
+        "pre_edit_traffic": false,
+        "closest_time_s": 0.0,
+        "closest_distance_m": 14.068838119506836,
+        "sensitivity_xy_m_per_ae": 0.008103997958593847,
+        "sensitivity_scaled_state_per_ae": 0.16272653084953861,
+        "archived_single_linear_pred_m": 0.00010569370773422574,
+        "probe_actual_m": 0.00021257312619127333,
+        "probe_directional_pred_m": 0.0002183920791515755
+      },
+      "archived_single_actual_max_m": 0.0001114289989345707,
+      "far_above_1mm": [],
+      "within_scene_spearman": 0.880952380952381
+    },
+    {
+      "scene": "3_87",
+      "target_token": 7,
+      "actual_max_probe": {
+        "token": 9,
+        "distance_m": 13.951664924621582,
+        "pre_edit_traffic": false,
+        "closest_time_s": 0.0,
+        "closest_distance_m": 13.951664924621582,
+        "sensitivity_xy_m_per_ae": 0.16784390050716083,
+        "sensitivity_scaled_state_per_ae": 4.8589512718964265,
+        "archived_single_linear_pred_m": 0.010631485813497593,
+        "probe_actual_m": 0.004495132248848677,
+        "probe_directional_pred_m": 0.004524307036402216
+      },
+      "largest_archived_single_linear_prediction": {
+        "token": 6,
+        "distance_m": 10.615120887756348,
+        "pre_edit_traffic": false,
+        "closest_time_s": 3.0,
+        "closest_distance_m": 9.659101486206055,
+        "sensitivity_xy_m_per_ae": 0.19508438829431352,
+        "sensitivity_scaled_state_per_ae": 10.588711525974595,
+        "archived_single_linear_pred_m": 0.012479557205022534,
+        "probe_actual_m": 0.003475500037893653,
+        "probe_directional_pred_m": 0.0068569576966610426
+      },
+      "archived_single_actual_max_m": 0.02306423708796501,
+      "far_above_1mm": [
+        {
+          "token": 2,
+          "distance_m": 38.00872039794922,
+          "pre_edit_traffic": false,
+          "closest_time_s": 3.0,
+          "closest_distance_m": 13.075286865234375,
+          "sensitivity_xy_m_per_ae": 0.0740242540336465,
+          "sensitivity_scaled_state_per_ae": 3.222669465711994,
+          "archived_single_linear_pred_m": 0.0054161091245093825,
+          "probe_actual_m": 0.002588229952380061,
+          "probe_directional_pred_m": 0.002646063702066458
+        },
+        {
+          "token": 3,
+          "distance_m": 28.214189529418945,
+          "pre_edit_traffic": false,
+          "closest_time_s": 3.0,
+          "closest_distance_m": 24.544347763061523,
+          "sensitivity_xy_m_per_ae": 0.0412644485786171,
+          "sensitivity_scaled_state_per_ae": 4.440867952009616,
+          "archived_single_linear_pred_m": 0.00263651866129653,
+          "probe_actual_m": 0.0010852027917280793,
+          "probe_directional_pred_m": 0.0012811154798727784
+        },
+        {
+          "token": 5,
+          "distance_m": 13.074850082397461,
+          "pre_edit_traffic": false,
+          "closest_time_s": 0.7332668900489807,
+          "closest_distance_m": 7.902667999267578,
+          "sensitivity_xy_m_per_ae": 0.039244390725329925,
+          "sensitivity_scaled_state_per_ae": 1.8966759880327035,
+          "archived_single_linear_pred_m": 0.0027327908975786283,
+          "probe_actual_m": 0.0011773662408813834,
+          "probe_directional_pred_m": 0.0012102666326122156
+        },
+        {
+          "token": 9,
+          "distance_m": 13.951664924621582,
+          "pre_edit_traffic": false,
+          "closest_time_s": 0.0,
+          "closest_distance_m": 13.951664924621582,
+          "sensitivity_xy_m_per_ae": 0.16784390050716083,
+          "sensitivity_scaled_state_per_ae": 4.8589512718964265,
+          "archived_single_linear_pred_m": 0.010631485813497593,
+          "probe_actual_m": 0.004495132248848677,
+          "probe_directional_pred_m": 0.004524307036402216
+        }
+      ],
+      "within_scene_spearman": 0.9333333333333332
+    }
+  ],
+  "role_selection_stage": "not_run_due_to_failed_numeric_gate",
+  "diagnostic_input_hashes": {
+    "code_sha256": "80c8751c6439c006126e527025e0dea41162b644de37830fd19c9ce6f4d43b7d",
+    "protocol_sha256": "c005bbef39463f150f95afadbd1183f5a0622d85ef1450f2fd2015d62e68db85",
+    "old_protocol_sha256": "a7e5e770d2c8564921b15ce0e09a71497b3b3404938e3d7ffdc841857688f6cd",
+    "archive_sha256": "049fe848b225aa9041ae6fc33dc8e5c85e2af5dd0e8cc7c43d3a8d84587e8672",
+    "asset_hashes": {
+      "ae": "3c3033a107de727ca1c2399a8e0df107e5eb1a84bce3d7e18cc2e01698ccf6ac",
+      "ldm": "06a1a65e9949f55c3398aeadacde388b03a6705f2661bc273cf43e7319de4cd5"
+    },
+    "scene_ids": [
+      "0_7",
+      "0_47",
+      "3_87"
+    ]
+  }
+}

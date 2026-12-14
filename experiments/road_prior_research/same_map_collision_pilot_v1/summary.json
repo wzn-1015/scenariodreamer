@@ -1,0 +1,916 @@
+{
+  "status": "complete",
+  "extension_gate_passed": false,
+  "reproducibility": {
+    "exact_archived_vehicle_fields": {
+      "id": true,
+      "world": false,
+      "yaw": false,
+      "length": false,
+      "width": false,
+      "speed": false,
+      "corners_world": false,
+      "lane_id": true,
+      "g0": false,
+      "g1": false
+    },
+    "max_xy_error_m": 2.0805581016247743e-05,
+    "exact_collision_pairs": false,
+    "exact_archived_reproducibility": false,
+    "normalized_old_tensor_archived": false
+  },
+  "adapter": {
+    "all_output_latents_unique": true,
+    "all_output_rows_unique": true,
+    "all_vehicle_label_counts_match_valid_vehicle_rows": true,
+    "total_decoded_tokens_by_class": {
+      "0": 356,
+      "1": 11,
+      "2": 5
+    },
+    "invalid_tokens": 0,
+    "all_condition_latents_fixed": true,
+    "map_condition_hash_invariant_each_scene": true,
+    "max_inverse_error": 1.9073486328125e-06,
+    "max_observed_input_roundtrip_error": 3.552713678800501e-15,
+    "max_reconstruction_p95_m": 0.11077402461478003,
+    "max_independent_area_error_m2": 1.6332490915260678e-12,
+    "max_official_corner_error_m": 1.8189894035458565e-12
+  },
+  "anchor_real": {
+    "scenes": 1,
+    "vehicles": 34,
+    "vehicle_pairs": 561,
+    "collision_scenes": 0,
+    "collision_pairs": 0,
+    "total_intersection_m2": 0,
+    "max_pair_intersection_m2": 0.0,
+    "official_circle_implicated_vehicles": 0,
+    "boundary_crossing": {
+      "neither": 28,
+      "NA": 6
+    }
+  },
+  "rates": {
+    "real_matched": {
+      "scenes": 8,
+      "vehicles": 98,
+      "vehicle_pairs": 933,
+      "collision_scenes": 0,
+      "collision_pairs": 0,
+      "total_intersection_m2": 0,
+      "max_pair_intersection_m2": 0.0,
+      "official_circle_implicated_vehicles": 0,
+      "boundary_crossing": {
+        "neither": 42,
+        "NA": 54,
+        "right": 2
+      },
+      "official_collision_rate_exact_function": 0.0
+    },
+    "real_full_crop": {
+      "scenes": 8,
+      "vehicles": 179,
+      "vehicle_pairs": 2743,
+      "collision_scenes": 0,
+      "collision_pairs": 0,
+      "total_intersection_m2": 0,
+      "max_pair_intersection_m2": 0.0,
+      "official_circle_implicated_vehicles": 0,
+      "boundary_crossing": {
+        "neither": 43,
+        "NA": 133,
+        "right": 3
+      },
+      "official_collision_rate_exact_function": 0.0
+    },
+    "generated": {
+      "scenes": 24,
+      "vehicles": 293,
+      "vehicle_pairs": 2769,
+      "collision_scenes": 8,
+      "collision_pairs": 20,
+      "total_intersection_m2": 41.987597480816035,
+      "max_pair_intersection_m2": 8.737600744211301,
+      "official_circle_implicated_vehicles": 34,
+      "boundary_crossing": {
+        "neither": 107,
+        "NA": 160,
+        "left": 15,
+        "right": 11
+      },
+      "official_collision_rate_exact_function": 0.11604095563139932
+    }
+  },
+  "windows": [
+    {
+      "scenario_id": "ddccce7cd2a1ad41",
+      "record_index": 116,
+      "frame": 10,
+      "reference_lane_id": 176,
+      "initial_supported_boxes": 6,
+      "map_sha256": "aec9f46b5b6fc1c0fc77af301dd51a51329c69e893f2375502c2090a1a7eba1e",
+      "features": [
+        33,
+        9,
+        11,
+        0.05362010650997682,
+        12,
+        0
+      ],
+      "observed_matched": {
+        "scenes": 1,
+        "vehicles": 11,
+        "vehicle_pairs": 55,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "neither": 6,
+          "NA": 5
+        }
+      },
+      "observed_full": {
+        "scenes": 1,
+        "vehicles": 11,
+        "vehicle_pairs": 55,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "neither": 6,
+          "NA": 5
+        }
+      },
+      "generated": [
+        {
+          "scenes": 1,
+          "vehicles": 11,
+          "vehicle_pairs": 55,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 4,
+            "NA": 7
+          },
+          "seed": 261213
+        },
+        {
+          "scenes": 1,
+          "vehicles": 11,
+          "vehicle_pairs": 55,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 5,
+            "NA": 6
+          },
+          "seed": 261214
+        },
+        {
+          "scenes": 1,
+          "vehicles": 10,
+          "vehicle_pairs": 45,
+          "collision_scenes": 1,
+          "collision_pairs": 1,
+          "total_intersection_m2": 8.737600744211301,
+          "max_pair_intersection_m2": 8.737600744211301,
+          "official_circle_implicated_vehicles": 2,
+          "boundary_crossing": {
+            "neither": 5,
+            "NA": 5
+          },
+          "seed": 261215
+        }
+      ]
+    },
+    {
+      "scenario_id": "e2231717633fd3f7",
+      "record_index": 21,
+      "frame": 10,
+      "reference_lane_id": 60,
+      "initial_supported_boxes": 4,
+      "map_sha256": "5502fb1a519f7b85e27ebefdcb06a161ec8005ad7b40d61c634f18eb4e614278",
+      "features": [
+        2,
+        2,
+        51,
+        0.00433471090619166,
+        206,
+        27
+      ],
+      "observed_matched": {
+        "scenes": 1,
+        "vehicles": 5,
+        "vehicle_pairs": 10,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "neither": 4,
+          "NA": 1
+        }
+      },
+      "observed_full": {
+        "scenes": 1,
+        "vehicles": 51,
+        "vehicle_pairs": 1275,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 47,
+          "neither": 4
+        }
+      },
+      "generated": [
+        {
+          "scenes": 1,
+          "vehicles": 5,
+          "vehicle_pairs": 10,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 4,
+            "NA": 1
+          },
+          "seed": 261213
+        },
+        {
+          "scenes": 1,
+          "vehicles": 1,
+          "vehicle_pairs": 0,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 1
+          },
+          "seed": 261214
+        },
+        {
+          "scenes": 1,
+          "vehicles": 3,
+          "vehicle_pairs": 3,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 2,
+            "left": 1
+          },
+          "seed": 261215
+        }
+      ]
+    },
+    {
+      "scenario_id": "6cb00ec405c8fcbd",
+      "record_index": 64,
+      "frame": 10,
+      "reference_lane_id": 137,
+      "initial_supported_boxes": 10,
+      "map_sha256": "1a8d13bf6517b2354b60776f4bb964778efebb1df00b98b3d372a9667c8674db",
+      "features": [
+        52,
+        20,
+        37,
+        0.10985279319375782,
+        81,
+        9
+      ],
+      "observed_matched": {
+        "scenes": 1,
+        "vehicles": 25,
+        "vehicle_pairs": 300,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 16,
+          "neither": 9
+        }
+      },
+      "observed_full": {
+        "scenes": 1,
+        "vehicles": 37,
+        "vehicle_pairs": 666,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 27,
+          "neither": 10
+        }
+      },
+      "generated": [
+        {
+          "scenes": 1,
+          "vehicles": 24,
+          "vehicle_pairs": 276,
+          "collision_scenes": 1,
+          "collision_pairs": 4,
+          "total_intersection_m2": 1.5775902349132331,
+          "max_pair_intersection_m2": 0.7848501303119164,
+          "official_circle_implicated_vehicles": 4,
+          "boundary_crossing": {
+            "NA": 16,
+            "neither": 3,
+            "right": 3,
+            "left": 2
+          },
+          "seed": 261213
+        },
+        {
+          "scenes": 1,
+          "vehicles": 25,
+          "vehicle_pairs": 300,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "NA": 14,
+            "left": 4,
+            "neither": 4,
+            "right": 3
+          },
+          "seed": 261214
+        },
+        {
+          "scenes": 1,
+          "vehicles": 24,
+          "vehicle_pairs": 276,
+          "collision_scenes": 1,
+          "collision_pairs": 4,
+          "total_intersection_m2": 8.223581935526827,
+          "max_pair_intersection_m2": 4.803642755857459,
+          "official_circle_implicated_vehicles": 6,
+          "boundary_crossing": {
+            "NA": 13,
+            "right": 3,
+            "neither": 6,
+            "left": 2
+          },
+          "seed": 261215
+        }
+      ]
+    },
+    {
+      "scenario_id": "2214e8ad712acc55",
+      "record_index": 91,
+      "frame": 10,
+      "reference_lane_id": 63,
+      "initial_supported_boxes": 2,
+      "map_sha256": "b6d40442bdc7d8752699340b00857ea304f2c9942cc830e85e384d3b73ba6d2e",
+      "features": [
+        4,
+        3,
+        9,
+        0.0018725091232906499,
+        1,
+        1
+      ],
+      "observed_matched": {
+        "scenes": 1,
+        "vehicles": 5,
+        "vehicle_pairs": 10,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 3,
+          "right": 2
+        }
+      },
+      "observed_full": {
+        "scenes": 1,
+        "vehicles": 9,
+        "vehicle_pairs": 36,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 7,
+          "right": 2
+        }
+      },
+      "generated": [
+        {
+          "scenes": 1,
+          "vehicles": 6,
+          "vehicle_pairs": 15,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "NA": 3,
+            "neither": 3
+          },
+          "seed": 261213
+        },
+        {
+          "scenes": 1,
+          "vehicles": 6,
+          "vehicle_pairs": 15,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "NA": 4,
+            "neither": 1,
+            "right": 1
+          },
+          "seed": 261214
+        },
+        {
+          "scenes": 1,
+          "vehicles": 6,
+          "vehicle_pairs": 15,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "NA": 3,
+            "neither": 3
+          },
+          "seed": 261215
+        }
+      ]
+    },
+    {
+      "scenario_id": "b92e6d222d613530",
+      "record_index": 79,
+      "frame": 10,
+      "reference_lane_id": 111,
+      "initial_supported_boxes": 2,
+      "map_sha256": "6019c64f1a27a0bde25fa8fc800e91307929a4f4320497f98b9e2d5f2fce9f9d",
+      "features": [
+        12,
+        4,
+        12,
+        0.13328394091885923,
+        9,
+        1
+      ],
+      "observed_matched": {
+        "scenes": 1,
+        "vehicles": 2,
+        "vehicle_pairs": 1,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "neither": 1,
+          "NA": 1
+        }
+      },
+      "observed_full": {
+        "scenes": 1,
+        "vehicles": 12,
+        "vehicle_pairs": 66,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "right": 1,
+          "NA": 10,
+          "neither": 1
+        }
+      },
+      "generated": [
+        {
+          "scenes": 1,
+          "vehicles": 5,
+          "vehicle_pairs": 10,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 3,
+            "NA": 2
+          },
+          "seed": 261213
+        },
+        {
+          "scenes": 1,
+          "vehicles": 3,
+          "vehicle_pairs": 3,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 1,
+            "NA": 2
+          },
+          "seed": 261214
+        },
+        {
+          "scenes": 1,
+          "vehicles": 2,
+          "vehicle_pairs": 1,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 1,
+            "NA": 1
+          },
+          "seed": 261215
+        }
+      ]
+    },
+    {
+      "scenario_id": "986a304dd53d101c",
+      "record_index": 92,
+      "frame": 10,
+      "reference_lane_id": 126,
+      "initial_supported_boxes": 14,
+      "map_sha256": "132caddf89845289667058a8d736d4b9c2816a136a8b24990f283f18fd0b4317",
+      "features": [
+        27,
+        3,
+        28,
+        0.022179503118738446,
+        96,
+        0
+      ],
+      "observed_matched": {
+        "scenes": 1,
+        "vehicles": 26,
+        "vehicle_pairs": 325,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "neither": 14,
+          "NA": 12
+        }
+      },
+      "observed_full": {
+        "scenes": 1,
+        "vehicles": 28,
+        "vehicle_pairs": 378,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 14,
+          "neither": 14
+        }
+      },
+      "generated": [
+        {
+          "scenes": 1,
+          "vehicles": 26,
+          "vehicle_pairs": 325,
+          "collision_scenes": 1,
+          "collision_pairs": 3,
+          "total_intersection_m2": 3.9508782032844465,
+          "max_pair_intersection_m2": 2.272254869736427,
+          "official_circle_implicated_vehicles": 6,
+          "boundary_crossing": {
+            "neither": 13,
+            "NA": 13
+          },
+          "seed": 261213
+        },
+        {
+          "scenes": 1,
+          "vehicles": 25,
+          "vehicle_pairs": 300,
+          "collision_scenes": 1,
+          "collision_pairs": 2,
+          "total_intersection_m2": 7.715310442749249,
+          "max_pair_intersection_m2": 6.185986700379171,
+          "official_circle_implicated_vehicles": 4,
+          "boundary_crossing": {
+            "neither": 14,
+            "NA": 11
+          },
+          "seed": 261214
+        },
+        {
+          "scenes": 1,
+          "vehicles": 26,
+          "vehicle_pairs": 325,
+          "collision_scenes": 1,
+          "collision_pairs": 2,
+          "total_intersection_m2": 8.79405276746316,
+          "max_pair_intersection_m2": 5.340267730949033,
+          "official_circle_implicated_vehicles": 4,
+          "boundary_crossing": {
+            "neither": 19,
+            "NA": 5,
+            "left": 1,
+            "right": 1
+          },
+          "seed": 261215
+        }
+      ]
+    },
+    {
+      "scenario_id": "935956ccfb265d5e",
+      "record_index": 122,
+      "frame": 10,
+      "reference_lane_id": 161,
+      "initial_supported_boxes": 2,
+      "map_sha256": "8a571dfc039367808942185124b70d1321660cf35ed75bc910ff484c4ed03a76",
+      "features": [
+        45,
+        14,
+        9,
+        0.10829668554030604,
+        8,
+        2
+      ],
+      "observed_matched": {
+        "scenes": 1,
+        "vehicles": 2,
+        "vehicle_pairs": 1,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "neither": 2
+        }
+      },
+      "observed_full": {
+        "scenes": 1,
+        "vehicles": 9,
+        "vehicle_pairs": 36,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 7,
+          "neither": 2
+        }
+      },
+      "generated": [
+        {
+          "scenes": 1,
+          "vehicles": 2,
+          "vehicle_pairs": 1,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 1,
+            "NA": 1
+          },
+          "seed": 261213
+        },
+        {
+          "scenes": 1,
+          "vehicles": 2,
+          "vehicle_pairs": 1,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 1,
+            "NA": 1
+          },
+          "seed": 261214
+        },
+        {
+          "scenes": 1,
+          "vehicles": 2,
+          "vehicle_pairs": 1,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "neither": 1,
+            "NA": 1
+          },
+          "seed": 261215
+        }
+      ]
+    },
+    {
+      "scenario_id": "54e0aca7a01e9e04",
+      "record_index": 17,
+      "frame": 10,
+      "reference_lane_id": 264,
+      "initial_supported_boxes": 6,
+      "map_sha256": "4dec585278b63d6c240a28195a6155f4a8d305ce0426c118bed45a8ec4844f1a",
+      "features": [
+        32,
+        8,
+        22,
+        0.06581553489148417,
+        30,
+        3
+      ],
+      "observed_matched": {
+        "scenes": 1,
+        "vehicles": 22,
+        "vehicle_pairs": 231,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 16,
+          "neither": 6
+        }
+      },
+      "observed_full": {
+        "scenes": 1,
+        "vehicles": 22,
+        "vehicle_pairs": 231,
+        "collision_scenes": 0,
+        "collision_pairs": 0,
+        "total_intersection_m2": 0,
+        "max_pair_intersection_m2": 0.0,
+        "official_circle_implicated_vehicles": 0,
+        "boundary_crossing": {
+          "NA": 16,
+          "neither": 6
+        }
+      },
+      "generated": [
+        {
+          "scenes": 1,
+          "vehicles": 23,
+          "vehicle_pairs": 253,
+          "collision_scenes": 1,
+          "collision_pairs": 3,
+          "total_intersection_m2": 2.198851189838621,
+          "max_pair_intersection_m2": 1.1115323772332335,
+          "official_circle_implicated_vehicles": 6,
+          "boundary_crossing": {
+            "NA": 19,
+            "neither": 2,
+            "left": 2
+          },
+          "seed": 261213
+        },
+        {
+          "scenes": 1,
+          "vehicles": 22,
+          "vehicle_pairs": 231,
+          "collision_scenes": 0,
+          "collision_pairs": 0,
+          "total_intersection_m2": 0,
+          "max_pair_intersection_m2": 0.0,
+          "official_circle_implicated_vehicles": 0,
+          "boundary_crossing": {
+            "NA": 15,
+            "left": 2,
+            "neither": 5
+          },
+          "seed": 261214
+        },
+        {
+          "scenes": 1,
+          "vehicles": 23,
+          "vehicle_pairs": 253,
+          "collision_scenes": 1,
+          "collision_pairs": 1,
+          "total_intersection_m2": 0.7897319628291943,
+          "max_pair_intersection_m2": 0.7897319628291943,
+          "official_circle_implicated_vehicles": 2,
+          "boundary_crossing": {
+            "NA": 17,
+            "neither": 5,
+            "left": 1
+          },
+          "seed": 261215
+        }
+      ]
+    }
+  ],
+  "seed_rechecks": [
+    {
+      "scenes": 1,
+      "vehicles": 21,
+      "vehicle_pairs": 210,
+      "collision_scenes": 1,
+      "collision_pairs": 2,
+      "total_intersection_m2": 0.7423898028722998,
+      "max_pair_intersection_m2": 0.6651945835348094,
+      "official_circle_implicated_vehicles": 2,
+      "boundary_crossing": {
+        "neither": 15,
+        "right": 2,
+        "left": 1,
+        "NA": 3
+      },
+      "seed": 261213,
+      "pair_ids": [
+        [
+          5,
+          7
+        ],
+        [
+          14,
+          16
+        ]
+      ]
+    },
+    {
+      "scenes": 1,
+      "vehicles": 21,
+      "vehicle_pairs": 210,
+      "collision_scenes": 0,
+      "collision_pairs": 0,
+      "total_intersection_m2": 0,
+      "max_pair_intersection_m2": 0.0,
+      "official_circle_implicated_vehicles": 0,
+      "boundary_crossing": {
+        "neither": 14,
+        "NA": 5,
+        "left": 2
+      },
+      "seed": 261214,
+      "pair_ids": []
+    },
+    {
+      "scenes": 1,
+      "vehicles": 21,
+      "vehicle_pairs": 210,
+      "collision_scenes": 1,
+      "collision_pairs": 1,
+      "total_intersection_m2": 0.1271932053346948,
+      "max_pair_intersection_m2": 0.1271932053346948,
+      "official_circle_implicated_vehicles": 2,
+      "boundary_crossing": {
+        "neither": 19,
+        "NA": 1,
+        "right": 1
+      },
+      "seed": 261215,
+      "pair_ids": [
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  ],
+  "draws_with_obb_overlap": 8,
+  "failure_count": 10
+}

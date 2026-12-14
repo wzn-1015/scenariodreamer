@@ -1,0 +1,8 @@
+{
+  "status": "gated_unimplemented",
+  "stage": 6,
+  "requires": "Stage 4 controller complementarity gate and verified dynamic acceptance before schema implementation.",
+  "field_definitions": null,
+  "records_generated": 0,
+  "stage4_raw_trajectory_location": "experiment_results/controller_complementarity/"
+}

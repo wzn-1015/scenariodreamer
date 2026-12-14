@@ -1,0 +1,10 @@
+{
+  "status": "not_estimable_no_completed_formal_cohort",
+  "prespecified": {
+    "window_bootstrap_n": 4000,
+    "seed": 261219,
+    "holm": "five paired M5 comparisons per endpoint"
+  },
+  "eval_window_count": 0,
+  "comparisons_M5_minus_other": null
+}

@@ -1,0 +1,11 @@
+﻿arm,n,steps,hit,confirmed_hit,low_ttc,event_yield,valid_yield,other,kin,both_edges,road_unknown,road_flag
+native,35,1923,0,0,4,0,0,3,1,2,18,0
+control,35,1907,0,0,3,0,0,5,35,1,18,0
+tilt,35,1907,0,0,3,0,0,2,35,1,18,0
+route,35,1993,0,0,2,1,0,1,15,3,18,3
+brake,35,2301,0,0,14,8,0,7,35,3,18,2
+long,35,2301,0,0,14,8,0,3,35,3,18,2
+extend,35,2442,1,0,20,10,1,1,35,3,17,2
+bounded_fixed,35,2046,0,0,10,3,0,2,35,3,18,3
+bounded_adaptive,35,2000,1,0,4,1,0,1,35,3,18,3
+mass_gated_adaptive,35,1991,0,0,5,2,0,1,35,2,18,2

@@ -1,0 +1,131 @@
+{
+  "version": "1.0.0",
+  "cutoff": "2026-12-11 America/Los_Angeles",
+  "status": "registered before executing new analysis; historical marginal results already known",
+  "primary": "Generator-aware joint first-hit controllability with paired intervention witnesses",
+  "scope": "exploratory archived static shift only",
+  "unit": "generated source; dependence resampled by latent generation batch",
+  "stage1": {
+    "hypothesis": "The protected editor recovers enough single-token joint failures, and first-attempt constraint signatures identify where to spend a fixed rescue quota.",
+    "source": "experiments/topology_relational_intervention/pilot_v3",
+    "expected_sources": 64,
+    "expected_eligible": 48,
+    "archive_arms": [
+      "E0_official",
+      "E2_spacing",
+      "E4_target",
+      "E4_local",
+      "E4_protected",
+      "E4_direct",
+      "E7_random"
+    ],
+    "random_seeds": {
+      "bootstrap": 20261211,
+      "quota_policy": 15341
+    },
+    "quota": 6,
+    "fold": "leave-one-generation-batch-out",
+    "bootstrap_replicates": 10000,
+    "prior_strength": 4,
+    "model": "Within first-arm failures, group by target-only, guard-only, or both. Estimate second-arm success with category count, shrunk to a Beta(1,1)-smoothed training global mean. Use LOBO for proper score and rank.",
+    "baselines": [
+      "single token only",
+      "protected only",
+      "geometry exact spacing",
+      "local unconstrained editor",
+      "direct XY witness",
+      "random quota expected exactly",
+      "smallest first target error quota",
+      "largest first background displacement quota"
+    ],
+    "ablation": "pooled LOBO second-arm rate",
+    "metrics": [
+      "target and joint success",
+      "second-arm rescue",
+      "Brier and log loss",
+      "paired cluster bootstrap intervals",
+      "max background delta",
+      "new static collision pairs",
+      "box/speed/heading guard exceedances",
+      "edit radius saturation"
+    ],
+    "primary_comparisons": [
+      "equal-quota learned route vs strongest rank fixed on historical evaluation",
+      "Brier vs pooled out-of-fold"
+    ],
+    "gate": {
+      "GO": "At least 4/48 protected rescues, learned quota recovers at least two more sources than strongest comparator, 95% interval lower bound strictly above zero vs each rank heuristic, and Brier improvement at least 0.02.",
+      "HOLD": "At least 4 rescues and both point improvements are positive, but effect size or interval fails GO.",
+      "NO_GO": "Fewer than 4 rescues, no routing gain, or no Brier gain; applies to this static pair and feature set, not universal controllability."
+    },
+    "expected_failure_modes": [
+      "no complementarity",
+      "too few class labels",
+      "model scores collapse to global",
+      "geometry-only shortcut",
+      "different offline cost than candidate counts",
+      "known historical cohort"
+    ]
+  },
+  "pilot": {
+    "authorized_only_if_stage1_go": true,
+    "independent_source_requirement": "source ID and serialized geometry/latent hash unmatched, generator seed namespace distinct, recording grouped; never query or enumerate confirmation source",
+    "min_development_sources": 120,
+    "target_development_sources": 192,
+    "groups": [
+      "following/braking",
+      "merge/cut-in",
+      "crossing/yield"
+    ],
+    "split": "source grouped, 96 fit / 48 calibration / 48 blind development, preferably disjoint log recordings; if fewer than 120 mark unavailable",
+    "seeds": [
+      1103,
+      1729,
+      3253,
+      4243
+    ],
+    "max_attempts": 8,
+    "horizon_s": 8,
+    "sim_step_s": 0.1,
+    "budget": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "wall clock and GPU seconds"
+    ],
+    "ego": "one frozen IDM checkpoint/configuration for all arms; replay sanity only",
+    "baselines": [
+      "original Scenario Dreamer+CtRL-Sim",
+      "single token initializer+CtRL-Sim",
+      "exact-spacing geometry initializer",
+      "pure token persistence if action outputs compatible",
+      "uniform, fixed portfolio, censored-survival algorithm selection, risk-score-only routing",
+      "compatible public external method only after matched adapter verification"
+    ],
+    "tests": "paired source-cluster bootstrap primary, Holm across predeclared secondary strata, no threshold adjustments on blind dev",
+    "outcomes": [
+      "target and joint event",
+      "non-target collision",
+      "TTC/PET, censor by undefined geometry",
+      "off-road with mapped boundary",
+      "background acceleration and preservation",
+      "kinematic distribution drift",
+      "mechanism coverage",
+      "wall-clock and GPU seconds"
+    ],
+    "gate": "At least +8 percentage points joint yield over strongest matched-budget baseline, one-sided 95% lower bound >0 per primary paired contrast, Brier improves and no >2 pp deterioration in non-target collision/off-road, no reduction in observed mechanism coverage, result stable across seeds and at least 2 strata.",
+    "power_note": "48 blind sources gives coarse resolution. Require positive bounds or HOLD. Use pilot variance and prevalence only to size separate confirmation."
+  },
+  "protected_confirmation": {
+    "count": 1500,
+    "allowed": false
+  },
+  "resources": {
+    "gpu": "local RTX 4060 8 GB when a pilot advances",
+    "cloud": false,
+    "retrain_full_model": false,
+    "rerun_history": false,
+    "stage1_compute": "CPU read-only archived endpoints"
+  }
+}

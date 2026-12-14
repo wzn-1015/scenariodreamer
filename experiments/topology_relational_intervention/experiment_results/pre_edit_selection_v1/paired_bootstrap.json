@@ -1,0 +1,48 @@
+{
+  "phase1": {
+    "G1-G0": {
+      "macro_gain_nat": 0.025787547074907827,
+      "pair_weighted_gain_nat": -0.0012448263901825522,
+      "ci95": [
+        -0.0183531752157451,
+        0.09133908120655182
+      ],
+      "wins": 25,
+      "losses": 26,
+      "p": 1.0,
+      "holm_p": 1.0,
+      "passes": false
+    },
+    "G1-G2": {
+      "macro_gain_nat": 0.03435905321617359,
+      "pair_weighted_gain_nat": 0.0019983520225976908,
+      "ci95": [
+        -0.013090326273295568,
+        0.10793285727211696
+      ],
+      "wins": 26,
+      "losses": 25,
+      "p": 1.0,
+      "holm_p": 1.0,
+      "passes": false
+    },
+    "G1-G3": {
+      "macro_gain_nat": 0.0016628765025124743,
+      "pair_weighted_gain_nat": -0.045925153471283446,
+      "ci95": [
+        -0.03704862475349408,
+        0.05034460946575396
+      ],
+      "wins": 19,
+      "losses": 32,
+      "p": 0.09191454981585423,
+      "holm_p": 0.2757436494475627,
+      "passes": false
+    }
+  },
+  "repetitions": 10000,
+  "seed": 135917,
+  "unit": "original WOMD recording",
+  "multiplicity": "Holm across three exact two-sided paired recording sign tests",
+  "phase2_or_3": "not_run"
+}

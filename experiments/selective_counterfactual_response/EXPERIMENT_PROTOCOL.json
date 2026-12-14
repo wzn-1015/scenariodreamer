@@ -1,0 +1,49 @@
+{
+  "id": "selective_response_v1",
+  "source_population": "48 eligible source IDs from signed historical 64-source locality pilot; archived target token, target shift, weights and public split only",
+  "confirmation": false,
+  "closed_loop": false,
+  "diagnostic": {
+    "scene_selection": "first eligible historical source in each consecutive group of 16 eligible sources",
+    "latent_amplitudes_ae_l2": [0.001, 0.005, 0.02, 0.08, 0.16],
+    "directions_per_scene": 8,
+    "seed": 88241,
+    "numeric_gate": "all three scenes must have finite matrices, maximum position directional Jacobian discrepancy <= 5% at 0.005 AE units, and at least one non-target vehicle with XY Jacobian Frobenius norm > 0.01 m/AE in at least two scenes",
+    "ranking_probe_radius": 0.08,
+    "distant_vehicle_m": 12.0,
+    "observable_motion_m": 0.001
+  },
+  "roles": {
+    "target": "historical eligibility and target token, unchanged",
+    "match_k": "one per arm if at least one non-target satisfies the common pre-edit traffic eligibility and at least one other non-target vehicle remains; zero in every E2-E5 arm otherwise",
+    "traffic_eligibility": "initial distance <= 12 m and either distance <= 5 m or distance <= 4 m at closest approach computed on constant-velocity extrapolation over 0 to 3 s; this is a proximity proxy",
+    "E0": "archived one-token edit. No responder released.",
+    "E1": "archived three-token protected edit. No responder released.",
+    "E2": "allow nearest other vehicle to respond",
+    "E3": "uniform random other vehicle, fixed seed 88242",
+    "E4": "allow the other vehicle with largest target-token XY Jacobian Frobenius norm",
+    "E5": "same sensitivity ranking within the pre-edit traffic-eligible others",
+    "E6": "theory only"
+  },
+  "editor": {
+    "source": "existing locality one-step solve (damping 1e-5, penality weight 25, uses archived 0.20 m request and 0.05 m target tolerance)",
+    "editable_tokens": "E0 original target only. E1 and all E2-E5 share the same frozen target plus two closest vehicle latent slots. Role changes decoded constraints only.",
+    "latent_l2_max": 0.16,
+    "response_xy_release": "E2-E5 set the selected responder XY rows to zero in the soft penalty; all speed, heading and size rows retain their weight for every agent",
+    "shared_evaluation": "replicate all original guards for all agents including 0.05 m per-agent max, no new collision and unchanged predicted types/map; require aggregate all non-target XY vector L2 <= 0.05 m as common total budget. E0/E1 L2 reconstructed exactly from archived all-agent RMS times sqrt(background count).",
+    "static_response_plausibility": "responders moving more than 0.01 m must have passed the same frozen traffic proxy, may not increase their own nearest-centerline distance by more than 0.05 m, and remain subject to all shared guards. Geometry screen only.",
+    "same_world_background_comparison": "use all non-target max displacement when comparing E5 to E0 as role-specific background sets differ"
+  },
+  "inference": {
+    "seed": 88243,
+    "bootstrap_resamples": 10000,
+    "paired_unit": "old generated source",
+    "scope": "exploratory static development evidence",
+    "primary_family": ["E5-E0 all-nontarget max reduction","E5-E1 target success", "E5-E1 joint success", "E5-E2 joint success", "E5-E3 joint success"],
+    "multiplicity": "Holm across five recording-paired two-sided sign tests",
+    "go": "all five primary comparisons pass Holm p <0.05 in the desired direction, the four success-rate differences are >=10 pp, no added collision/map/type failure in E5 and no increase in background all-agent budget violations compared with E0",
+    "no_go": "numerical gate fails, or E5 has no positive joint-success increment over E2 or E3",
+    "hold": "stable local mechanism with positive point gains over matched selectors but GO criteria fail",
+    "time_series_metrics": "N/A. This cache exposes static geometry and instantaneous speed; response dynamics, action success, trajectory error, acceleration, yaw rate and conflict-zone timing are not identified."
+  }
+}

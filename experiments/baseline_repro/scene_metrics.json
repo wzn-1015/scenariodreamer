@@ -1,0 +1,27 @@
+{
+  "n_generated": 50000,
+  "n_ground_truth": 50000,
+  "valid_generated": 50000,
+  "cache": "pre-existing, audited",
+  "metric_implementation": "unmodified official functions; disk-backed unified objects",
+  "seconds": 1652.4217190742493,
+  "lane_metrics": {
+    "route_length_mean": 38.80821365630479,
+    "route_length_std": 13.66512222387309,
+    "endpoint_dist_mean": 0.20499684128506537,
+    "endpoint_dist_std": 0.8051661736076378,
+    "frechet_connectivity": 0.12411425585008887,
+    "frechet_density": 0.24414810532746184,
+    "frechet_reach": 0.3848551608618549,
+    "frechet_convenience": 2.4044732980673618
+  },
+  "agent_metrics": {
+    "nearest_dist_jsd": 0.04754969280969133,
+    "lat_dev_jsd": 0.03171564660810705,
+    "ang_dev_jsd": 0.08579440588666497,
+    "length_jsd": 0.418375425265685,
+    "width_jsd": 0.2912263768677486,
+    "speed_jsd": 0.3805601659375182,
+    "collision_rate": 4.047303720881669
+  }
+}

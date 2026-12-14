@@ -1,0 +1,32 @@
+{
+  "eligible": 22,
+  "observed": 19,
+  "excluded": {
+    "simulation_ended_or_invisible": 3
+  },
+  "observed_by_city": {
+    "austin": 5,
+    "dearborn": 1,
+    "miami": 5,
+    "pittsburgh": 4,
+    "washington-dc": 4
+  },
+  "real_error_m": {
+    "planar_cv": 3.7579183960681872,
+    "centerline_cv": 4.992126609307564,
+    "offset_cv": 4.952915281060932
+  },
+  "sim_error_m": {
+    "planar_cv": 6.636197030706164,
+    "centerline_cv": 5.5378342258030315,
+    "offset_cv": 5.683276521766054
+  },
+  "real_centerline_gain_m": -1.234208213239376,
+  "sim_centerline_gain_m": 1.098362804903132,
+  "sim_gain_minus_real_gain_m": 2.3325710181425077,
+  "scene_ci95_m": [
+    0.12316821983862608,
+    5.258367516608036
+  ],
+  "higher_gain_in_simulation": 12
+}

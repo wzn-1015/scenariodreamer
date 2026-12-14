@@ -1,0 +1,109 @@
+{
+  "n_scene_seed_pairs": 14,
+  "n_distinct_scenes": 14,
+  "observed_success_in_both_orders": 1,
+  "methods": [
+    "original",
+    "envelope",
+    "envelope_ahead",
+    "schedule",
+    "schedule_ahead"
+  ],
+  "reference": "Success observed in at least one listed method for the corresponding order; unseen success may be possible",
+  "metrics": {
+    "constant_velocity": {
+      "ahead": {
+        "n": 14,
+        "predicted_possible": 4,
+        "observed_success_any": 3,
+        "true_positive": 2,
+        "false_positive": 2,
+        "false_negative": 1,
+        "precision": 0.5,
+        "recall": 0.6666666666666666
+      },
+      "behind": {
+        "n": 14,
+        "predicted_possible": 5,
+        "observed_success_any": 4,
+        "true_positive": 3,
+        "false_positive": 2,
+        "false_negative": 1,
+        "precision": 0.6,
+        "recall": 0.75
+      }
+    },
+    "kinematic": {
+      "ahead": {
+        "n": 14,
+        "predicted_possible": 9,
+        "observed_success_any": 3,
+        "true_positive": 3,
+        "false_positive": 6,
+        "false_negative": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "behind": {
+        "n": 14,
+        "predicted_possible": 10,
+        "observed_success_any": 4,
+        "true_positive": 4,
+        "false_positive": 6,
+        "false_negative": 0,
+        "precision": 0.4,
+        "recall": 1.0
+      }
+    },
+    "route_interval": {
+      "ahead": {
+        "n": 14,
+        "predicted_possible": 8,
+        "observed_success_any": 3,
+        "true_positive": 3,
+        "false_positive": 5,
+        "false_negative": 0,
+        "precision": 0.375,
+        "recall": 1.0
+      },
+      "behind": {
+        "n": 14,
+        "predicted_possible": 8,
+        "observed_success_any": 4,
+        "true_positive": 3,
+        "false_positive": 5,
+        "false_negative": 1,
+        "precision": 0.375,
+        "recall": 0.75
+      }
+    },
+    "ego_response": {
+      "ahead": {
+        "n": 14,
+        "predicted_possible": 6,
+        "observed_success_any": 3,
+        "true_positive": 3,
+        "false_positive": 3,
+        "false_negative": 0,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      "behind": {
+        "n": 14,
+        "predicted_possible": 8,
+        "observed_success_any": 4,
+        "true_positive": 3,
+        "false_positive": 5,
+        "false_negative": 1,
+        "precision": 0.375,
+        "recall": 0.75
+      }
+    }
+  },
+  "baseline_ego_pass_time": {
+    "observed_passages": 12,
+    "paired_forecasts": 12,
+    "cv_mae_s": 0.6890734915663287,
+    "response_mae_s": 0.5357447191363274
+  }
+}

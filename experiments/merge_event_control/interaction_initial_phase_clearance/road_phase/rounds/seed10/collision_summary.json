@@ -1,0 +1,25 @@
+[
+  {
+    "seeds": [
+      10
+    ],
+    "pairs_per_arm": 21,
+    "counts": {
+      "original": {
+        "target_collision": 5,
+        "qualified_collision": 5,
+        "qualified_merge_collision": 3,
+        "unrelated_collision": 0,
+        "target_left_corridor": 14
+      }
+    },
+    "kinematics": {
+      "original": {
+        "complete_three_second_windows": 13,
+        "median_abs_accel_p95_m_s2": 9.535333567294362,
+        "median_abs_yaw_rate_p95_rad_s": 0.26140800000000375
+      }
+    },
+    "comparisons": []
+  }
+]

@@ -1,0 +1,819 @@
+[
+  {
+    "seeds": [
+      12
+    ],
+    "pairs_per_arm": 7,
+    "counts": {
+      "original": {
+        "target_collision": 0,
+        "qualified_collision": 0,
+        "qualified_merge_collision": 0,
+        "unrelated_collision": 1,
+        "target_left_corridor": 2
+      },
+      "risk_distance": {
+        "target_collision": 2,
+        "qualified_collision": 2,
+        "qualified_merge_collision": 2,
+        "unrelated_collision": 1,
+        "target_left_corridor": 2
+      },
+      "risk_distance_corridor_lookahead": {
+        "target_collision": 2,
+        "qualified_collision": 2,
+        "qualified_merge_collision": 2,
+        "unrelated_collision": 1,
+        "target_left_corridor": 0
+      },
+      "crossing_eta": {
+        "target_collision": 1,
+        "qualified_collision": 0,
+        "qualified_merge_collision": 0,
+        "unrelated_collision": 1,
+        "target_left_corridor": 2
+      },
+      "crossing_eta_guard": {
+        "target_collision": 1,
+        "qualified_collision": 1,
+        "qualified_merge_collision": 1,
+        "unrelated_collision": 1,
+        "target_left_corridor": 0
+      }
+    },
+    "kinematics": {
+      "original": {
+        "complete_three_second_windows": 4,
+        "median_abs_accel_p95_m_s2": 9.9566997044735,
+        "median_abs_yaw_rate_p95_rad_s": 0.31296520999999944
+      },
+      "risk_distance": {
+        "complete_three_second_windows": 3,
+        "median_abs_accel_p95_m_s2": 7.980801108858996,
+        "median_abs_yaw_rate_p95_rad_s": 0.4038379641020784
+      },
+      "risk_distance_corridor_lookahead": {
+        "complete_three_second_windows": 3,
+        "median_abs_accel_p95_m_s2": 7.770728903542961,
+        "median_abs_yaw_rate_p95_rad_s": 0.4038379641020784
+      },
+      "crossing_eta": {
+        "complete_three_second_windows": 4,
+        "median_abs_accel_p95_m_s2": 7.851143036254152,
+        "median_abs_yaw_rate_p95_rad_s": 0.3295277150000021
+      },
+      "crossing_eta_guard": {
+        "complete_three_second_windows": 4,
+        "median_abs_accel_p95_m_s2": 7.851143036254152,
+        "median_abs_yaw_rate_p95_rad_s": 0.3295277150000021
+      }
+    },
+    "comparisons": [
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "target_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "qualified_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "target_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "qualified_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "qualified_merge_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "target_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "qualified_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "qualified_merge_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "target_left_corridor",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "target_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "qualified_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "seeds": [
+      13
+    ],
+    "pairs_per_arm": 7,
+    "counts": {
+      "original": {
+        "target_collision": 0,
+        "qualified_collision": 0,
+        "qualified_merge_collision": 0,
+        "unrelated_collision": 3,
+        "target_left_corridor": 1
+      },
+      "risk_distance": {
+        "target_collision": 2,
+        "qualified_collision": 2,
+        "qualified_merge_collision": 2,
+        "unrelated_collision": 2,
+        "target_left_corridor": 2
+      },
+      "risk_distance_corridor_lookahead": {
+        "target_collision": 2,
+        "qualified_collision": 2,
+        "qualified_merge_collision": 2,
+        "unrelated_collision": 2,
+        "target_left_corridor": 1
+      },
+      "crossing_eta": {
+        "target_collision": 1,
+        "qualified_collision": 1,
+        "qualified_merge_collision": 1,
+        "unrelated_collision": 2,
+        "target_left_corridor": 2
+      },
+      "crossing_eta_guard": {
+        "target_collision": 1,
+        "qualified_collision": 1,
+        "qualified_merge_collision": 1,
+        "unrelated_collision": 2,
+        "target_left_corridor": 0
+      }
+    },
+    "kinematics": {
+      "original": {
+        "complete_three_second_windows": 3,
+        "median_abs_accel_p95_m_s2": 10.751176442685995,
+        "median_abs_yaw_rate_p95_rad_s": 0.27465575903875455
+      },
+      "risk_distance": {
+        "complete_three_second_windows": 2,
+        "median_abs_accel_p95_m_s2": 7.277387369473384,
+        "median_abs_yaw_rate_p95_rad_s": 0.4038379641020784
+      },
+      "risk_distance_corridor_lookahead": {
+        "complete_three_second_windows": 2,
+        "median_abs_accel_p95_m_s2": 6.36903711490855,
+        "median_abs_yaw_rate_p95_rad_s": 0.42148358923062695
+      },
+      "crossing_eta": {
+        "complete_three_second_windows": 3,
+        "median_abs_accel_p95_m_s2": 7.792685726277727,
+        "median_abs_yaw_rate_p95_rad_s": 0.301335700000006
+      },
+      "crossing_eta_guard": {
+        "complete_three_second_windows": 3,
+        "median_abs_accel_p95_m_s2": 7.41432808838701,
+        "median_abs_yaw_rate_p95_rad_s": 0.301335700000006
+      }
+    },
+    "comparisons": [
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "target_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "qualified_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "unrelated_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "target_left_corridor",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "target_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "qualified_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "qualified_merge_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "target_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "qualified_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "qualified_merge_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "target_left_corridor",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "target_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "qualified_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "seeds": [
+      12,
+      13
+    ],
+    "pairs_per_arm": 14,
+    "counts": {
+      "original": {
+        "target_collision": 0,
+        "qualified_collision": 0,
+        "qualified_merge_collision": 0,
+        "unrelated_collision": 4,
+        "target_left_corridor": 3
+      },
+      "risk_distance": {
+        "target_collision": 4,
+        "qualified_collision": 4,
+        "qualified_merge_collision": 4,
+        "unrelated_collision": 3,
+        "target_left_corridor": 4
+      },
+      "risk_distance_corridor_lookahead": {
+        "target_collision": 4,
+        "qualified_collision": 4,
+        "qualified_merge_collision": 4,
+        "unrelated_collision": 3,
+        "target_left_corridor": 1
+      },
+      "crossing_eta": {
+        "target_collision": 2,
+        "qualified_collision": 1,
+        "qualified_merge_collision": 1,
+        "unrelated_collision": 3,
+        "target_left_corridor": 4
+      },
+      "crossing_eta_guard": {
+        "target_collision": 2,
+        "qualified_collision": 2,
+        "qualified_merge_collision": 2,
+        "unrelated_collision": 3,
+        "target_left_corridor": 0
+      }
+    },
+    "kinematics": {
+      "original": {
+        "complete_three_second_windows": 7,
+        "median_abs_accel_p95_m_s2": 9.9566997044735,
+        "median_abs_yaw_rate_p95_rad_s": 0.27468787500000214
+      },
+      "risk_distance": {
+        "complete_three_second_windows": 5,
+        "median_abs_accel_p95_m_s2": 7.44783828820912,
+        "median_abs_yaw_rate_p95_rad_s": 0.4038379641020784
+      },
+      "risk_distance_corridor_lookahead": {
+        "complete_three_second_windows": 5,
+        "median_abs_accel_p95_m_s2": 7.174438171562694,
+        "median_abs_yaw_rate_p95_rad_s": 0.4038379641020784
+      },
+      "crossing_eta": {
+        "complete_three_second_windows": 7,
+        "median_abs_accel_p95_m_s2": 7.851143036254152,
+        "median_abs_yaw_rate_p95_rad_s": 0.32060225000000814
+      },
+      "crossing_eta_guard": {
+        "complete_three_second_windows": 7,
+        "median_abs_accel_p95_m_s2": 7.590686387227212,
+        "median_abs_yaw_rate_p95_rad_s": 0.32060225000000814
+      }
+    },
+    "comparisons": [
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "target_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "qualified_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          42.857142857142854
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "original",
+        "metric": "target_left_corridor",
+        "delta_pp": -21.428571428571427,
+        "scene_bootstrap_ci95_pp": [
+          -50.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "target_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "qualified_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "qualified_merge_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          -7.142857142857142
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "target_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "qualified_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "qualified_merge_collision",
+        "delta_pp": -14.285714285714285,
+        "scene_bootstrap_ci95_pp": [
+          -42.857142857142854,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "risk_distance_corridor_lookahead",
+        "metric": "target_left_corridor",
+        "delta_pp": -7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          -21.428571428571427,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "target_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "qualified_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 7.142857142857142,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          21.428571428571427
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "unrelated_collision",
+        "delta_pp": 0.0,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "arm": "crossing_eta_guard",
+        "reference": "crossing_eta",
+        "metric": "target_left_corridor",
+        "delta_pp": -28.57142857142857,
+        "scene_bootstrap_ci95_pp": [
+          -57.14285714285714,
+          0.0
+        ]
+      }
+    ]
+  }
+]

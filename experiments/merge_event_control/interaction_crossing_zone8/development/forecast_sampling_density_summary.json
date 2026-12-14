@@ -1,0 +1,26 @@
+{
+  "windows": 34,
+  "near_contact_windows": 1,
+  "paired_ap": {
+    "planar": 0.5,
+    "planar_100ms": 0.5,
+    "planar_50ms": 0.5,
+    "planar_continuous": 0.5
+  },
+  "ap_delta_ci95": {
+    "100ms_minus_200ms": [
+      0.0,
+      0.0
+    ],
+    "50ms_minus_200ms": [
+      0.0,
+      0.0
+    ],
+    "continuous_minus_100ms": [
+      0.0,
+      0.0
+    ]
+  },
+  "max_100ms_center_distance_above_exact_m": 0.03180771990520803,
+  "valid_draws": 1624
+}

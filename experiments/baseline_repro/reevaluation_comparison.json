@@ -1,0 +1,17 @@
+{
+  "route_length_mean": 0.0,
+  "route_length_std": 0.0,
+  "endpoint_dist_mean": 0.0,
+  "endpoint_dist_std": 0.0,
+  "frechet_connectivity": 0.0,
+  "frechet_density": 0.0,
+  "frechet_reach": 0.0,
+  "frechet_convenience": 0.0,
+  "nearest_dist_jsd": 0.0,
+  "lat_dev_jsd": 0.0,
+  "ang_dev_jsd": 0.0,
+  "length_jsd": 0.0,
+  "width_jsd": 0.0,
+  "speed_jsd": 0.0,
+  "collision_rate": 0.0
+}

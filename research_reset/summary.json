@@ -1,0 +1,177 @@
+{
+  "decision_stage1": "NO-GO",
+  "research_direction": "HOLD pending dynamic evidence",
+  "stage2_started": false,
+  "eligible": 48,
+  "all_sources": 64,
+  "exclusions": {
+    "insufficient_vehicle_or_lane_support": 9,
+    "no_aligned_offset_candidate": 7
+  },
+  "generation_batches": 16,
+  "bootstrap_eligible_batches": 16,
+  "failure_count": 13,
+  "rescue_count": 1,
+  "base_success": 35,
+  "arm_results": {
+    "E0_official": {
+      "joint": 0,
+      "target": 0,
+      "mean_background_max_m": 0.0,
+      "mean_max_speed_delta_mps": 0.0,
+      "mean_max_heading_delta_rad": 0.0,
+      "mean_max_size_delta_m": 0.0,
+      "new_static_collision_scenes": 0,
+      "failure_counts": {
+        "target": 48
+      },
+      "target_failure_at_radius": 0
+    },
+    "E2_spacing": {
+      "joint": 3,
+      "target": 11,
+      "mean_background_max_m": 0.08904410479105233,
+      "mean_max_speed_delta_mps": 9.538916250069937e-06,
+      "mean_max_heading_delta_rad": 1.0834385951360066e-07,
+      "mean_max_size_delta_m": 1.5695889790852864e-06,
+      "new_static_collision_scenes": 0,
+      "failure_counts": {
+        "target": 37,
+        "background": 35
+      },
+      "target_failure_at_radius": 0
+    },
+    "E4_target": {
+      "joint": 35,
+      "target": 38,
+      "mean_background_max_m": 0.008376246135943196,
+      "mean_max_speed_delta_mps": 0.06300997734069824,
+      "mean_max_heading_delta_rad": 0.0012885548688548927,
+      "mean_max_size_delta_m": 0.0050017933050791425,
+      "new_static_collision_scenes": 0,
+      "failure_counts": {
+        "target": 10,
+        "background": 2,
+        "speed": 3
+      },
+      "target_failure_at_radius": 5
+    },
+    "E4_local": {
+      "joint": 33,
+      "target": 37,
+      "mean_background_max_m": 0.07193464282147488,
+      "mean_max_speed_delta_mps": 0.06628123919169109,
+      "mean_max_heading_delta_rad": 0.0014726363491111745,
+      "mean_max_size_delta_m": 0.006387298305829366,
+      "new_static_collision_scenes": 0,
+      "failure_counts": {
+        "target": 11,
+        "background": 7,
+        "speed": 2
+      },
+      "target_failure_at_radius": 6
+    },
+    "E4_protected": {
+      "joint": 31,
+      "target": 31,
+      "mean_background_max_m": 0.0018037747805124127,
+      "mean_max_speed_delta_mps": 0.007353941599527995,
+      "mean_max_heading_delta_rad": 0.00045762170702801086,
+      "mean_max_size_delta_m": 0.0013217230637868245,
+      "new_static_collision_scenes": 0,
+      "failure_counts": {
+        "target": 17
+      },
+      "target_failure_at_radius": 14
+    },
+    "E4_direct": {
+      "joint": 48,
+      "target": 48,
+      "mean_background_max_m": 0.0,
+      "mean_max_speed_delta_mps": 0.0,
+      "mean_max_heading_delta_rad": 0.0,
+      "mean_max_size_delta_m": 0.0,
+      "new_static_collision_scenes": 0,
+      "failure_counts": {},
+      "target_failure_at_radius": 0
+    },
+    "E7_random": {
+      "joint": 0,
+      "target": 0,
+      "mean_background_max_m": 0.4331748876720667,
+      "mean_max_speed_delta_mps": 0.12615601221720377,
+      "mean_max_heading_delta_rad": 0.002362134474121073,
+      "mean_max_size_delta_m": 0.017498334248860676,
+      "new_static_collision_scenes": 1,
+      "failure_counts": {
+        "target": 48,
+        "background": 41,
+        "speed": 8,
+        "collision": 1,
+        "box": 1
+      },
+      "target_failure_at_radius": 18
+    }
+  },
+  "quota": 6,
+  "additional_joint_wins": {
+    "learned": 0,
+    "closest_target": 1,
+    "largest_background": 0,
+    "uniform_expectation": 0.46153846153846156,
+    "full_second_arm": 1,
+    "oracle_quota_upper_bound": 1
+  },
+  "delta_vs_strongest": -1,
+  "brier": {
+    "score": 0.0845493372889054,
+    "pooled": 0.08666967014388824
+  },
+  "brier_improvement": 0.002120332854982837,
+  "log_loss": {
+    "score": 0.33616228518083224,
+    "pooled": 0.35125276281213885
+  },
+  "paired_ci_fraction": {
+    "closest_target": [
+      -0.06976744186046512,
+      0.0
+    ],
+    "largest_background": [
+      0.0,
+      0.0
+    ]
+  },
+  "protocol_sha256": "f27a4afc09caabd39b9eef2b821e0c9d4585b276f34eadcdad9e1470bed8f264",
+  "analysis_sha256": "d3c604bf29db07dd8c0065e9255149889dbf000880b93043989ab12c82b8ab77",
+  "archive_endpoint_sha256": {
+    "0007.json": "0153c53a624f43ce2a16eaabc47f0a1357d2b383e6449a23cbe9afa87ff6be3f",
+    "0015.json": "d3be019219c6fdd4c4bbf910777c1a1bb19317dcadd90d4507f7c5ecc02a5925",
+    "0023.json": "a9d4166855fbbcf26c8ac11f59f85ad98019c5b2ac93058b38cef96e608b01cf",
+    "0031.json": "afadf9d30273ebcf1fb23199f0e730daf7c9bf4afcdb4cee9ce7ebe726695438",
+    "0039.json": "681969064330e1cbbf65225e6073e92d17700e48644c49fa4199a5277e6c1e23",
+    "0047.json": "969b799fd2747df40f05d5c539468673d33c9567604246bb5ff3de2e5ab00e10",
+    "0055.json": "1594662593447070dbc5b5c6ed17a7ae8cbfa0a03eb33e93d439ca81ab098ee2",
+    "0063.json": "95f02cb51dde6769ee95700c94c61f33488ae54243fc93dd9d6d5e6f41ced8f7",
+    "0071.json": "936d9076a2ae5ff8828d1fd126dc32f3bd1f6d80189e4ec49c6b83a6c431b9ee",
+    "0079.json": "e061fa1383778352acc173041287ad36225d39a3a4acaa5c1ef09f6452db54eb",
+    "0087.json": "a025991f2ed0e0e612045d06e698f1b8ae09896f461f72db491f7754026e675b",
+    "0095.json": "a0341c133a23bc2025ba1807490ccc4ee8a70e387909d24cd3ca715cc2723bd8",
+    "0103.json": "46c63cc2f22b5dfa7de1882aae1b3f0df8aa679ee30e1da796978deb644d37c7",
+    "0111.json": "13f02307839f48ee7cd1ff150c2bb30d8eaf5c19ba56c54ae2b521ff19ad2d07",
+    "0119.json": "63a9421f446da22dcb68ced8b75b4f42d6863cc8d8b120476a60d2716e5dcd9a",
+    "0127.json": "2b260e83f9c287c9dc9c210a22f980cf9bbdc60fe71c2e3ff3f1c338470fa18e"
+  },
+  "history_reruns": 0,
+  "new_generated_scenes": 0,
+  "new_closed_loop_runs": 0,
+  "confirmation_sources_accessed": 0,
+  "not_measured": [
+    "future target event",
+    "TTC/PET",
+    "actual off-road",
+    "mechanism coverage",
+    "wall/GPU costs for archived candidate actions",
+    "true conditional probability in a new population"
+  ]
+}

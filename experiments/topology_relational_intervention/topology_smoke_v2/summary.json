@@ -1,0 +1,133 @@
+{
+  "status": "HOLD",
+  "train_scenes": 12,
+  "train_pairs": 102,
+  "test_scenes": 4,
+  "supported_test_scenes": 4,
+  "supported_recordings": 4,
+  "test_pairs": 97,
+  "train_relation_counts": {
+    "lateral_neighbor": 55,
+    "same_segment": 30,
+    "other": 17
+  },
+  "test_relation_counts": {
+    "lateral_neighbor": 61,
+    "other": 11,
+    "same_segment": 22,
+    "predecessor_or_successor": 3
+  },
+  "contrasts": {
+    "context": {
+      "gain_nat_per_pair": 0.565159811067556,
+      "ci95": [
+        0.18087879555048092,
+        0.9891378795428267
+      ],
+      "p": 0.125,
+      "holm_p": 0.25
+    },
+    "placebo": {
+      "gain_nat_per_pair": 0.5680269277839158,
+      "ci95": [
+        0.17879534892526716,
+        0.9761090398899526
+      ],
+      "p": 0.25,
+      "holm_p": 0.25
+    },
+    "geometry": {
+      "gain_nat_per_pair": -0.16551235427397393,
+      "ci95": [
+        -0.35817447063213215,
+        -0.031167417449722734
+      ],
+      "p": 0.125
+    }
+  },
+  "rows": [
+    {
+      "scene": "testing.tfrecord-00026-of-00150_208_0_2.pkl",
+      "pairs": 3,
+      "relations": {
+        "lateral_neighbor": 2,
+        "other": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0
+      },
+      "score": {
+        "context": -3.95981933206255,
+        "topology": -3.7823310657727256,
+        "placebo": -3.7823310657727256,
+        "geometry": -3.7608182253935354
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00038-of-00150_0_0_5.pkl",
+      "pairs": 1,
+      "relations": {
+        "same_segment": 1
+      },
+      "exclusions": {
+        "unassigned_vehicles": 2,
+        "unassigned_pair": 5
+      },
+      "score": {
+        "context": -2.7200985396183843,
+        "topology": -1.4626711418316611,
+        "placebo": -2.636426063894269,
+        "geometry": -1.4218491473114059
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00030-of-00150_313_0_10.pkl",
+      "pairs": 34,
+      "relations": {
+        "same_segment": 8,
+        "lateral_neighbor": 16,
+        "other": 8,
+        "predecessor_or_successor": 2
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 14,
+        "out_of_range": 57
+      },
+      "score": {
+        "context": -3.404681103893883,
+        "topology": -2.7632268485113443,
+        "placebo": -3.478408244212413,
+        "geometry": -2.627470895650985
+      }
+    },
+    {
+      "scene": "testing.tfrecord-00013-of-00150_82_0_6.pkl",
+      "pairs": 59,
+      "relations": {
+        "lateral_neighbor": 43,
+        "same_segment": 13,
+        "predecessor_or_successor": 1,
+        "other": 2
+      },
+      "exclusions": {
+        "unassigned_vehicles": 0,
+        "non_codirectional": 9,
+        "out_of_range": 103
+      },
+      "score": {
+        "context": -3.550825623444727,
+        "topology": -3.3665562986335895,
+        "placebo": -3.749727692005576,
+        "geometry": -2.9025976692974984
+      }
+    }
+  ],
+  "peak_gpu_mib": 0,
+  "elapsed_seconds": 0.23076380000566132,
+  "sha256": {
+    "topology_screen.py": "988197943c6accfbe9e67aaa08b57a78bb7b80a099123682fe9a156fceca1382",
+    "topology_protocol.json": "380eb7fbc0a01079f60150cf8123ac2fc9c868020b61364faedccf2798ee0d35",
+    "protocol.json": "3fb3c22918c0bb224873b9f4c885e530e646905c6f09a2a8b73fc97f62603c47"
+  }
+}

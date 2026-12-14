@@ -1,0 +1,274 @@
+[
+  {
+    "seeds": [
+      16
+    ],
+    "pairs_per_arm": 65,
+    "counts": {
+      "original": {
+        "target_collision": 7,
+        "qualified_collision": 6,
+        "qualified_merge_collision": 6,
+        "unrelated_collision": 9,
+        "target_left_corridor": 24
+      },
+      "risk_distance": {
+        "target_collision": 30,
+        "qualified_collision": 24,
+        "qualified_merge_collision": 23,
+        "unrelated_collision": 5,
+        "target_left_corridor": 27
+      },
+      "crossing_eta": {
+        "target_collision": 14,
+        "qualified_collision": 12,
+        "qualified_merge_collision": 12,
+        "unrelated_collision": 11,
+        "target_left_corridor": 23
+      },
+      "crossing_eta_guard": {
+        "target_collision": 15,
+        "qualified_collision": 14,
+        "qualified_merge_collision": 14,
+        "unrelated_collision": 5,
+        "target_left_corridor": 11
+      },
+      "risk_distance_corridor_lookahead": {
+        "target_collision": 31,
+        "qualified_collision": 27,
+        "qualified_merge_collision": 26,
+        "unrelated_collision": 4,
+        "target_left_corridor": 6
+      }
+    },
+    "kinematics": {
+      "original": {
+        "complete_three_second_windows": 45,
+        "median_abs_accel_p95_m_s2": 9.303317708627468,
+        "median_abs_yaw_rate_p95_rad_s": 0.27443471250000046
+      },
+      "risk_distance": {
+        "complete_three_second_windows": 28,
+        "median_abs_accel_p95_m_s2": 7.092318621032872,
+        "median_abs_yaw_rate_p95_rad_s": 0.3878707724999977
+      },
+      "crossing_eta": {
+        "complete_three_second_windows": 40,
+        "median_abs_accel_p95_m_s2": 6.998085806611707,
+        "median_abs_yaw_rate_p95_rad_s": 0.272960975000003
+      },
+      "crossing_eta_guard": {
+        "complete_three_second_windows": 40,
+        "median_abs_accel_p95_m_s2": 7.202257317081415,
+        "median_abs_yaw_rate_p95_rad_s": 0.28946400000000594
+      },
+      "risk_distance_corridor_lookahead": {
+        "complete_three_second_windows": 27,
+        "median_abs_accel_p95_m_s2": 7.092318621032872,
+        "median_abs_yaw_rate_p95_rad_s": 0.39648178
+      }
+    },
+    "comparisons": [
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "original",
+        "metric": "target_collision",
+        "delta_pp": 36.92307692307693,
+        "scene_bootstrap_ci95_pp": [
+          26.153846153846157,
+          49.23076923076923
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "original",
+        "metric": "qualified_collision",
+        "delta_pp": 32.30769230769231,
+        "scene_bootstrap_ci95_pp": [
+          21.53846153846154,
+          43.07692307692308
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "original",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 30.76923076923077,
+        "scene_bootstrap_ci95_pp": [
+          18.461538461538463,
+          43.07692307692308
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "original",
+        "metric": "unrelated_collision",
+        "delta_pp": -7.6923076923076925,
+        "scene_bootstrap_ci95_pp": [
+          -15.384615384615385,
+          0.0
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "original",
+        "metric": "target_left_corridor",
+        "delta_pp": -27.692307692307693,
+        "scene_bootstrap_ci95_pp": [
+          -40.0,
+          -15.384615384615385
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "risk_distance",
+        "metric": "target_collision",
+        "delta_pp": 1.5384615384615385,
+        "scene_bootstrap_ci95_pp": [
+          -6.153846153846154,
+          9.230769230769232
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "risk_distance",
+        "metric": "qualified_collision",
+        "delta_pp": 4.615384615384616,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          10.76923076923077
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "risk_distance",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 4.615384615384616,
+        "scene_bootstrap_ci95_pp": [
+          0.0,
+          10.76923076923077
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "risk_distance",
+        "metric": "unrelated_collision",
+        "delta_pp": -1.5384615384615385,
+        "scene_bootstrap_ci95_pp": [
+          -6.153846153846154,
+          3.076923076923077
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "risk_distance",
+        "metric": "target_left_corridor",
+        "delta_pp": -32.30769230769231,
+        "scene_bootstrap_ci95_pp": [
+          -43.07692307692308,
+          -21.53846153846154
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta",
+        "metric": "target_collision",
+        "delta_pp": 26.153846153846157,
+        "scene_bootstrap_ci95_pp": [
+          15.384615384615385,
+          36.92307692307693
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta",
+        "metric": "qualified_collision",
+        "delta_pp": 23.076923076923077,
+        "scene_bootstrap_ci95_pp": [
+          13.846153846153847,
+          33.84615384615385
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 21.53846153846154,
+        "scene_bootstrap_ci95_pp": [
+          12.307692307692308,
+          32.30769230769231
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta",
+        "metric": "unrelated_collision",
+        "delta_pp": -10.76923076923077,
+        "scene_bootstrap_ci95_pp": [
+          -20.0,
+          -3.076923076923077
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta",
+        "metric": "target_left_corridor",
+        "delta_pp": -26.153846153846157,
+        "scene_bootstrap_ci95_pp": [
+          -38.46153846153847,
+          -13.846153846153847
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta_guard",
+        "metric": "target_collision",
+        "delta_pp": 24.615384615384617,
+        "scene_bootstrap_ci95_pp": [
+          15.384615384615385,
+          35.38461538461539
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta_guard",
+        "metric": "qualified_collision",
+        "delta_pp": 20.0,
+        "scene_bootstrap_ci95_pp": [
+          10.76923076923077,
+          29.269230769230212
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta_guard",
+        "metric": "qualified_merge_collision",
+        "delta_pp": 18.461538461538463,
+        "scene_bootstrap_ci95_pp": [
+          9.230769230769232,
+          27.692307692307693
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta_guard",
+        "metric": "unrelated_collision",
+        "delta_pp": -1.5384615384615385,
+        "scene_bootstrap_ci95_pp": [
+          -7.6923076923076925,
+          3.076923076923077
+        ]
+      },
+      {
+        "arm": "risk_distance_corridor_lookahead",
+        "reference": "crossing_eta_guard",
+        "metric": "target_left_corridor",
+        "delta_pp": -7.6923076923076925,
+        "scene_bootstrap_ci95_pp": [
+          -16.923076923076923,
+          0.0
+        ]
+      }
+    ]
+  }
+]

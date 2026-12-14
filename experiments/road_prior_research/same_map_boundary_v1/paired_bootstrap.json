@@ -1,0 +1,17 @@
+{
+  "status": "not_run_data_gate_hold",
+  "planned_replicates": 2000,
+  "completed_replicates": 0,
+  "unit": "parent-log or shared-map cluster; generation seeds nested within map",
+  "independent_clusters": 0,
+  "paired_maps": 0,
+  "confidence_level": 0.95,
+  "planned_multiple_testing": "Holm, alpha=0.05",
+  "holm_applied": false,
+  "contrasts": {
+    "physical_clearance_p05_generated_minus_real": {"estimate": null, "ci95": null, "p_holm": null},
+    "lateral_offset_heldout_nll_p1_minus_p0": {"estimate": null, "ci95": null, "p_holm": null},
+    "lateral_offset_heldout_nll_p2_minus_p1": {"estimate": null, "ci95": null, "p_holm": null},
+    "lateral_offset_heldout_semantic_vs_shuffle": {"estimate": null, "ci95": null, "p_holm": null}
+  }
+}

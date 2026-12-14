@@ -1,0 +1,1524 @@
+{
+  "decision": "HOLD",
+  "static": {
+    "historical_all": {
+      "pools": 192,
+      "windows": 64,
+      "any_eligible_candidates": 71,
+      "eligible_pools": 49,
+      "eligible_windows": 27,
+      "M2_M5_disagreements": 124,
+      "M2_M5_selected_event_sets_differ": 15,
+      "boundary_comparable": 123,
+      "M5_differs_from_collision_only_due_to_boundary": 47,
+      "static_danger_supported_pools": 71,
+      "candidate_diversity": 0.5999694234223004,
+      "events": {
+        "E1": {
+          "candidates": 71,
+          "pools": 49,
+          "windows": 27,
+          "M2_M5_both_eligible_distinct": 6,
+          "M2_M5_same_role_distinct": 6,
+          "M2_M5_same_role_distinct_windows": 5,
+          "statuses": {
+            "ineligible": 697,
+            "eligible": 71
+          }
+        },
+        "E2": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 768
+          }
+        },
+        "E3": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 760,
+            "ineligible": 8
+          }
+        }
+      },
+      "selected": {
+        "M0": {
+          "collision": 0.16666666666666666,
+          "total_area": 0.4670319278684412,
+          "gap": 1.9522895663065611,
+          "crossing": 0.2198570612935254,
+          "left": 0.6068783235848104,
+          "right": 0.6897631542062572,
+          "boundary_support": 0.49604327542696186,
+          "static_danger_retention": 0.3380281690140845,
+          "event_eligible_pools": {
+            "E1": 17,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M1": {
+          "collision": 0.18229166666666666,
+          "total_area": 0.5824191387281229,
+          "gap": 1.9115801806576957,
+          "crossing": 0.190226506649379,
+          "left": 0.5875983811755083,
+          "right": 0.7141410798651948,
+          "boundary_support": 0.5072623150699775,
+          "static_danger_retention": 0.38028169014084506,
+          "event_eligible_pools": {
+            "E1": 19,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M2": {
+          "collision": 0.020833333333333332,
+          "total_area": 0.058592241798952616,
+          "gap": 3.407943144290949,
+          "crossing": 0.1811754218004218,
+          "left": 0.5993952247595906,
+          "right": 0.7283062335039547,
+          "boundary_support": 0.48315273486761484,
+          "static_danger_retention": 0.28169014084507044,
+          "event_eligible_pools": {
+            "E1": 25,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M3": {
+          "collision": 0.020833333333333332,
+          "total_area": 0.013791808999718462,
+          "gap": 2.102967152762387,
+          "crossing": 0.2118938458717464,
+          "left": 0.6175616873469649,
+          "right": 0.6746283462989071,
+          "boundary_support": 0.4838718202144576,
+          "static_danger_retention": 0.352112676056338,
+          "event_eligible_pools": {
+            "E1": 20,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M4": {
+          "collision": 0.16666666666666666,
+          "total_area": 0.47249156555060184,
+          "gap": 1.996775936552389,
+          "crossing": 0.13921450710124741,
+          "left": 0.5996828046414455,
+          "right": 0.6923836431525304,
+          "boundary_support": 0.505819184637554,
+          "static_danger_retention": 0.3380281690140845,
+          "event_eligible_pools": {
+            "E1": 17,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M5": {
+          "collision": 0.020833333333333332,
+          "total_area": 0.013878566405740004,
+          "gap": 2.1239663610738853,
+          "crossing": 0.15717187968569182,
+          "left": 0.5981687979700162,
+          "right": 0.6857504884602655,
+          "boundary_support": 0.4956674570457707,
+          "static_danger_retention": 0.3380281690140845,
+          "event_eligible_pools": {
+            "E1": 20,
+            "E2": 0,
+            "E3": 0
+          }
+        }
+      }
+    },
+    "historical_tuning": {
+      "pools": 48,
+      "windows": 16,
+      "any_eligible_candidates": 22,
+      "eligible_pools": 16,
+      "eligible_windows": 9,
+      "M2_M5_disagreements": 34,
+      "M2_M5_selected_event_sets_differ": 5,
+      "boundary_comparable": 29,
+      "M5_differs_from_collision_only_due_to_boundary": 14,
+      "static_danger_supported_pools": 15,
+      "candidate_diversity": 0.6149708734277607,
+      "events": {
+        "E1": {
+          "candidates": 22,
+          "pools": 16,
+          "windows": 9,
+          "M2_M5_both_eligible_distinct": 1,
+          "M2_M5_same_role_distinct": 1,
+          "M2_M5_same_role_distinct_windows": 1,
+          "statuses": {
+            "ineligible": 170,
+            "eligible": 22
+          }
+        },
+        "E2": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 192
+          }
+        },
+        "E3": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 184,
+            "ineligible": 8
+          }
+        }
+      },
+      "selected": {
+        "M0": {
+          "collision": 0.20833333333333334,
+          "total_area": 0.37778176481014575,
+          "gap": 1.886983510263537,
+          "crossing": 0.20345117845117844,
+          "left": 0.5820533695648689,
+          "right": 0.7119863220585636,
+          "boundary_support": 0.5150425577949892,
+          "static_danger_retention": 0.4,
+          "event_eligible_pools": {
+            "E1": 6,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M1": {
+          "collision": 0.16666666666666666,
+          "total_area": 0.7080311405722033,
+          "gap": 1.7946273034688982,
+          "crossing": 0.15899481723949807,
+          "left": 0.5451755132832611,
+          "right": 0.7791671928171736,
+          "boundary_support": 0.5158306909951648,
+          "static_danger_retention": 0.6666666666666666,
+          "event_eligible_pools": {
+            "E1": 8,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M2": {
+          "collision": 0.0625,
+          "total_area": 0.1295613200977556,
+          "gap": 3.3211923544787907,
+          "crossing": 0.1646513839695658,
+          "left": 0.6156550905609549,
+          "right": 0.6593475049878696,
+          "boundary_support": 0.48710034178784184,
+          "static_danger_retention": 0.4,
+          "event_eligible_pools": {
+            "E1": 8,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M3": {
+          "collision": 0.0625,
+          "total_area": 0.04407912015129922,
+          "gap": 2.0293413172984045,
+          "crossing": 0.19894660894660893,
+          "left": 0.586016176099762,
+          "right": 0.701320300161517,
+          "boundary_support": 0.49099066442816447,
+          "static_danger_retention": 0.4,
+          "event_eligible_pools": {
+            "E1": 7,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M4": {
+          "collision": 0.1875,
+          "total_area": 0.3724528566929984,
+          "gap": 1.9843387695895796,
+          "crossing": 0.1075474833808167,
+          "left": 0.592856405646547,
+          "right": 0.6911865011571204,
+          "boundary_support": 0.5181187832229499,
+          "static_danger_retention": 0.4666666666666667,
+          "event_eligible_pools": {
+            "E1": 7,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M5": {
+          "collision": 0.0625,
+          "total_area": 0.04442614977538539,
+          "gap": 2.1224898957867233,
+          "crossing": 0.12756774090107423,
+          "left": 0.5868567710364515,
+          "right": 0.690233364820979,
+          "boundary_support": 0.5000636516261516,
+          "static_danger_retention": 0.3333333333333333,
+          "event_eligible_pools": {
+            "E1": 7,
+            "E2": 0,
+            "E3": 0
+          }
+        }
+      }
+    },
+    "historical_development": {
+      "pools": 144,
+      "windows": 48,
+      "any_eligible_candidates": 49,
+      "eligible_pools": 33,
+      "eligible_windows": 18,
+      "M2_M5_disagreements": 90,
+      "M2_M5_selected_event_sets_differ": 10,
+      "boundary_comparable": 94,
+      "M5_differs_from_collision_only_due_to_boundary": 33,
+      "static_danger_supported_pools": 56,
+      "candidate_diversity": 0.5949689400871471,
+      "events": {
+        "E1": {
+          "candidates": 49,
+          "pools": 33,
+          "windows": 18,
+          "M2_M5_both_eligible_distinct": 5,
+          "M2_M5_same_role_distinct": 5,
+          "M2_M5_same_role_distinct_windows": 4,
+          "statuses": {
+            "ineligible": 527,
+            "eligible": 49
+          }
+        },
+        "E2": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 576
+          }
+        },
+        "E3": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 576
+          }
+        }
+      },
+      "selected": {
+        "M0": {
+          "collision": 0.1527777777777778,
+          "total_area": 0.49678198222120645,
+          "gap": 1.9740582516542362,
+          "crossing": 0.22528547841047838,
+          "left": 0.6150924627825852,
+          "right": 0.6824099001374794,
+          "boundary_support": 0.4897101813042861,
+          "static_danger_retention": 0.32142857142857145,
+          "event_eligible_pools": {
+            "E1": 11,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M1": {
+          "collision": 0.1875,
+          "total_area": 0.5405484714467627,
+          "gap": 1.950564473053961,
+          "crossing": 0.20063706978600598,
+          "left": 0.6017393371395906,
+          "right": 0.692465708881202,
+          "boundary_support": 0.5044061897615819,
+          "static_danger_retention": 0.30357142857142855,
+          "event_eligible_pools": {
+            "E1": 11,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M2": {
+          "collision": 0.006944444444444444,
+          "total_area": 0.03493588236601828,
+          "gap": 3.4368600742283353,
+          "crossing": 0.18636869083297652,
+          "left": 0.594284981222019,
+          "right": 0.7499789767518673,
+          "boundary_support": 0.481836865894206,
+          "static_danger_retention": 0.25,
+          "event_eligible_pools": {
+            "E1": 17,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M3": {
+          "collision": 0.006944444444444444,
+          "total_area": 0.0036960386158582056,
+          "gap": 2.1275090979170477,
+          "crossing": 0.21617785808962278,
+          "left": 0.6279995403331717,
+          "right": 0.6657964498002495,
+          "boundary_support": 0.48149887214322196,
+          "static_danger_retention": 0.3392857142857143,
+          "event_eligible_pools": {
+            "E1": 13,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M4": {
+          "collision": 0.1597222222222222,
+          "total_area": 0.5058378018364696,
+          "gap": 2.0009216588733256,
+          "crossing": 0.1496925664205076,
+          "left": 0.6019415396029929,
+          "right": 0.6927797563127763,
+          "boundary_support": 0.5017193184424222,
+          "static_danger_retention": 0.30357142857142855,
+          "event_eligible_pools": {
+            "E1": 10,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M5": {
+          "collision": 0.006944444444444444,
+          "total_area": 0.0036960386158582056,
+          "gap": 2.1244585161696055,
+          "crossing": 0.16696736678354326,
+          "left": 0.601911748058328,
+          "right": 0.6842671837820883,
+          "boundary_support": 0.4942020588523104,
+          "static_danger_retention": 0.3392857142857143,
+          "event_eligible_pools": {
+            "E1": 13,
+            "E2": 0,
+            "E3": 0
+          }
+        }
+      }
+    },
+    "pilot_K4": {
+      "pools": 24,
+      "windows": 8,
+      "any_eligible_candidates": 12,
+      "eligible_pools": 9,
+      "eligible_windows": 5,
+      "M2_M5_disagreements": 17,
+      "M2_M5_selected_event_sets_differ": 4,
+      "boundary_comparable": 13,
+      "M5_differs_from_collision_only_due_to_boundary": 3,
+      "static_danger_supported_pools": 7,
+      "candidate_diversity": 0.6285974892612637,
+      "events": {
+        "E1": {
+          "candidates": 12,
+          "pools": 9,
+          "windows": 5,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "ineligible": 84,
+            "eligible": 12
+          }
+        },
+        "E2": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 96
+          }
+        },
+        "E3": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 92,
+            "ineligible": 4
+          }
+        }
+      },
+      "selected": {
+        "M0": {
+          "collision": 0.2916666666666667,
+          "total_area": 0.4781184152833617,
+          "gap": 2.2533523404304554,
+          "crossing": 0.2870181405895692,
+          "left": 0.4910561533023263,
+          "right": 0.7067666829305861,
+          "boundary_support": 0.4696169957468584,
+          "static_danger_retention": 0.14285714285714285,
+          "event_eligible_pools": {
+            "E1": 4,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M1": {
+          "collision": 0.2916666666666667,
+          "total_area": 1.2240796640979086,
+          "gap": 2.236862730417599,
+          "crossing": 0.2324076286032808,
+          "left": 0.4962200203120801,
+          "right": 0.8999117737388513,
+          "boundary_support": 0.4695663011452485,
+          "static_danger_retention": 0.7142857142857143,
+          "event_eligible_pools": {
+            "E1": 5,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M2": {
+          "collision": 0.08333333333333333,
+          "total_area": 0.2520282652623694,
+          "gap": 4.237882856263284,
+          "crossing": 0.20298907441764583,
+          "left": 0.5104861951629642,
+          "right": 0.7102764992352115,
+          "boundary_support": 0.42494403744403747,
+          "static_danger_retention": 0.42857142857142855,
+          "event_eligible_pools": {
+            "E1": 3,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M3": {
+          "collision": 0.08333333333333333,
+          "total_area": 0.08106386536945663,
+          "gap": 2.3383714480379307,
+          "crossing": 0.2600185528756957,
+          "left": 0.5197286000889922,
+          "right": 0.6653735307021308,
+          "boundary_support": 0.43748543123543127,
+          "static_danger_retention": 0.2857142857142857,
+          "event_eligible_pools": {
+            "E1": 4,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M4": {
+          "collision": 0.25,
+          "total_area": 0.32102409514877395,
+          "gap": 2.290055649358644,
+          "crossing": 0.1812903366474795,
+          "left": 0.533252445484117,
+          "right": 0.6557152961678423,
+          "boundary_support": 0.46323938407271736,
+          "static_danger_retention": 0.2857142857142857,
+          "event_eligible_pools": {
+            "E1": 4,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M5": {
+          "collision": 0.08333333333333333,
+          "total_area": 0.08175792461762897,
+          "gap": 2.384588110370171,
+          "crossing": 0.205256648113791,
+          "left": 0.5181464332407838,
+          "right": 0.6595210976708644,
+          "boundary_support": 0.42921245421245424,
+          "static_danger_retention": 0.14285714285714285,
+          "event_eligible_pools": {
+            "E1": 3,
+            "E2": 0,
+            "E3": 0
+          }
+        }
+      }
+    },
+    "pilot_K16": {
+      "pools": 24,
+      "windows": 8,
+      "any_eligible_candidates": 46,
+      "eligible_pools": 15,
+      "eligible_windows": 5,
+      "M2_M5_disagreements": 23,
+      "M2_M5_selected_event_sets_differ": 4,
+      "boundary_comparable": 7,
+      "M5_differs_from_collision_only_due_to_boundary": 5,
+      "static_danger_supported_pools": 17,
+      "candidate_diversity": 0.6334829510119071,
+      "events": {
+        "E1": {
+          "candidates": 45,
+          "pools": 14,
+          "windows": 5,
+          "M2_M5_both_eligible_distinct": 1,
+          "M2_M5_same_role_distinct": 1,
+          "M2_M5_same_role_distinct_windows": 1,
+          "statuses": {
+            "ineligible": 339,
+            "eligible": 45
+          }
+        },
+        "E2": {
+          "candidates": 0,
+          "pools": 0,
+          "windows": 0,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 384
+          }
+        },
+        "E3": {
+          "candidates": 1,
+          "pools": 1,
+          "windows": 1,
+          "M2_M5_both_eligible_distinct": 0,
+          "M2_M5_same_role_distinct": 0,
+          "M2_M5_same_role_distinct_windows": 0,
+          "statuses": {
+            "unsupported": 371,
+            "ineligible": 12,
+            "eligible": 1
+          }
+        }
+      },
+      "selected": {
+        "M0": {
+          "collision": 0.2916666666666667,
+          "total_area": 0.4781184152833617,
+          "gap": 2.2533523404304554,
+          "crossing": 0.2870181405895692,
+          "left": 0.4910561533023263,
+          "right": 0.7067666829305861,
+          "boundary_support": 0.4696169957468584,
+          "static_danger_retention": 0.058823529411764705,
+          "event_eligible_pools": {
+            "E1": 4,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M1": {
+          "collision": 0.2916666666666667,
+          "total_area": 1.006263921472313,
+          "gap": 1.9375326145240663,
+          "crossing": 0.26115967365967374,
+          "left": 0.42649524269201483,
+          "right": 0.835564024253972,
+          "boundary_support": 0.4507880744174604,
+          "static_danger_retention": 0.23529411764705882,
+          "event_eligible_pools": {
+            "E1": 3,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M2": {
+          "collision": 0.0,
+          "total_area": 0.0,
+          "gap": 5.5209739280121815,
+          "crossing": 0.2872088229231086,
+          "left": 0.5149968660943545,
+          "right": 0.7036320737351985,
+          "boundary_support": 0.40851576255988026,
+          "static_danger_retention": 0.11764705882352941,
+          "event_eligible_pools": {
+            "E1": 3,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M3": {
+          "collision": 0.0,
+          "total_area": 0.0,
+          "gap": 2.3538886202145393,
+          "crossing": 0.26988249845392703,
+          "left": 0.551621297666282,
+          "right": 0.6533533642302822,
+          "boundary_support": 0.43578111703111705,
+          "static_danger_retention": 0.058823529411764705,
+          "event_eligible_pools": {
+            "E1": 4,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M4": {
+          "collision": 0.25,
+          "total_area": 0.5430780098871253,
+          "gap": 2.2896050597958095,
+          "crossing": 0.2263605442176871,
+          "left": 0.5329951780096318,
+          "right": 0.6699811756395121,
+          "boundary_support": 0.4473290578887452,
+          "static_danger_retention": 0.11764705882352941,
+          "event_eligible_pools": {
+            "E1": 3,
+            "E2": 0,
+            "E3": 0
+          }
+        },
+        "M5": {
+          "collision": 0.0,
+          "total_area": 0.0,
+          "gap": 2.373538314751814,
+          "crossing": 0.2153061224489796,
+          "left": 0.5448659187721056,
+          "right": 0.6509789527736972,
+          "boundary_support": 0.44442641504045016,
+          "static_danger_retention": 0.23529411764705882,
+          "event_eligible_pools": {
+            "E1": 3,
+            "E2": 0,
+            "E3": 0
+          }
+        }
+      }
+    },
+    "closed_loop_gate": {
+      "passed": true,
+      "scheduled_if_passed": 80,
+      "new_rollouts_if_passed": 43
+    }
+  },
+  "closed_loop": {
+    "status": "executed_pilot",
+    "evaluated_union": 80,
+    "executed_new": 43,
+    "reused_repaired": 37
+  },
+  "closed_loop_outcomes": {
+    "unique_union_traces": 80,
+    "failed_rollouts": 0,
+    "events_unique_rollouts": {
+      "E1": {
+        "preassigned": 9,
+        "occurrence": {
+          "yes": 0,
+          "measured": 9,
+          "total": 80,
+          "rate": 0.0
+        },
+        "jointly_valid": {
+          "yes": 0,
+          "measured": 9,
+          "total": 80,
+          "rate": 0.0
+        }
+      },
+      "E2": {
+        "preassigned": 0,
+        "occurrence": {
+          "yes": 0,
+          "measured": 0,
+          "total": 80,
+          "rate": null
+        },
+        "jointly_valid": {
+          "yes": 0,
+          "measured": 0,
+          "total": 80,
+          "rate": null
+        }
+      },
+      "E3": {
+        "preassigned": 0,
+        "occurrence": {
+          "yes": 0,
+          "measured": 0,
+          "total": 80,
+          "rate": null
+        },
+        "jointly_valid": {
+          "yes": 0,
+          "measured": 0,
+          "total": 80,
+          "rate": null
+        }
+      }
+    },
+    "methods": {
+      "M0": {
+        "initial_overlap": {
+          "yes": 7,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.2916666666666667
+        },
+        "all_dynamic_collision": {
+          "yes": 1,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.041666666666666664
+        },
+        "non_target_collision": {
+          "yes": 1,
+          "measured": 4,
+          "total": 24,
+          "rate": 0.25
+        },
+        "road_off_edge": {
+          "yes": 0,
+          "measured": 3,
+          "total": 24,
+          "rate": 0.0
+        },
+        "kinematics_ok": {
+          "yes": 2,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.08333333333333333
+        },
+        "realism_descriptive": {
+          "speed": {
+            "median_of_run_medians": 4.404209179021654,
+            "runs": 24
+          },
+          "acceleration": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "jerk": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "yaw_rate": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "lateral_offset": {
+            "median_of_run_medians": 0.00288192036816406,
+            "runs": 24
+          },
+          "nearest_neighbor": {
+            "median_of_run_medians": 7.751386624468893,
+            "runs": 24
+          },
+          "vehicle_counts": {
+            "median_of_run_medians": 7.0,
+            "runs": 24
+          }
+        },
+        "non_target_extrema_scoped": {
+          "non_target_ttc_s": {
+            "observed_pools": 4,
+            "median": 3.410178755569266
+          },
+          "non_target_pet_s": {
+            "observed_pools": 0,
+            "median": null
+          },
+          "non_target_drac_mps2": {
+            "observed_pools": 4,
+            "median": 0.5266412905853046
+          }
+        },
+        "events": {
+          "E1": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 4,
+              "total": 24,
+              "rate": 0.0
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 4,
+              "total": 24,
+              "rate": 0.0
+            }
+          },
+          "E2": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          },
+          "E3": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          }
+        },
+        "interaction_diversity": {
+          "realized_mechanisms": 0,
+          "realized_unique_frozen_roles": 0
+        }
+      },
+      "M1": {
+        "initial_overlap": {
+          "yes": 7,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.2916666666666667
+        },
+        "all_dynamic_collision": {
+          "yes": 1,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.041666666666666664
+        },
+        "non_target_collision": {
+          "yes": 0,
+          "measured": 3,
+          "total": 24,
+          "rate": 0.0
+        },
+        "road_off_edge": {
+          "yes": 2,
+          "measured": 7,
+          "total": 24,
+          "rate": 0.2857142857142857
+        },
+        "kinematics_ok": {
+          "yes": 3,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.125
+        },
+        "realism_descriptive": {
+          "speed": {
+            "median_of_run_medians": 4.028070360809146,
+            "runs": 24
+          },
+          "acceleration": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "jerk": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "yaw_rate": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "lateral_offset": {
+            "median_of_run_medians": 0.006885241661941812,
+            "runs": 24
+          },
+          "nearest_neighbor": {
+            "median_of_run_medians": 7.677568606576682,
+            "runs": 24
+          },
+          "vehicle_counts": {
+            "median_of_run_medians": 6.5,
+            "runs": 24
+          }
+        },
+        "non_target_extrema_scoped": {
+          "non_target_ttc_s": {
+            "observed_pools": 3,
+            "median": 2.1932764793815513
+          },
+          "non_target_pet_s": {
+            "observed_pools": 0,
+            "median": null
+          },
+          "non_target_drac_mps2": {
+            "observed_pools": 3,
+            "median": 0.36001259361646715
+          }
+        },
+        "events": {
+          "E1": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 3,
+              "total": 24,
+              "rate": 0.0
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 3,
+              "total": 24,
+              "rate": 0.0
+            }
+          },
+          "E2": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          },
+          "E3": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          }
+        },
+        "interaction_diversity": {
+          "realized_mechanisms": 0,
+          "realized_unique_frozen_roles": 0
+        }
+      },
+      "M2": {
+        "initial_overlap": {
+          "yes": 0,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.0
+        },
+        "all_dynamic_collision": {
+          "yes": 3,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.125
+        },
+        "non_target_collision": {
+          "yes": 0,
+          "measured": 3,
+          "total": 24,
+          "rate": 0.0
+        },
+        "road_off_edge": {
+          "yes": 2,
+          "measured": 6,
+          "total": 24,
+          "rate": 0.3333333333333333
+        },
+        "kinematics_ok": {
+          "yes": 3,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.125
+        },
+        "realism_descriptive": {
+          "speed": {
+            "median_of_run_medians": 6.44217379443727,
+            "runs": 24
+          },
+          "acceleration": {
+            "median_of_run_medians": 1.9984014443252818e-14,
+            "runs": 24
+          },
+          "jerk": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "yaw_rate": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "lateral_offset": {
+            "median_of_run_medians": 0.03218052095137301,
+            "runs": 24
+          },
+          "nearest_neighbor": {
+            "median_of_run_medians": 9.290937491231471,
+            "runs": 24
+          },
+          "vehicle_counts": {
+            "median_of_run_medians": 6.5,
+            "runs": 24
+          }
+        },
+        "non_target_extrema_scoped": {
+          "non_target_ttc_s": {
+            "observed_pools": 3,
+            "median": 2.061010322331122
+          },
+          "non_target_pet_s": {
+            "observed_pools": 0,
+            "median": null
+          },
+          "non_target_drac_mps2": {
+            "observed_pools": 3,
+            "median": 0.5230393129881038
+          }
+        },
+        "events": {
+          "E1": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 3,
+              "total": 24,
+              "rate": 0.0
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 3,
+              "total": 24,
+              "rate": 0.0
+            }
+          },
+          "E2": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          },
+          "E3": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          }
+        },
+        "interaction_diversity": {
+          "realized_mechanisms": 0,
+          "realized_unique_frozen_roles": 0
+        }
+      },
+      "M3": {
+        "initial_overlap": {
+          "yes": 0,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.0
+        },
+        "all_dynamic_collision": {
+          "yes": 1,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.041666666666666664
+        },
+        "non_target_collision": {
+          "yes": 1,
+          "measured": 4,
+          "total": 24,
+          "rate": 0.25
+        },
+        "road_off_edge": {
+          "yes": 2,
+          "measured": 4,
+          "total": 24,
+          "rate": 0.5
+        },
+        "kinematics_ok": {
+          "yes": 3,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.125
+        },
+        "realism_descriptive": {
+          "speed": {
+            "median_of_run_medians": 5.3986160328204775,
+            "runs": 24
+          },
+          "acceleration": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "jerk": {
+            "median_of_run_medians": 0.0,
+            "runs": 23
+          },
+          "yaw_rate": {
+            "median_of_run_medians": -3.999336195548151e-07,
+            "runs": 24
+          },
+          "lateral_offset": {
+            "median_of_run_medians": 0.00288192036816406,
+            "runs": 24
+          },
+          "nearest_neighbor": {
+            "median_of_run_medians": 7.548228571891834,
+            "runs": 24
+          },
+          "vehicle_counts": {
+            "median_of_run_medians": 7.0,
+            "runs": 24
+          }
+        },
+        "non_target_extrema_scoped": {
+          "non_target_ttc_s": {
+            "observed_pools": 3,
+            "median": 5.343302492312949
+          },
+          "non_target_pet_s": {
+            "observed_pools": 0,
+            "median": null
+          },
+          "non_target_drac_mps2": {
+            "observed_pools": 3,
+            "median": 0.11418660008350896
+          }
+        },
+        "events": {
+          "E1": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 4,
+              "total": 24,
+              "rate": 0.0
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 4,
+              "total": 24,
+              "rate": 0.0
+            }
+          },
+          "E2": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          },
+          "E3": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          }
+        },
+        "interaction_diversity": {
+          "realized_mechanisms": 0,
+          "realized_unique_frozen_roles": 0
+        }
+      },
+      "M4": {
+        "initial_overlap": {
+          "yes": 6,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.25
+        },
+        "all_dynamic_collision": {
+          "yes": 1,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.041666666666666664
+        },
+        "non_target_collision": {
+          "yes": 0,
+          "measured": 3,
+          "total": 24,
+          "rate": 0.0
+        },
+        "road_off_edge": {
+          "yes": 0,
+          "measured": 3,
+          "total": 24,
+          "rate": 0.0
+        },
+        "kinematics_ok": {
+          "yes": 2,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.08333333333333333
+        },
+        "realism_descriptive": {
+          "speed": {
+            "median_of_run_medians": 4.404209179021654,
+            "runs": 24
+          },
+          "acceleration": {
+            "median_of_run_medians": 4.163336342344337e-15,
+            "runs": 24
+          },
+          "jerk": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "yaw_rate": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "lateral_offset": {
+            "median_of_run_medians": 0.00023766824823267838,
+            "runs": 24
+          },
+          "nearest_neighbor": {
+            "median_of_run_medians": 7.874663081141142,
+            "runs": 24
+          },
+          "vehicle_counts": {
+            "median_of_run_medians": 7.0,
+            "runs": 24
+          }
+        },
+        "non_target_extrema_scoped": {
+          "non_target_ttc_s": {
+            "observed_pools": 4,
+            "median": 3.5104814908276523
+          },
+          "non_target_pet_s": {
+            "observed_pools": 0,
+            "median": null
+          },
+          "non_target_drac_mps2": {
+            "observed_pools": 4,
+            "median": 0.2157318951369303
+          }
+        },
+        "events": {
+          "E1": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 3,
+              "total": 24,
+              "rate": 0.0
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 3,
+              "total": 24,
+              "rate": 0.0
+            }
+          },
+          "E2": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          },
+          "E3": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          }
+        },
+        "interaction_diversity": {
+          "realized_mechanisms": 0,
+          "realized_unique_frozen_roles": 0
+        }
+      },
+      "M5": {
+        "initial_overlap": {
+          "yes": 0,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.0
+        },
+        "all_dynamic_collision": {
+          "yes": 1,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.041666666666666664
+        },
+        "non_target_collision": {
+          "yes": 0,
+          "measured": 3,
+          "total": 24,
+          "rate": 0.0
+        },
+        "road_off_edge": {
+          "yes": 1,
+          "measured": 4,
+          "total": 24,
+          "rate": 0.25
+        },
+        "kinematics_ok": {
+          "yes": 4,
+          "measured": 24,
+          "total": 24,
+          "rate": 0.16666666666666666
+        },
+        "realism_descriptive": {
+          "speed": {
+            "median_of_run_medians": 5.0942468936589105,
+            "runs": 24
+          },
+          "acceleration": {
+            "median_of_run_medians": 0.0,
+            "runs": 24
+          },
+          "jerk": {
+            "median_of_run_medians": 0.0,
+            "runs": 23
+          },
+          "yaw_rate": {
+            "median_of_run_medians": -3.999336195548151e-07,
+            "runs": 24
+          },
+          "lateral_offset": {
+            "median_of_run_medians": 0.00032070417535812656,
+            "runs": 24
+          },
+          "nearest_neighbor": {
+            "median_of_run_medians": 7.751386624468893,
+            "runs": 24
+          },
+          "vehicle_counts": {
+            "median_of_run_medians": 7.0,
+            "runs": 24
+          }
+        },
+        "non_target_extrema_scoped": {
+          "non_target_ttc_s": {
+            "observed_pools": 4,
+            "median": 3.5104814908276523
+          },
+          "non_target_pet_s": {
+            "observed_pools": 0,
+            "median": null
+          },
+          "non_target_drac_mps2": {
+            "observed_pools": 4,
+            "median": 0.2157318951369303
+          }
+        },
+        "events": {
+          "E1": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 3,
+              "total": 24,
+              "rate": 0.0
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 3,
+              "total": 24,
+              "rate": 0.0
+            }
+          },
+          "E2": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          },
+          "E3": {
+            "occurrence": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            },
+            "jointly_valid": {
+              "yes": 0,
+              "measured": 0,
+              "total": 24,
+              "rate": null
+            }
+          }
+        },
+        "interaction_diversity": {
+          "realized_mechanisms": 0,
+          "realized_unique_frozen_roles": 0
+        }
+      }
+    }
+  },
+  "formal_576_started": false
+}

@@ -18,7 +18,7 @@ def stable_seed(*parts):
 def make_environment(policy='idm',steps=400):
     cfg=config();cfg.sim.policy=policy;cfg.sim.steps=steps;cfg.sim.visualize=False;cfg.sim.verbose=False
     cfg.sim.agent_scale=1.;cfg.sim.simulate_vehicles_only=False
-    env=Simulator(cfg);env.test_files=sorted(env.test_files)
+    env=Simulator(cfg);env.test_files=sorted(path.replace(chr(92), "/") for path in env.test_files)
     actor=RLPolicy(cfg.sim) if policy=='rl' else IDMPolicy(cfg,env)
     return cfg,env,actor
 

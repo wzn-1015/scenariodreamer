@@ -1,0 +1,63 @@
+{
+  "status": "frozen_before_rollout",
+  "hypothesis": "Existing closed-loop control strategies rescue different failures on the same initial scene under joint event and constraint acceptance.",
+  "data": "historical development only; fixed allowlist audit/pilot_lineage_v2.json. Source-only pre-rollout addition of an already used INTERACTION taper cohort after WOMD screening returned zero. Event thresholds unchanged.",
+  "arms": {
+    "A": "original CtRL-Sim RTG +10",
+    "B": {
+      "E1": "route_near",
+      "E2": "schedule_ahead",
+      "E3": "crossing_eta_guard"
+    }
+  },
+  "same_seed_rule": "stable_seed(source key, matched seed, step, 'closed-loop')",
+  "smoke": {
+    "event_first_source": true,
+    "seed": 1701
+  },
+  "pilot": {
+    "cap_per_event": 6,
+    "minimum_per_event_to_evaluate": 3,
+    "minimum_total_to_advance": 12,
+    "seeds": [
+      1701,
+      2731
+    ],
+    "dt_s": 0.1,
+    "max_steps": 80,
+    "ego": "existing VectorizedIDM, default frozen settings",
+    "all_visible_actor_types": true,
+    "terminal": "native termination or cap, early stop preserved and unavailable precursor counted as no event"
+  },
+  "thresholds": {
+    "ttc_s": 1.5,
+    "pet_s": 1.5,
+    "braking_mps2": 3,
+    "brake_window_steps": 3,
+    "response_mps2": 1,
+    "cut_in_initial_offset_m": [
+      2.5,
+      5.8
+    ],
+    "cut_in_into_route_offset_m": 1.75,
+    "cut_in_sustain_steps": 3,
+    "cut_in_junction_window_s": 1,
+    "road_center_corridor_m": 2.5,
+    "road_grace_steps": 3,
+    "max_kinematic_speed_mps": 45,
+    "max_kinematic_accel_mps2": 12,
+    "max_kinematic_yaw_rad_s": 1.5,
+    "teleport_slack_m": 0.75
+  },
+  "stats": {
+    "bootstrap_draws": 4000,
+    "seed": 81173,
+    "unit": "source, seeds averaged within each resampled source",
+    "holm_family": "overall and event-level paired difference B minus A",
+    "complementarity_go": "at least 12 source groups and at least 3 per event, complete pairs, at least 2 distinct source groups with a B-only rescue and 2 with an A-only rescue, both one-sided incidences at least 0.10, with adequate valid road/background evidence beyond proxies before routing",
+    "complementarity_no_go": "Either direction zero rescues with at least 10 observed opposite-arm failures and at least 12 complete scenes; conclusion restricted to studied strategies and exploratory inputs.",
+    "otherwise": "HOLD"
+  },
+  "timing": "wall-clocking synchronized end-to-end after warm model load, include reset, step and independent metric computation. CUDA-event elapsed is an elapsed stream envelope, not GPU busy time. Stage 5 must measure actual/isolated cost before calculating GPU-hour efficiency.",
+  "future_access": false
+}

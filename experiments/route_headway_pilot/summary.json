@@ -1,0 +1,144 @@
+{
+  "arms": {
+    "original": {
+      "n": 8,
+      "near_valid": 0,
+      "wide_valid": 8,
+      "near_raw": 0,
+      "wide_raw": 8,
+      "collisions": 0,
+      "off_route": 0,
+      "target_violated_corridor": 0,
+      "target_background_collision": 0,
+      "progress_m": 46.11242447630083,
+      "guided_steps": 0,
+      "fallback_steps": 0,
+      "unobserved_steps": 0,
+      "band_supported_steps": 0,
+      "prior_calls": 0,
+      "changed_steps": 0,
+      "mean_selected_prior_rank": null,
+      "longest_observed_near_run_steps": 0
+    },
+    "distance_near": {
+      "n": 8,
+      "near_valid": 0,
+      "wide_valid": 7,
+      "near_raw": 0,
+      "wide_raw": 8,
+      "collisions": 0,
+      "off_route": 0,
+      "target_violated_corridor": 0,
+      "target_background_collision": 1,
+      "progress_m": 43.587424328878804,
+      "guided_steps": 475,
+      "fallback_steps": 8,
+      "unobserved_steps": 0,
+      "band_supported_steps": 229,
+      "prior_calls": 483,
+      "changed_steps": 308,
+      "mean_selected_prior_rank": 2.305263157894737,
+      "longest_observed_near_run_steps": 0
+    },
+    "route_near": {
+      "n": 8,
+      "near_valid": 0,
+      "wide_valid": 7,
+      "near_raw": 0,
+      "wide_raw": 8,
+      "collisions": 0,
+      "off_route": 0,
+      "target_violated_corridor": 0,
+      "target_background_collision": 1,
+      "progress_m": 43.587424328878804,
+      "guided_steps": 475,
+      "fallback_steps": 8,
+      "unobserved_steps": 0,
+      "band_supported_steps": 231,
+      "prior_calls": 483,
+      "changed_steps": 305,
+      "mean_selected_prior_rank": 2.294736842105263,
+      "longest_observed_near_run_steps": 0
+    },
+    "route_wide": {
+      "n": 8,
+      "near_valid": 0,
+      "wide_valid": 5,
+      "near_raw": 0,
+      "wide_raw": 8,
+      "collisions": 0,
+      "off_route": 0,
+      "target_violated_corridor": 2,
+      "target_background_collision": 1,
+      "progress_m": 54.79982442461751,
+      "guided_steps": 404,
+      "fallback_steps": 37,
+      "unobserved_steps": 0,
+      "band_supported_steps": 335,
+      "prior_calls": 441,
+      "changed_steps": 285,
+      "mean_selected_prior_rank": 2.4504950495049505,
+      "longest_observed_near_run_steps": 0
+    }
+  },
+  "pairs": {
+    "pairs_observed": 8,
+    "pairs_wide_larger": 8,
+    "mean_wide_minus_near_s": 0.170788741686957
+  },
+  "case_pairs": [
+    {
+      "scene": "6_5.pkl",
+      "seed": 0,
+      "common_observed_steps": 41,
+      "wide_minus_near_s": 0.11072440386711298
+    },
+    {
+      "scene": "6_5.pkl",
+      "seed": 1,
+      "common_observed_steps": 46,
+      "wide_minus_near_s": 0.08269369325727144
+    },
+    {
+      "scene": "8_2.pkl",
+      "seed": 0,
+      "common_observed_steps": 65,
+      "wide_minus_near_s": 0.23016434084333667
+    },
+    {
+      "scene": "8_2.pkl",
+      "seed": 1,
+      "common_observed_steps": 65,
+      "wide_minus_near_s": 0.4499648458771393
+    },
+    {
+      "scene": "5_1.pkl",
+      "seed": 0,
+      "common_observed_steps": 31,
+      "wide_minus_near_s": 0.052277813036359304
+    },
+    {
+      "scene": "5_1.pkl",
+      "seed": 1,
+      "common_observed_steps": 25,
+      "wide_minus_near_s": 0.04969248367079327
+    },
+    {
+      "scene": "5_8.pkl",
+      "seed": 0,
+      "common_observed_steps": 64,
+      "wide_minus_near_s": 0.22576348694138526
+    },
+    {
+      "scene": "5_8.pkl",
+      "seed": 1,
+      "common_observed_steps": 58,
+      "wide_minus_near_s": 0.1650288660022578
+    }
+  ],
+  "distance_vs_route_near": {
+    "exact_same_headway_traces": 7,
+    "raw_near_success_only_route": 0,
+    "raw_near_success_only_distance": 0
+  }
+}

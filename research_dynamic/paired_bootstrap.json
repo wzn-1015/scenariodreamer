@@ -1,0 +1,492 @@
+{
+  "draws": 4000,
+  "sample_unit": "historical source, seed average",
+  "intervals": {
+    "E1": {
+      "joint": {
+        "source_count": 4,
+        "pair_count": 8,
+        "counts": {
+          "both": 0,
+          "A_only": 0,
+          "B_only": 0,
+          "neither": 8
+        },
+        "source_average": {
+          "A": 0.0,
+          "B": 0.0,
+          "A_only": 0.0,
+          "B_only": 0.0,
+          "union": 0.0,
+          "intersection": 0.0,
+          "B_minus_A": 0.0
+        },
+        "ci95": {
+          "A": [
+            0.0,
+            0.0
+          ],
+          "B": [
+            0.0,
+            0.0
+          ],
+          "A_only": [
+            0.0,
+            0.0
+          ],
+          "B_only": [
+            0.0,
+            0.0
+          ],
+          "union": [
+            0.0,
+            0.0
+          ],
+          "intersection": [
+            0.0,
+            0.0
+          ],
+          "B_minus_A": [
+            0.0,
+            0.0
+          ]
+        },
+        "distinct_A_only_sources": 0,
+        "distinct_B_only_sources": 0,
+        "distinct_A_failure_sources": 4,
+        "distinct_B_failure_sources": 4,
+        "A_failure_pairs": 8,
+        "B_failure_pairs": 8,
+        "jaccard": null,
+        "paired_exact_sign_p": 1.0,
+        "p_adjusted_holm": 1.0
+      },
+      "event": {
+        "source_count": 4,
+        "pair_count": 8,
+        "counts": {
+          "both": 0,
+          "A_only": 1,
+          "B_only": 0,
+          "neither": 7
+        },
+        "source_average": {
+          "A": 0.125,
+          "B": 0.0,
+          "A_only": 0.125,
+          "B_only": 0.0,
+          "union": 0.125,
+          "intersection": 0.0,
+          "B_minus_A": -0.125
+        },
+        "ci95": {
+          "A": [
+            0.0,
+            0.375
+          ],
+          "B": [
+            0.0,
+            0.0
+          ],
+          "A_only": [
+            0.0,
+            0.375
+          ],
+          "B_only": [
+            0.0,
+            0.0
+          ],
+          "union": [
+            0.0,
+            0.375
+          ],
+          "intersection": [
+            0.0,
+            0.0
+          ],
+          "B_minus_A": [
+            -0.375,
+            0.0
+          ]
+        },
+        "distinct_A_only_sources": 1,
+        "distinct_B_only_sources": 0,
+        "distinct_A_failure_sources": 4,
+        "distinct_B_failure_sources": 4,
+        "A_failure_pairs": 7,
+        "B_failure_pairs": 8,
+        "jaccard": 0.0,
+        "paired_exact_sign_p": 1.0
+      }
+    },
+    "E2": {
+      "joint": {
+        "source_count": 5,
+        "pair_count": 10,
+        "counts": {
+          "both": 0,
+          "A_only": 0,
+          "B_only": 0,
+          "neither": 10
+        },
+        "source_average": {
+          "A": 0.0,
+          "B": 0.0,
+          "A_only": 0.0,
+          "B_only": 0.0,
+          "union": 0.0,
+          "intersection": 0.0,
+          "B_minus_A": 0.0
+        },
+        "ci95": {
+          "A": [
+            0.0,
+            0.0
+          ],
+          "B": [
+            0.0,
+            0.0
+          ],
+          "A_only": [
+            0.0,
+            0.0
+          ],
+          "B_only": [
+            0.0,
+            0.0
+          ],
+          "union": [
+            0.0,
+            0.0
+          ],
+          "intersection": [
+            0.0,
+            0.0
+          ],
+          "B_minus_A": [
+            0.0,
+            0.0
+          ]
+        },
+        "distinct_A_only_sources": 0,
+        "distinct_B_only_sources": 0,
+        "distinct_A_failure_sources": 5,
+        "distinct_B_failure_sources": 5,
+        "A_failure_pairs": 10,
+        "B_failure_pairs": 10,
+        "jaccard": null,
+        "paired_exact_sign_p": 1.0,
+        "p_adjusted_holm": 1.0
+      },
+      "event": {
+        "source_count": 5,
+        "pair_count": 10,
+        "counts": {
+          "both": 0,
+          "A_only": 0,
+          "B_only": 0,
+          "neither": 10
+        },
+        "source_average": {
+          "A": 0.0,
+          "B": 0.0,
+          "A_only": 0.0,
+          "B_only": 0.0,
+          "union": 0.0,
+          "intersection": 0.0,
+          "B_minus_A": 0.0
+        },
+        "ci95": {
+          "A": [
+            0.0,
+            0.0
+          ],
+          "B": [
+            0.0,
+            0.0
+          ],
+          "A_only": [
+            0.0,
+            0.0
+          ],
+          "B_only": [
+            0.0,
+            0.0
+          ],
+          "union": [
+            0.0,
+            0.0
+          ],
+          "intersection": [
+            0.0,
+            0.0
+          ],
+          "B_minus_A": [
+            0.0,
+            0.0
+          ]
+        },
+        "distinct_A_only_sources": 0,
+        "distinct_B_only_sources": 0,
+        "distinct_A_failure_sources": 5,
+        "distinct_B_failure_sources": 5,
+        "A_failure_pairs": 10,
+        "B_failure_pairs": 10,
+        "jaccard": null,
+        "paired_exact_sign_p": 1.0
+      }
+    },
+    "E3": {
+      "joint": {
+        "source_count": 6,
+        "pair_count": 12,
+        "counts": {
+          "both": 0,
+          "A_only": 0,
+          "B_only": 0,
+          "neither": 12
+        },
+        "source_average": {
+          "A": 0.0,
+          "B": 0.0,
+          "A_only": 0.0,
+          "B_only": 0.0,
+          "union": 0.0,
+          "intersection": 0.0,
+          "B_minus_A": 0.0
+        },
+        "ci95": {
+          "A": [
+            0.0,
+            0.0
+          ],
+          "B": [
+            0.0,
+            0.0
+          ],
+          "A_only": [
+            0.0,
+            0.0
+          ],
+          "B_only": [
+            0.0,
+            0.0
+          ],
+          "union": [
+            0.0,
+            0.0
+          ],
+          "intersection": [
+            0.0,
+            0.0
+          ],
+          "B_minus_A": [
+            0.0,
+            0.0
+          ]
+        },
+        "distinct_A_only_sources": 0,
+        "distinct_B_only_sources": 0,
+        "distinct_A_failure_sources": 6,
+        "distinct_B_failure_sources": 6,
+        "A_failure_pairs": 12,
+        "B_failure_pairs": 12,
+        "jaccard": null,
+        "paired_exact_sign_p": 1.0,
+        "p_adjusted_holm": 1.0
+      },
+      "event": {
+        "source_count": 6,
+        "pair_count": 12,
+        "counts": {
+          "both": 1,
+          "A_only": 2,
+          "B_only": 4,
+          "neither": 5
+        },
+        "source_average": {
+          "A": 0.25,
+          "B": 0.4166666666666667,
+          "A_only": 0.16666666666666666,
+          "B_only": 0.3333333333333333,
+          "union": 0.5833333333333334,
+          "intersection": 0.08333333333333333,
+          "B_minus_A": 0.16666666666666666
+        },
+        "ci95": {
+          "A": [
+            0.08333333333333333,
+            0.4166666666666667
+          ],
+          "B": [
+            0.08333333333333333,
+            0.8333333333333334
+          ],
+          "A_only": [
+            0.0,
+            0.3333333333333333
+          ],
+          "B_only": [
+            0.08333333333333333,
+            0.6666666666666666
+          ],
+          "union": [
+            0.16666666666666666,
+            0.9166666666666666
+          ],
+          "intersection": [
+            0.0,
+            0.25
+          ],
+          "B_minus_A": [
+            -0.16666666666666666,
+            0.5833333333333334
+          ]
+        },
+        "distinct_A_only_sources": 2,
+        "distinct_B_only_sources": 3,
+        "distinct_A_failure_sources": 6,
+        "distinct_B_failure_sources": 4,
+        "A_failure_pairs": 9,
+        "B_failure_pairs": 7,
+        "jaccard": 0.14285714285714285,
+        "paired_exact_sign_p": 0.75
+      }
+    },
+    "ALL": {
+      "joint": {
+        "source_count": 15,
+        "pair_count": 30,
+        "counts": {
+          "both": 0,
+          "A_only": 0,
+          "B_only": 0,
+          "neither": 30
+        },
+        "source_average": {
+          "A": 0.0,
+          "B": 0.0,
+          "A_only": 0.0,
+          "B_only": 0.0,
+          "union": 0.0,
+          "intersection": 0.0,
+          "B_minus_A": 0.0
+        },
+        "ci95": {
+          "A": [
+            0.0,
+            0.0
+          ],
+          "B": [
+            0.0,
+            0.0
+          ],
+          "A_only": [
+            0.0,
+            0.0
+          ],
+          "B_only": [
+            0.0,
+            0.0
+          ],
+          "union": [
+            0.0,
+            0.0
+          ],
+          "intersection": [
+            0.0,
+            0.0
+          ],
+          "B_minus_A": [
+            0.0,
+            0.0
+          ]
+        },
+        "distinct_A_only_sources": 0,
+        "distinct_B_only_sources": 0,
+        "distinct_A_failure_sources": 15,
+        "distinct_B_failure_sources": 15,
+        "A_failure_pairs": 30,
+        "B_failure_pairs": 30,
+        "jaccard": null,
+        "paired_exact_sign_p": 1.0,
+        "p_adjusted_holm": 1.0
+      },
+      "event": {
+        "source_count": 15,
+        "pair_count": 30,
+        "counts": {
+          "both": 1,
+          "A_only": 3,
+          "B_only": 4,
+          "neither": 22
+        },
+        "source_average": {
+          "A": 0.13333333333333333,
+          "B": 0.16666666666666666,
+          "A_only": 0.1,
+          "B_only": 0.13333333333333333,
+          "union": 0.26666666666666666,
+          "intersection": 0.03333333333333333,
+          "B_minus_A": 0.03333333333333333
+        },
+        "ci95": {
+          "A": [
+            0.03333333333333333,
+            0.23333333333333334
+          ],
+          "B": [
+            0.0,
+            0.36666666666666664
+          ],
+          "A_only": [
+            0.0,
+            0.2
+          ],
+          "B_only": [
+            0.0,
+            0.3
+          ],
+          "union": [
+            0.06666666666666667,
+            0.4666666666666667
+          ],
+          "intersection": [
+            0.0,
+            0.1
+          ],
+          "B_minus_A": [
+            -0.13333333333333333,
+            0.2
+          ]
+        },
+        "distinct_A_only_sources": 3,
+        "distinct_B_only_sources": 3,
+        "distinct_A_failure_sources": 15,
+        "distinct_B_failure_sources": 13,
+        "A_failure_pairs": 26,
+        "B_failure_pairs": 25,
+        "jaccard": 0.125,
+        "paired_exact_sign_p": 1.0
+      }
+    }
+  },
+  "holm_comparisons": [
+    [
+      "E1",
+      1.0
+    ],
+    [
+      "E2",
+      1.0
+    ],
+    [
+      "E3",
+      1.0
+    ],
+    [
+      "ALL",
+      1.0
+    ]
+  ]
+}

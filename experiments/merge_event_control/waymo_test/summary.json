@@ -1,0 +1,174 @@
+{
+  "matched_cases": [
+    [
+      "testing.tfrecord-00049-of-00150_124_0_7.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00062-of-00150_148_0_3.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00093-of-00150_42_0_4.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00098-of-00150_245_0_3.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00098-of-00150_28_0_9.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00106-of-00150_263_0_7.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00130-of-00150_160_0_4.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00138-of-00150_238_0_8.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00143-of-00150_106_0_10.pkl",
+      0
+    ],
+    [
+      "testing.tfrecord-00144-of-00150_39_0_7.pkl",
+      0
+    ]
+  ],
+  "arms": {
+    "original": {
+      "both_clear": 3,
+      "valid_pair": 3,
+      "target_behind": 3,
+      "target_ahead": 0,
+      "collision": 1,
+      "off_route": 1,
+      "ego_target_collision": 1,
+      "target_background_collision": 0,
+      "target_corridor_loss": 5,
+      "short_route_censoring": 3,
+      "eligible_pairs": 10,
+      "requested_order_success": 3,
+      "new_order_success": 0,
+      "lost_order_success": 0,
+      "mean_ego_progress_m": 43.506394012143986,
+      "median_target_abs_accel_p95": 10.851521728695595,
+      "guided": 0,
+      "changed": 0,
+      "no_feasible_token": 0,
+      "favorable_candidates": 0,
+      "selected_favorable": 0,
+      "selected_outside_top_k": 0,
+      "recovered_feasible_steps": 0
+    },
+    "one_step": {
+      "both_clear": 1,
+      "valid_pair": 1,
+      "target_behind": 1,
+      "target_ahead": 0,
+      "collision": 1,
+      "off_route": 1,
+      "ego_target_collision": 1,
+      "target_background_collision": 2,
+      "target_corridor_loss": 4,
+      "short_route_censoring": 5,
+      "eligible_pairs": 10,
+      "requested_order_success": 1,
+      "new_order_success": 0,
+      "lost_order_success": 2,
+      "mean_ego_progress_m": 38.267980888593115,
+      "median_target_abs_accel_p95": 10.418617344265149,
+      "guided": 255,
+      "changed": 208,
+      "no_feasible_token": 90,
+      "favorable_candidates": 221,
+      "selected_favorable": 211,
+      "selected_outside_top_k": 0,
+      "recovered_feasible_steps": 0
+    },
+    "multi_step": {
+      "both_clear": 3,
+      "valid_pair": 2,
+      "target_behind": 2,
+      "target_ahead": 0,
+      "collision": 1,
+      "off_route": 1,
+      "ego_target_collision": 1,
+      "target_background_collision": 2,
+      "target_corridor_loss": 5,
+      "short_route_censoring": 4,
+      "eligible_pairs": 10,
+      "requested_order_success": 2,
+      "new_order_success": 1,
+      "lost_order_success": 2,
+      "mean_ego_progress_m": 38.21798088859312,
+      "median_target_abs_accel_p95": 9.863634996203547,
+      "guided": 322,
+      "changed": 268,
+      "no_feasible_token": 55,
+      "favorable_candidates": 282,
+      "selected_favorable": 236,
+      "selected_outside_top_k": 0,
+      "recovered_feasible_steps": 0
+    },
+    "envelope": {
+      "both_clear": 3,
+      "valid_pair": 3,
+      "target_behind": 3,
+      "target_ahead": 0,
+      "collision": 0,
+      "off_route": 1,
+      "ego_target_collision": 0,
+      "target_background_collision": 2,
+      "target_corridor_loss": 6,
+      "short_route_censoring": 4,
+      "eligible_pairs": 10,
+      "requested_order_success": 3,
+      "new_order_success": 0,
+      "lost_order_success": 0,
+      "mean_ego_progress_m": 46.86634214487244,
+      "median_target_abs_accel_p95": 10.144841057158139,
+      "guided": 322,
+      "changed": 264,
+      "no_feasible_token": 83,
+      "favorable_candidates": 159,
+      "selected_favorable": 118,
+      "selected_outside_top_k": 0,
+      "recovered_feasible_steps": 0
+    },
+    "envelope_ahead": {
+      "both_clear": 3,
+      "valid_pair": 3,
+      "target_behind": 2,
+      "target_ahead": 1,
+      "collision": 1,
+      "off_route": 1,
+      "ego_target_collision": 1,
+      "target_background_collision": 2,
+      "target_corridor_loss": 6,
+      "short_route_censoring": 3,
+      "eligible_pairs": 10,
+      "requested_order_success": 1,
+      "new_order_success": 1,
+      "lost_order_success": 0,
+      "mean_ego_progress_m": 37.92800865810816,
+      "median_target_abs_accel_p95": 10.139933463748093,
+      "guided": 215,
+      "changed": 184,
+      "no_feasible_token": 63,
+      "favorable_candidates": 32,
+      "selected_favorable": 25,
+      "selected_outside_top_k": 0,
+      "recovered_feasible_steps": 0
+    }
+  },
+  "both_orders_successful": {
+    "envelope": 0
+  }
+}

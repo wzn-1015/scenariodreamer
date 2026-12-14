@@ -1,0 +1,246 @@
+{
+  "K16_minus_K4": {
+    "pool_support": {
+      "windows": 8,
+      "delta": 0.25,
+      "ci95": [
+        0.08333333333333333,
+        0.41666666666666663
+      ],
+      "p": 0.125,
+      "holm_p": 1.0
+    },
+    "choice_disagreement": {
+      "windows": 8,
+      "delta": 0.25,
+      "ci95": [
+        0.125,
+        0.41666666666666663
+      ],
+      "p": 0.0625,
+      "holm_p": 0.5625
+    },
+    "candidate_diversity": {
+      "windows": 8,
+      "delta": 0.004885461750643487,
+      "ci95": [
+        -0.01472507835672631,
+        0.025512483349752153
+      ],
+      "p": 0.6796875,
+      "holm_p": 1.0
+    },
+    "E1_pool_support": {
+      "windows": 8,
+      "delta": 0.20833333333333331,
+      "ci95": [
+        0.041666666666666664,
+        0.375
+      ],
+      "p": 0.125,
+      "holm_p": 1.0
+    },
+    "E1_comparable_disagreement": {
+      "windows": 8,
+      "delta": 0.041666666666666664,
+      "ci95": [
+        0.0,
+        0.125
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    },
+    "E2_pool_support": {
+      "windows": 8,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    },
+    "E2_comparable_disagreement": {
+      "windows": 8,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    },
+    "E3_pool_support": {
+      "windows": 8,
+      "delta": 0.041666666666666664,
+      "ci95": [
+        0.0,
+        0.125
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    },
+    "E3_comparable_disagreement": {
+      "windows": 8,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    }
+  },
+  "M5_minus_M2_K16": {
+    "collision": {
+      "windows": 8,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    },
+    "total_area": {
+      "windows": 8,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "holm_p": 1.0
+    },
+    "gap": {
+      "windows": 8,
+      "delta": -3.147435613260367,
+      "ci95": [
+        -5.848510128995772,
+        -1.1988099073693905
+      ],
+      "p": 0.0078125,
+      "holm_p": 0.0390625
+    },
+    "crossing": {
+      "windows": 7,
+      "delta": -0.07190270047412903,
+      "ci95": [
+        -0.13982039785611214,
+        0.008846371882086191
+      ],
+      "p": 0.140625,
+      "holm_p": 0.5625
+    },
+    "boundary_support": {
+      "windows": 8,
+      "delta": 0.03591065248056991,
+      "ci95": [
+        -0.014533019314849814,
+        0.08760278197536325
+      ],
+      "p": 0.265625,
+      "holm_p": 0.796875
+    }
+  },
+  "closed_loop": {
+    "same_type_and_same_role": {
+      "E1": {
+        "occurred": {
+          "windows": 1,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "holm_p": 1.0
+        },
+        "valid": {
+          "windows": 1,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "holm_p": 1.0
+        }
+      },
+      "E2": {
+        "occurred": {
+          "windows": 0,
+          "delta": null,
+          "ci95": null,
+          "p": null,
+          "holm_p": null
+        },
+        "valid": {
+          "windows": 0,
+          "delta": null,
+          "ci95": null,
+          "p": null,
+          "holm_p": null
+        }
+      },
+      "E3": {
+        "occurred": {
+          "windows": 0,
+          "delta": null,
+          "ci95": null,
+          "p": null,
+          "holm_p": null
+        },
+        "valid": {
+          "windows": 0,
+          "delta": null,
+          "ci95": null,
+          "p": null,
+          "holm_p": null
+        }
+      }
+    },
+    "dynamic_M5_minus_M2": {
+      "all_dynamic_collision": {
+        "windows": 8,
+        "delta": -0.08333333333333333,
+        "ci95": [
+          -0.20833333333333331,
+          0.0
+        ],
+        "p": 0.5,
+        "holm_p": 1.0
+      },
+      "non_target_collision": {
+        "windows": 1,
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "holm_p": 1.0
+      },
+      "road_off_edge": {
+        "windows": 1,
+        "delta": -0.3333333333333333,
+        "ci95": [
+          -0.3333333333333333,
+          -0.3333333333333333
+        ],
+        "p": 1.0,
+        "holm_p": 1.0
+      },
+      "kinematics_ok": {
+        "windows": 8,
+        "delta": 0.041666666666666664,
+        "ci95": [
+          -0.125,
+          0.20833333333333331
+        ],
+        "p": 1.0,
+        "holm_p": 1.0
+      }
+    }
+  }
+}

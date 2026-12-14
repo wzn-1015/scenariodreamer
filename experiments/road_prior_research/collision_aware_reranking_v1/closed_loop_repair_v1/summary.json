@@ -1,0 +1,128 @@
+{
+  "decision": "HOLD",
+  "regression_passed": true,
+  "smoke": {
+    "attempted": 96,
+    "expected": 96,
+    "continuity_passed": 96,
+    "evaluator_errors": 0,
+    "status_counts": {
+      "completed": 96
+    }
+  },
+  "continuity_state_gate": true,
+  "t0_exact_rollouts": 96,
+  "max_planner_state_residual": 3.552713678800501e-15,
+  "max_trapezoid_residual_m": 7.105427357601002e-15,
+  "old_failed_step_m": 1.7954225610633259,
+  "repaired_failed_step_first_m": 1.0153813000757823,
+  "unchanged_budget_m": 1.7733491900087406,
+  "repeat": {
+    "initial_plus_frames": 6,
+    "all_fields_exact": true,
+    "first_frames_equal": {
+      "states": true,
+      "ego_plans": true,
+      "action_tokens": true,
+      "sampled_returns": true,
+      "visible": true,
+      "active": true
+    },
+    "xy_max_error_m": 0.0,
+    "full_state_exact": true
+  },
+  "smoke_quality_descriptive": {
+    "all_vehicle_kinematic_quality": 11,
+    "dynamic_vehicle_overlap": 10,
+    "preassigned_targets": 12,
+    "target_id_stable": 12,
+    "full_observable_target_traces": 9,
+    "observed_E1_events": 0,
+    "E1_event_pools": 0,
+    "jointly_valid_E1_rollouts": 0
+  },
+  "e1": {
+    "candidates": 49,
+    "pools": 33,
+    "windows": 18,
+    "pool_histogram": {
+      "0": 111,
+      "1": 23,
+      "2": 5,
+      "3": 4,
+      "4": 1
+    },
+    "M5_M2": {
+      "both_eligible_pools": 10,
+      "both_eligible_windows": 7,
+      "distinct_candidate_both_eligible_pools": 5,
+      "distinct_candidate_both_eligible_windows": 4,
+      "distinct_pool_keys": [
+        [
+          99,
+          261213
+        ],
+        [
+          97,
+          261215
+        ],
+        [
+          104,
+          261214
+        ],
+        [
+          19,
+          261214
+        ],
+        [
+          19,
+          261215
+        ]
+      ]
+    },
+    "formal_effectively_valid_pools": null
+  },
+  "road_boundary_historical": {
+    "completed_trajectories": 32,
+    "trajectory_support": 12,
+    "trajectory_conservative_labels": {
+      "unknown": 30,
+      "violation": 2
+    },
+    "vehicle_frames": 10525,
+    "supported_vehicle_frames": 199,
+    "violation_frames": 16,
+    "old_style_observed_domain_labels": {
+      "unknown": 20,
+      "compliant_on_supported_frames": 10,
+      "violation": 2
+    }
+  },
+  "road_boundary_repaired": {
+    "completed_trajectories": 96,
+    "trajectory_support": 20,
+    "trajectory_conservative_labels": {
+      "unknown": 94,
+      "violation": 2
+    },
+    "vehicle_frames": 33646,
+    "supported_vehicle_frames": 251,
+    "violation_frames": 16,
+    "old_style_observed_domain_labels": {
+      "unknown": 76,
+      "compliant_on_supported_frames": 18,
+      "violation": 2
+    }
+  },
+  "gate": {
+    "A_continuity": true,
+    "B_repeatable": true,
+    "C_e1_primary_paired_support_adequate": false,
+    "D_road_support_quantified": true,
+    "E_matched_budget": true,
+    "F_scene_clustered_analysis": true
+  },
+  "formal_started": false,
+  "formal_completed": 0,
+  "historical_trajectories_checksum_verified": 33
+}

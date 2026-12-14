@@ -1,0 +1,86 @@
+{
+  "stat": {
+    "valid": {
+      "control": 0,
+      "brake": 0,
+      "only_control": 0,
+      "only_brake": 0,
+      "p": 1.0
+    },
+    "event": {
+      "control": 1,
+      "brake": 7,
+      "only_control": 0,
+      "only_brake": 6,
+      "p": 0.03125
+    },
+    "brake": {
+      "control": 6,
+      "brake": 17,
+      "only_control": 0,
+      "only_brake": 11,
+      "p": 0.0009765625
+    },
+    "risk": {
+      "control": 2,
+      "brake": 10,
+      "only_control": 0,
+      "only_brake": 8,
+      "p": 0.0078125
+    },
+    "contact": {
+      "control": 0,
+      "brake": 0,
+      "only_control": 0,
+      "only_brake": 0,
+      "p": 1.0
+    },
+    "kin": {
+      "control": 17,
+      "brake": 17,
+      "only_control": 0,
+      "only_brake": 0,
+      "p": 1.0
+    },
+    "non_target": {
+      "control": 6,
+      "brake": 6,
+      "only_control": 2,
+      "only_brake": 2,
+      "p": 1.0
+    },
+    "road": {
+      "control": 1,
+      "brake": 2,
+      "only_control": 0,
+      "only_brake": 1,
+      "p": 1.0
+    }
+  },
+  "err": {
+    "speed": {
+      "n": 17,
+      "delay": 0.7420062994149826,
+      "idm": 0.2599958468744166,
+      "change": -0.48201045254056596,
+      "interval": [
+        -0.7922911667245549,
+        -0.1457474199062366
+      ],
+      "wins": 15,
+      "loss": 2
+    },
+    "margin": {
+      "n": 16,
+      "delay": 1.3492630404899306,
+      "idm": 0.5980065305214763,
+      "change": -0.7512565099684543,
+      "interval": [
+        -1.4335565816914488,
+        -0.035106168474621044
+      ],
+      "wins": 12,
+      "loss": 4
+    }
+  }
+}
